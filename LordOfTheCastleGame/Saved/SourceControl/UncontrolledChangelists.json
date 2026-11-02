@@ -5,6 +5,20 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
+				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/8/RL/ZML0VQH9RA4XZHS1BT76EL.uasset",
+				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/NK/INTRPS80PN8MYMUA5RCYAQ.uasset",
+				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/Z6/3ZRHUXSJVHTDGTUBNJ9MDL.uasset",
+				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/UR/U7HMJSFFOIRBY41YSIV2VA.uasset",
+				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/NewLevelSequence.uasset",
+				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/5X/A7SQR6EO5AET6E41HBI09F.uasset",
+				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset",
+				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/Characters/PickUpSystem/BP_Item.uasset",
+				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/CR_Mannequin_Body_Take1.uasset",
+				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/OO/JCYU44DY0T0RDU27L5LX3U.uasset",
+				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/HS/GU7T3ATFVZVGC738ETF82K.uasset",
+				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/NM/Z70VUQDQRN9IWWWB0V33KY.uasset",
+				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/Characters/Mannequins/Meshes/SK_Mannequin.uasset",
+				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/Characters/Mannequins/Meshes/SKM_Manny_Simple.uasset",
 				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/3M/CN6DASGRPPAPEICARMETU3.uasset",
 				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/9S/AT66MUZW91DYUD6WM5FH0P.uasset",
 				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/W0/RTEFXSATTAVCPYEQHKNEY1.uasset",
@@ -58,13 +72,7 @@
 				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/OC/XS0DUOELE7HJY3F9XZSBNV.uasset",
 				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/LJ/OQX9YN9UJ9NNRX6ERJ3PPZ.uasset",
 				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/AC/RFQ7INIHB1Q1JWY7DWYQ5Y.uasset",
-				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/GZ/TTBKQTM7H2HDLWB3T16ZLY.uasset",
-				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/8/RL/ZML0VQH9RA4XZHS1BT76EL.uasset",
-				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/NK/INTRPS80PN8MYMUA5RCYAQ.uasset",
-				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/Z6/3ZRHUXSJVHTDGTUBNJ9MDL.uasset",
-				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/UR/U7HMJSFFOIRBY41YSIV2VA.uasset",
-				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/NewLevelSequence.uasset",
-				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/5X/A7SQR6EO5AET6E41HBI09F.uasset"
+				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/GZ/TTBKQTM7H2HDLWB3T16ZLY.uasset"
 			]
 		}
 	]
