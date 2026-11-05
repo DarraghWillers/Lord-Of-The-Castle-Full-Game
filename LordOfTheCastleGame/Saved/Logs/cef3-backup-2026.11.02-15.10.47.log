@@ -1,0 +1,43 @@
+[7100:30864:1102/144924.783:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[7100:30864:1102/144924.815:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[32444:6676:1102/144926.614:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-EBA88F3788F94BD86C66A76052916F1C will be ignored
+[7100:32608:1102/145007.789:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,11]
+[7100:30864:1102/145007.842:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,11]
+[7100:30864:1102/145007.842:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,11]
+[7100:30864:1102/145007.842:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,11]
+[7100:30864:1102/145007.842:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,11]
+[7100:30864:1102/145007.843:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,14]
+[7100:30864:1102/145007.843:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,14]
+[7100:30864:1102/145007.843:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,14]
+[7100:30864:1102/145007.843:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,14]
+[6332:32112:1102/145007.977:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(103,1-6): warning X4000: use of potentially uninitialized variable (dyn_index_vec4_float4_int)
+
+[6332:31908:1102/145008.047:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(136,1): warning X4000: use of potentially uninitialized variable (f_i_int_int_int2)
+C:\fakepath(138,1): warning X4000: use of potentially uninitialized variable (f_i_int_int_int2)
+C:\fakepath(174,1): warning X4000: use of potentially uninitialized variable (f_u_int_int_int)
+
+[6332:21868:1102/145008.399:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(166,1): warning X4000: use of potentially uninitialized variable (f_renderMipMapLevel_int)
+
+[6332:12696:1102/145008.451:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(303,1): warning X4000: use of potentially uninitialized variable (f_computeTaa)
+
+[7100:30864:1102/145008.461:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[7100:30864:1102/145008.461:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[6332:17388:1102/145011.847:ERROR:shared_image_manager.cc(224)] SharedImageManager::ProduceSkia: Trying to Produce a Skia representation from a non-existent mailbox.
+[7100:32608:1102/145023.969:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,10]
+[7100:30864:1102/145023.974:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,10]
+[7100:30864:1102/145023.974:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,10]
+[7100:30864:1102/145023.974:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,10]
+[7100:30864:1102/145023.976:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,10]
+[7100:30864:1102/145023.976:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,13]
+[7100:30864:1102/145023.976:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,13]
+[7100:30864:1102/145023.976:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,13]
+[7100:30864:1102/145023.976:WARNING:browser_info.cc(345)] Returning a speculative frame for [9,13]
+[7100:30864:1102/145024.229:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[7100:30864:1102/145024.229:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[7100:30864:1102/145047.988:ERROR:menu_runner_views_aura.cc(24)] Window handle is required for default OSR context menu.
+[7100:30864:1102/145047.988:ERROR:menu_manager.cc(198)] Default context menu implementation is not available; canceling the menu
+[7100:30864:1102/151047.400:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
