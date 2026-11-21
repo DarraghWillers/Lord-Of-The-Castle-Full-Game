@@ -5,6 +5,12 @@
 			"guid": "00000000000000000000000000000000",
 			"description": "Default Uncontrolled Changelist",
 			"files": [
+				"D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Characters/UI/M_HPBar.uasset",
+				"D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/EX/L1F8YQR9DS9QYOYYG5EA4G.uasset",
+				"D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/FirstPerson/Lvl_FirstPerson.umap",
+				"D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Characters/UI/MI_HPBar.uasset",
+				"D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Characters/UI/PlayerUI.uasset",
+				"D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset",
 				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/8/RL/ZML0VQH9RA4XZHS1BT76EL.uasset",
 				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/UR/U7HMJSFFOIRBY41YSIV2VA.uasset",
 				"C:/Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/NewLevelSequence.uasset",
