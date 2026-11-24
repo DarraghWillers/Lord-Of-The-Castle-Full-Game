@@ -1,0 +1,1 @@
+SkeletalMeshComponent='CharacterMesh0' SkeletalMesh='Idle' Skeleton='Idle_Skeleton' AnimInstance='AnimSingleNodeInstance_0' bForceRefPose=false
