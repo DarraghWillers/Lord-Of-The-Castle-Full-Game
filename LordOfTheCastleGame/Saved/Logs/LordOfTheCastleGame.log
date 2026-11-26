@@ -11452,3 +11452,1036 @@ Stack:
 [2026.11.26-16.46.00:164][254]LogModuleManager: InternalLoadLibrary: 'PinnedCommandList' ('C:/Epic Games/UE_5.8/Engine/Binaries/Win64/UnrealEditor-PinnedCommandList.dll')
 [2026.11.26-16.46.00:247][254]LogStreaming: Display: FlushAsyncLoading(1159): 1 QueuedPackages, 0 AsyncPackages
 [2026.11.26-16.46.27:086][165]LogDerivedDataCache: C:/Users/n00254575/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:26.070 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 13584 files in 14699 folders with total size 459 MiB.
+[2026.11.26-16.47.53:840][986]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 7430.441406
+[2026.11.26-16.47.54:010][995]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.26-16.47.54:010][995]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 7430.596191, Update Interval: 349.981995
+[2026.11.26-16.47.59:594][304]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.26-16.47.59:605][304]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.11.26-16.47.59:605][304]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.11.26-16.47.59:607][304]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 1.993 ms (total: 73.518 ms)
+[2026.11.26-16.47.59:607][304]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.11.26-16.47.59:608][304]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.26-16.47.59:608][304]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.47.59:625][304]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.11.26-16.47.59:628][304]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 2.603 ms (total: 135.039 ms)
+[2026.11.26-16.47.59:628][304]LogPlayLevel: PIE: StaticDuplicateObject took: (0.019690s)
+[2026.11.26-16.47.59:628][304]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.019726s)
+[2026.11.26-16.47.59:690][304]LogUObjectHash: Compacting FUObjectHashTables data took   1.65ms
+[2026.11.26-16.47.59:694][304]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.11.26-16.47.59:696][304]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.11.26-16.47.59:696][304]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.11.26-16.47.59:696][304]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.11.26-16.47.59:696][304]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.11.26-16.47.59:700][304]LogWorldPartition: Display: WorldPartition initialize took 3.232 ms (total: 1.87 sec)
+[2026.11.26-16.47.59:700][304]LogPlayLevel: PIE: World Init took: (0.005235s)
+[2026.11.26-16.47.59:700][304]LogAudio: Display: Creating Audio Device:                 Id: 59, Scope: Unique, Realtime: True
+[2026.11.26-16.47.59:700][304]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.11.26-16.47.59:700][304]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.26-16.47.59:700][304]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.26-16.47.59:700][304]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.26-16.47.59:700][304]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.26-16.47.59:700][304]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.26-16.47.59:700][304]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.26-16.47.59:700][304]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.26-16.47.59:700][304]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.26-16.47.59:700][304]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.26-16.47.59:700][304]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.26-16.47.59:700][304]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.26-16.47.59:700][304]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.11.26-16.47.59:702][304]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='DELL U2723QE (NVIDIA High Definition Audio)'
+[2026.11.26-16.47.59:703][304]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='DELL U2723QE (NVIDIA High Definition Audio)'
+[2026.11.26-16.47.59:703][304]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='DELL U2723QE (NVIDIA High Definition Audio)'
+[2026.11.26-16.47.59:707][304]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.11.26-16.47.59:707][304]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.11.26-16.47.59:707][304]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.11.26-16.47.59:708][304]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.11.26-16.47.59:710][304]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.11.26-16.47.59:710][304]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.11.26-16.47.59:710][304]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.11.26-16.47.59:710][304]LogAudioMixer: Display: Using Audio Hardware Device DELL U2723QE (NVIDIA High Definition Audio)
+[2026.11.26-16.47.59:710][304]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.26-16.47.59:710][304]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.26-16.47.59:710][304]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.26-16.47.59:711][304]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=59
+[2026.11.26-16.47.59:713][304]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=59
+[2026.11.26-16.47.59:714][304]LogInit: FAudioDevice initialized with ID 59.
+[2026.11.26-16.47.59:714][304]LogAudio: Display: Audio Device (ID: 59) registered with world 'Lvl_FirstPerson'.
+[2026.11.26-16.47.59:714][304]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 59
+[2026.11.26-16.47.59:714][304]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.47.59:718][304]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.11.26-16.47.59:729][304]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 60) at 2026.11.26-16.47.59
+[2026.11.26-16.47.59:732][304]LogWorld: Bringing up level for play took: 0.013211
+[2026.11.26-16.47.59:734][304]LogOnline: OSS: Created online subsystem instance for: :Context_83
+[2026.11.26-16.47.59:735][304]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.11.26-16.47.59:739][304]PIE: Server logged in
+[2026.11.26-16.47.59:740][304]PIE: Play in editor total start time 0.135 seconds.
+[2026.11.26-16.47.59:777][305]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.11.26-16.48.00:243][333]Cmd: DebugManager.CycleToPreviousColumn
+[2026.11.26-16.48.10:599][954]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_0.Explosion Hitbox has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.48.10:599][954]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_0 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_0.Explosion Hitbox 
+[2026.11.26-16.48.10:599][954]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_0.Box has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.48.10:600][954]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_0 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_0.Box 
+[2026.11.26-16.48.10:681][959]LogCharacterMovement: EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163 is stuck and failed to move! Velocity: X=599.93 Y=-9.35 Z=0.00 Location: X=-111.97 Y=-14475.54 Z=9161.47 Normal: X=-0.92 Y=0.39 Z=-0.00 PenetrationDepth:1.612 Actor:Fireball_C_0 Component:Sphere BoneName:None (0 other events since notify)
+[2026.11.26-16.48.10:682][959]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.48.10:698][960]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.48.10:698][960]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.48.10:698][960]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.48.10:698][960]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.48.10:731][962]LogCharacterMovement: EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164 is stuck and failed to move! Velocity: X=109.50 Y=-65.34 Z=0.00 Location: X=-177.75 Y=-14496.37 Z=9161.47 Normal: X=-1.00 Y=-0.04 Z=-0.00 PenetrationDepth:33.406 Actor:Fireball_C_0 Component:Sphere BoneName:None (0 other events since notify)
+[2026.11.26-16.48.11:184][989]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.48.11:184][989]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.48.12:316][ 57]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_1.Explosion Hitbox has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.48.12:316][ 57]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_1 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_1.Explosion Hitbox 
+[2026.11.26-16.48.12:316][ 57]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_1.Box has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.48.12:316][ 57]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_1 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_1.Box 
+[2026.11.26-16.48.12:448][ 65]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.48.12:468][ 66]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.48.12:468][ 66]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.48.12:468][ 66]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.48.12:950][ 95]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.48.12:950][ 95]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.48.15:535][250]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_2.Explosion Hitbox has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.48.15:535][250]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_2 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_2.Explosion Hitbox 
+[2026.11.26-16.48.15:536][250]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_2.Box has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.48.15:536][250]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_2 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_2.Box 
+[2026.11.26-16.48.15:865][270]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.48.15:899][272]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.48.15:899][272]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.48.16:384][301]LogScript: Warning: Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)
+	Fireball_C /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_2
+	Function /Game/Characters/Fireball.Fireball_C:ExecuteUbergraph_Fireball:64X
+[2026.11.26-16.48.16:384][301]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.48.16:384][301]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.48.17:637][376]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_3.Explosion Hitbox has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.48.17:637][376]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_3 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_3.Explosion Hitbox 
+[2026.11.26-16.48.17:638][376]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_3.Box has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.48.17:638][376]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_3 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_3.Box 
+[2026.11.26-16.48.17:716][381]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.48.17:732][382]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.48.17:732][382]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.48.17:732][382]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.48.17:732][382]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.48.18:218][411]LogScript: Warning: Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)
+	Fireball_C /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_3
+	Function /Game/Characters/Fireball.Fireball_C:ExecuteUbergraph_Fireball:64X
+[2026.11.26-16.48.18:218][411]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.48.18:218][411]LogScript: Warning: Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)
+	Fireball_C /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_3
+	Function /Game/Characters/Fireball.Fireball_C:ExecuteUbergraph_Fireball:64X
+[2026.11.26-16.48.18:219][411]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.48.19:966][516]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_4.Explosion Hitbox has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.48.19:966][516]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_4 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_4.Explosion Hitbox 
+[2026.11.26-16.48.19:967][516]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_4.Box has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.48.19:967][516]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_4 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_4.Box 
+[2026.11.26-16.48.20:015][519]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.48.20:032][520]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Dead
+[2026.11.26-16.48.20:049][521]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.48.20:516][549]LogScript: Warning: Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)
+	Fireball_C /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_4
+	Function /Game/Characters/Fireball.Fireball_C:ExecuteUbergraph_Fireball:64X
+[2026.11.26-16.48.20:516][549]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.48.20:517][549]LogScript: Warning: Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)
+	Fireball_C /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_4
+	Function /Game/Characters/Fireball.Fireball_C:ExecuteUbergraph_Fireball:64X
+[2026.11.26-16.48.20:517][549]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.48.21:961][634]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.48.21:961][634]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.48.21:961][634]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.11.26-16.48.21:962][634]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.11.26-16.48.21:965][634]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.48.21:965][634]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.11.26-16.48.21:978][634]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.26-16.48.21:979][634]LogNiagaraEditor: onPieEnd
+[2026.11.26-16.48.21:986][634]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.48.22:025][634]LogAudio: Display: Audio Device unregistered from world 'Lvl_FirstPerson'.
+[2026.11.26-16.48.22:026][634]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 59
+[2026.11.26-16.48.22:026][634]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=59, StreamState=4
+[2026.11.26-16.48.22:031][634]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.11.26-16.48.22:035][634]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.48.22:040][634]LogUObjectHash: Compacting FUObjectHashTables data took   1.33ms
+[2026.11.26-16.48.22:214][635]LogPlayLevel: Display: Destroying online subsystem :Context_83
+[2026.11.26-16.48.24:131][737]LogSlate: Window 'Message Log' being destroyed
+[2026.11.26-16.48.24:140][737]LogSlate: Window 'Message Log' being destroyed
+[2026.11.26-16.48.57:540][336]LogStreaming: Display: FlushAsyncLoading(1162): 1 QueuedPackages, 0 AsyncPackages
+[2026.11.26-16.48.58:586][372]LogStreaming: Display: FlushAsyncLoading(1164): 1 QueuedPackages, 0 AsyncPackages
+[2026.11.26-16.49.08:699][838]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.26-16.49.08:705][838]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.11.26-16.49.08:705][838]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.11.26-16.49.08:707][838]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 1.945 ms (total: 75.463 ms)
+[2026.11.26-16.49.08:708][838]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.11.26-16.49.08:708][838]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.26-16.49.08:708][838]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.49.08:725][838]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.11.26-16.49.08:728][838]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 2.520 ms (total: 137.559 ms)
+[2026.11.26-16.49.08:728][838]LogPlayLevel: PIE: StaticDuplicateObject took: (0.019720s)
+[2026.11.26-16.49.08:728][838]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.019755s)
+[2026.11.26-16.49.08:767][838]LogUObjectHash: Compacting FUObjectHashTables data took   1.46ms
+[2026.11.26-16.49.08:772][838]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.11.26-16.49.08:774][838]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.11.26-16.49.08:774][838]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.11.26-16.49.08:774][838]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.11.26-16.49.08:774][838]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.11.26-16.49.08:777][838]LogWorldPartition: Display: WorldPartition initialize took 3.287 ms (total: 1.87 sec)
+[2026.11.26-16.49.08:778][838]LogPlayLevel: PIE: World Init took: (0.005361s)
+[2026.11.26-16.49.08:778][838]LogAudio: Display: Creating Audio Device:                 Id: 60, Scope: Unique, Realtime: True
+[2026.11.26-16.49.08:778][838]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.11.26-16.49.08:778][838]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.26-16.49.08:778][838]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.26-16.49.08:778][838]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.26-16.49.08:778][838]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.26-16.49.08:778][838]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.26-16.49.08:778][838]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.26-16.49.08:778][838]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.26-16.49.08:778][838]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.26-16.49.08:778][838]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.26-16.49.08:778][838]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.26-16.49.08:778][838]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.26-16.49.08:778][838]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.11.26-16.49.08:780][838]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='DELL U2723QE (NVIDIA High Definition Audio)'
+[2026.11.26-16.49.08:781][838]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='DELL U2723QE (NVIDIA High Definition Audio)'
+[2026.11.26-16.49.08:781][838]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='DELL U2723QE (NVIDIA High Definition Audio)'
+[2026.11.26-16.49.08:786][838]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.11.26-16.49.08:786][838]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.11.26-16.49.08:786][838]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.11.26-16.49.08:786][838]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.11.26-16.49.08:789][838]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.11.26-16.49.08:789][838]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.11.26-16.49.08:789][838]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.11.26-16.49.08:789][838]LogAudioMixer: Display: Using Audio Hardware Device DELL U2723QE (NVIDIA High Definition Audio)
+[2026.11.26-16.49.08:789][838]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.26-16.49.08:789][838]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.26-16.49.08:789][838]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.26-16.49.08:789][838]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=60
+[2026.11.26-16.49.08:791][838]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=60
+[2026.11.26-16.49.08:793][838]LogInit: FAudioDevice initialized with ID 60.
+[2026.11.26-16.49.08:793][838]LogAudio: Display: Audio Device (ID: 60) registered with world 'Lvl_FirstPerson'.
+[2026.11.26-16.49.08:793][838]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 60
+[2026.11.26-16.49.08:793][838]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.49.08:797][838]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.11.26-16.49.08:808][838]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 60) at 2026.11.26-16.49.08
+[2026.11.26-16.49.08:809][838]LogWorld: Bringing up level for play took: 0.012540
+[2026.11.26-16.49.08:811][838]LogOnline: OSS: Created online subsystem instance for: :Context_84
+[2026.11.26-16.49.08:812][838]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.11.26-16.49.08:816][838]PIE: Server logged in
+[2026.11.26-16.49.08:818][838]PIE: Play in editor total start time 0.112 seconds.
+[2026.11.26-16.49.08:853][839]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.11.26-16.49.09:202][860]Cmd: DebugManager.CycleToPreviousColumn
+[2026.11.26-16.49.15:088][213]LogBlueprintUserMessages: [BP_Item_C_UAID_D4A2CDAFE7B4351403_1785765279] Sword Obtained
+[2026.11.26-16.49.15:089][213]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Item Picked Up
+[2026.11.26-16.49.15:089][213]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] X=1.000 Y=1.000 Z=1.000
+[2026.11.26-16.49.17:823][377]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Sword Attack
+[2026.11.26-16.49.18:443][414]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.18:572][422]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Follow-up attack
+[2026.11.26-16.49.19:407][472]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.19:407][472]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.19:423][473]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.19:423][473]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.19:440][474]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.49.19:460][475]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.49.19:460][475]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.49.19:472][476]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.49.19:473][476]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.49.19:489][477]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.49.19:609][484]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Follow-up attack
+[2026.11.26-16.49.21:553][599]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Sword Attack
+[2026.11.26-16.49.22:141][634]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.49.22:141][634]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.49.22:153][635]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.49.22:153][635]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.49.22:174][636]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.49.22:186][637]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.49.22:187][637]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.49.22:207][638]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.49.22:207][638]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.49.22:219][639]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.49.22:303][644]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Follow-up attack
+[2026.11.26-16.49.23:170][696]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.49.23:187][697]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.49.23:187][697]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.49.23:203][698]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.49.23:203][698]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.49.23:224][699]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.49.23:336][706]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Follow-up attack
+[2026.11.26-16.49.25:403][830]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Sword Attack
+[2026.11.26-16.49.25:873][858]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.25:905][860]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.49.25:905][860]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.49.25:988][865]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.49.25:988][865]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.49.26:004][866]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.49.26:004][866]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.49.26:025][867]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.49.26:037][868]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.49.26:037][868]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.49.26:054][869]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.49.26:054][869]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.49.26:154][875]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Follow-up attack
+[2026.11.26-16.49.26:521][897]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.26:538][898]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.26:538][898]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.26:556][899]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.26:556][899]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.26:571][900]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.26:587][901]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.26:587][901]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.27:021][927]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.49.27:038][928]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.49.27:038][928]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.49.27:055][929]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.49.27:055][929]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.49.27:075][930]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.49.27:187][937]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Follow-up attack
+[2026.11.26-16.49.28:971][ 44]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Sword Attack
+[2026.11.26-16.49.29:558][ 79]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.49.29:558][ 79]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.49.29:572][ 80]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.49.29:572][ 80]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.49.29:592][ 81]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.49.29:604][ 82]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.29:604][ 82]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.29:621][ 83]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.29:621][ 83]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.29:641][ 84]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.49.29:655][ 85]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Dead
+[2026.11.26-16.49.29:721][ 89]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Follow-up attack
+[2026.11.26-16.49.30:622][143]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.49.30:622][143]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.49.30:640][144]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.49.30:755][151]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Follow-up attack
+[2026.11.26-16.49.32:788][273]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.49.34:439][372]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_0.Explosion Hitbox has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.49.34:439][372]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_0 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_0.Explosion Hitbox 
+[2026.11.26-16.49.34:440][372]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_0.Box has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.49.34:440][372]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_0 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_0.Box 
+[2026.11.26-16.49.34:688][387]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.49.34:704][388]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.49.34:704][388]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.49.34:704][388]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.49.35:106][412]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_1.Explosion Hitbox has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.49.35:106][412]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_1 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_1.Explosion Hitbox 
+[2026.11.26-16.49.35:106][412]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_1.Box has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.49.35:106][412]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_1 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_1.Box 
+[2026.11.26-16.49.35:139][414]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.49.35:171][416]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.49.35:171][416]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.49.35:171][416]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.49.35:171][416]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Dead
+[2026.11.26-16.49.35:194][417]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.49.35:194][417]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.49.35:656][445]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.49.35:656][445]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.49.48:807][234]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_2.Explosion Hitbox has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.49.48:807][234]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_2 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_2.Explosion Hitbox 
+[2026.11.26-16.49.48:807][234]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_2.Box has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.49.48:807][234]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_2 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_2.Box 
+[2026.11.26-16.49.48:978][244]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.49.48:991][245]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.49.48:991][245]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.49.48:991][245]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Dead
+[2026.11.26-16.49.49:475][274]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.49.49:475][274]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.49.50:424][331]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_3.Explosion Hitbox has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.49.50:424][331]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_3 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_3.Explosion Hitbox 
+[2026.11.26-16.49.50:424][331]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_3.Box has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.49.50:424][331]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_3 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_3.Box 
+[2026.11.26-16.49.50:474][334]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.49.50:490][335]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.49.50:490][335]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Dead
+[2026.11.26-16.49.50:674][346]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.49.50:975][364]LogScript: Warning: Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)
+	Fireball_C /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_3
+	Function /Game/Characters/Fireball.Fireball_C:ExecuteUbergraph_Fireball:64X
+[2026.11.26-16.49.50:975][364]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.49.50:976][364]LogScript: Warning: Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)
+	Fireball_C /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_3
+	Function /Game/Characters/Fireball.Fireball_C:ExecuteUbergraph_Fireball:64X
+[2026.11.26-16.49.50:976][364]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.49.52:378][448]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Sword Attack
+[2026.11.26-16.49.52:974][484]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.49.52:974][484]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Dead
+[2026.11.26-16.49.53:124][493]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Follow-up attack
+[2026.11.26-16.49.53:974][544]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] 10.0
+[2026.11.26-16.49.58:907][840]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Sword Attack
+[2026.11.26-16.50.00:658][945]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Sword Attack
+[2026.11.26-16.50.01:243][980]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.50.01:244][980]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.50.01:409][990]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Follow-up attack
+[2026.11.26-16.50.02:225][ 39]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.50.02:243][ 40]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.50.02:244][ 40]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.50.02:244][ 40]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.50.02:244][ 40]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] 10.0
+[2026.11.26-16.50.02:258][ 41]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.50.02:258][ 41]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Dead
+[2026.11.26-16.50.03:243][100]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] 10.0
+[2026.11.26-16.50.04:243][160]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] 10.0
+[2026.11.26-16.50.06:022][265]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.50.06:022][265]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.50.06:022][265]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.11.26-16.50.06:023][265]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.11.26-16.50.06:025][265]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.50.06:025][265]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.11.26-16.50.06:036][265]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.26-16.50.06:036][265]LogNiagaraEditor: onPieEnd
+[2026.11.26-16.50.06:044][265]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.50.06:089][265]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.50.06:091][265]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 60
+[2026.11.26-16.50.06:092][265]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=60, StreamState=4
+[2026.11.26-16.50.06:097][265]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.11.26-16.50.06:104][265]LogUObjectHash: Compacting FUObjectHashTables data took   1.45ms
+[2026.11.26-16.50.06:307][266]LogPlayLevel: Display: Destroying online subsystem :Context_84
+[2026.11.26-16.50.07:820][345]LogSlate: Window 'Message Log' being destroyed
+[2026.11.26-16.50.07:831][345]LogSlate: Window 'Message Log' being destroyed
+[2026.11.26-16.50.09:053][418]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.26-16.50.09:061][418]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.11.26-16.50.09:061][418]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.11.26-16.50.09:063][418]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 1.737 ms (total: 77.201 ms)
+[2026.11.26-16.50.09:063][418]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.11.26-16.50.09:063][418]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.26-16.50.09:063][418]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.50.09:079][418]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.11.26-16.50.09:082][418]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 2.452 ms (total: 140.012 ms)
+[2026.11.26-16.50.09:082][418]LogPlayLevel: PIE: StaticDuplicateObject took: (0.019096s)
+[2026.11.26-16.50.09:082][418]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.019131s)
+[2026.11.26-16.50.09:118][418]LogUObjectHash: Compacting FUObjectHashTables data took   1.43ms
+[2026.11.26-16.50.09:122][418]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.11.26-16.50.09:124][418]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.11.26-16.50.09:124][418]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.11.26-16.50.09:124][418]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.11.26-16.50.09:124][418]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.11.26-16.50.09:127][418]LogWorldPartition: Display: WorldPartition initialize took 3.136 ms (total: 1.87 sec)
+[2026.11.26-16.50.09:127][418]LogPlayLevel: PIE: World Init took: (0.004968s)
+[2026.11.26-16.50.09:127][418]LogAudio: Display: Creating Audio Device:                 Id: 61, Scope: Unique, Realtime: True
+[2026.11.26-16.50.09:127][418]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.11.26-16.50.09:127][418]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.26-16.50.09:127][418]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.26-16.50.09:127][418]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.26-16.50.09:127][418]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.26-16.50.09:127][418]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.26-16.50.09:127][418]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.26-16.50.09:127][418]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.26-16.50.09:127][418]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.26-16.50.09:127][418]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.26-16.50.09:127][418]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.26-16.50.09:127][418]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.26-16.50.09:128][418]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.11.26-16.50.09:129][418]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='DELL U2723QE (NVIDIA High Definition Audio)'
+[2026.11.26-16.50.09:130][418]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='DELL U2723QE (NVIDIA High Definition Audio)'
+[2026.11.26-16.50.09:130][418]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='DELL U2723QE (NVIDIA High Definition Audio)'
+[2026.11.26-16.50.09:134][418]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.11.26-16.50.09:134][418]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.11.26-16.50.09:134][418]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.11.26-16.50.09:134][418]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.11.26-16.50.09:137][418]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.11.26-16.50.09:137][418]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.11.26-16.50.09:137][418]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.11.26-16.50.09:137][418]LogAudioMixer: Display: Using Audio Hardware Device DELL U2723QE (NVIDIA High Definition Audio)
+[2026.11.26-16.50.09:137][418]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.26-16.50.09:137][418]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.26-16.50.09:137][418]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.26-16.50.09:137][418]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=61
+[2026.11.26-16.50.09:139][418]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=61
+[2026.11.26-16.50.09:141][418]LogInit: FAudioDevice initialized with ID 61.
+[2026.11.26-16.50.09:141][418]LogAudio: Display: Audio Device (ID: 61) registered with world 'Lvl_FirstPerson'.
+[2026.11.26-16.50.09:141][418]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 61
+[2026.11.26-16.50.09:141][418]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.50.09:144][418]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.11.26-16.50.09:155][418]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 60) at 2026.11.26-16.50.09
+[2026.11.26-16.50.09:157][418]LogWorld: Bringing up level for play took: 0.012406
+[2026.11.26-16.50.09:159][418]LogOnline: OSS: Created online subsystem instance for: :Context_85
+[2026.11.26-16.50.09:160][418]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.11.26-16.50.09:164][418]PIE: Server logged in
+[2026.11.26-16.50.09:166][418]PIE: Play in editor total start time 0.105 seconds.
+[2026.11.26-16.50.09:199][419]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.11.26-16.50.10:014][468]Cmd: DebugManager.CycleToPreviousColumn
+[2026.11.26-16.50.29:457][632]LogBlueprintUserMessages: [BP_Item_C_UAID_D4A2CDAFE7B4351403_1785765279] Sword Obtained
+[2026.11.26-16.50.29:457][632]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Item Picked Up
+[2026.11.26-16.50.29:457][632]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] X=1.000 Y=1.000 Z=1.000
+[2026.11.26-16.50.48:144][753]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Sword Attack
+[2026.11.26-16.50.48:629][782]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.50.48:629][782]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.50.48:731][788]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.50.48:731][788]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.50.48:745][789]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.50.48:745][789]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.50.48:761][790]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.50.48:781][791]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.50.48:781][791]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.50.49:630][842]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.50.49:630][842]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] 10.0
+[2026.11.26-16.50.49:762][850]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.50.49:763][850]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] 10.0
+[2026.11.26-16.50.49:911][859]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_0.Explosion Hitbox has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.50.49:911][859]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_0 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_0.Explosion Hitbox 
+[2026.11.26-16.50.49:911][859]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_0.Box has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.50.49:911][859]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_0 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_0.Box 
+[2026.11.26-16.50.49:961][862]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.50.49:977][863]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.50.49:977][863]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.50.49:977][863]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.50.49:977][863]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.50.49:977][863]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.50.49:977][863]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.50.49:994][864]LogCharacterMovement: EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162 is stuck and failed to move! Velocity: X=-546.03 Y=-248.69 Z=0.00 Location: X=777.77 Y=-15211.81 Z=9161.47 Normal: X=1.00 Y=0.10 Z=-0.00 PenetrationDepth:44.798 Actor:Fireball_C_0 Component:Sphere BoneName:None (0 other events since notify)
+[2026.11.26-16.50.50:211][877]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.50.50:466][892]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.50.50:466][892]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.50.50:632][902]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.50.50:632][902]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] 10.0
+[2026.11.26-16.50.50:761][910]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Sword Attack
+[2026.11.26-16.50.50:764][910]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.50.50:764][910]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] 10.0
+[2026.11.26-16.50.51:350][945]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.50.51:350][945]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.50.51:362][946]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.50.51:362][946]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.50.51:378][947]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.50.51:395][948]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.50.51:395][948]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.50.51:413][949]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.50.51:413][949]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.50.51:429][950]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.50.51:447][951]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.50.51:447][951]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.50.51:629][962]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.50.51:630][962]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] 10.0
+[2026.11.26-16.50.51:762][970]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Taken Damage
+[2026.11.26-16.50.51:762][970]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] 10.0
+[2026.11.26-16.50.52:347][  5]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.50.52:347][  5]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] 10.0
+[2026.11.26-16.50.52:380][  7]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.50.52:380][  7]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] 10.0
+[2026.11.26-16.50.52:530][ 16]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Sword Attack
+[2026.11.26-16.50.52:633][ 22]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.50.52:633][ 22]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] 10.0
+[2026.11.26-16.50.52:767][ 30]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] Dead
+[2026.11.26-16.50.52:767][ 30]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] 10.0
+[2026.11.26-16.50.53:130][ 52]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.50.53:130][ 52]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.50.53:146][ 53]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.50.53:163][ 54]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.50.53:164][ 54]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.50.53:180][ 55]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.50.53:180][ 55]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.50.53:196][ 56]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.50.53:346][ 65]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.50.53:346][ 65]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] 10.0
+[2026.11.26-16.50.53:380][ 67]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.50.53:380][ 67]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] 10.0
+[2026.11.26-16.50.53:630][ 82]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Taken Damage
+[2026.11.26-16.50.53:630][ 82]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] 10.0
+[2026.11.26-16.50.53:764][ 90]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587464165] 10.0
+[2026.11.26-16.50.54:185][115]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.50.54:185][115]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] 10.0
+[2026.11.26-16.50.54:263][120]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_1.Explosion Hitbox has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.50.54:263][120]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_1 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_1.Explosion Hitbox 
+[2026.11.26-16.50.54:263][120]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_1.Box has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.50.54:263][120]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_1 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_1.Box 
+[2026.11.26-16.50.54:330][124]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587458163] Dead
+[2026.11.26-16.50.54:346][125]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.50.54:346][125]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.50.54:346][125]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.50.54:346][125]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.50.54:347][125]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Taken Damage
+[2026.11.26-16.50.54:347][125]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] 10.0
+[2026.11.26-16.50.54:362][126]LogCharacterMovement: EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164 is stuck and failed to move! Velocity: X=-32.61 Y=23.00 Z=0.00 Location: X=-162.51 Y=-14925.53 Z=9161.47 Normal: X=0.98 Y=-0.22 Z=-0.00 PenetrationDepth:53.323 Actor:Fireball_C_1 Component:Sphere BoneName:None (0 other events since notify)
+[2026.11.26-16.50.54:380][127]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.50.54:380][127]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] 10.0
+[2026.11.26-16.50.54:831][154]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.50.54:832][154]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.50.54:832][154]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] Dead
+[2026.11.26-16.50.54:832][154]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.50.55:181][175]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.50.55:181][175]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] 10.0
+[2026.11.26-16.50.55:351][185]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] 10.0
+[2026.11.26-16.50.55:380][187]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.50.55:381][187]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] 10.0
+[2026.11.26-16.50.55:913][219]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_2.Explosion Hitbox has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.50.55:913][219]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_2 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_2.Explosion Hitbox 
+[2026.11.26-16.50.55:914][219]LogPhysics: Warning: Scale for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_2.Box has a component set to zero, which will result in a bad body instance. Scale:X=0.000 Y=0.000 Z=0.000 Package:/Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.50.55:914][219]LogPhysics: Warning: Initialising Body : Scale3D is (nearly) zero: Fireball_C_2 /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Fireball_C_2.Box 
+[2026.11.26-16.50.56:014][225]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.50.56:014][225]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.50.56:032][226]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.50.56:033][226]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.50.56:182][235]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Taken Damage
+[2026.11.26-16.50.56:182][235]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] 10.0
+[2026.11.26-16.50.56:348][245]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1587461164] 10.0
+[2026.11.26-16.50.56:381][247]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.50.56:381][247]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] 10.0
+[2026.11.26-16.50.56:414][249]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.50.56:501][254]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.50.56:501][254]PIE: Error: Blueprint Runtime Error: "Attempted to access ProjectileMovement via property ProjectileMovement, but ProjectileMovement is not valid (pending kill or garbage)". Node:  Destroy Component Graph:  EventGraph Function:  Execute Ubergraph Fireball Blueprint:  Fireball
+[2026.11.26-16.50.56:514][255]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Sword Attack
+[2026.11.26-16.50.57:101][290]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Taken Damage
+[2026.11.26-16.50.57:101][290]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] Dead
+[2026.11.26-16.50.57:130][292]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] Dead
+[2026.11.26-16.50.57:184][295]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.50.57:184][295]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] 10.0
+[2026.11.26-16.50.57:196][296]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.50.57:197][296]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.50.57:214][297]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.50.57:214][297]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.50.57:230][298]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Taken Damage
+[2026.11.26-16.50.57:382][307]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] 10.0
+[2026.11.26-16.50.58:180][355]LogBlueprintUserMessages: [EnemyAI_C_UAID_B42E99360A2A161703_1960340999] 10.0
+[2026.11.26-16.50.58:180][355]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] Dead
+[2026.11.26-16.50.58:180][355]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] 10.0
+[2026.11.26-16.50.58:381][367]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1541177161] 10.0
+[2026.11.26-16.50.58:565][378]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] Sword Attack
+[2026.11.26-16.50.59:180][415]LogBlueprintUserMessages: [EnemyAI_C_UAID_D4A2CDAFE7B49F1803_1548775162] 10.0
+[2026.11.26-16.51.01:674][563]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.51.01:674][563]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.51.01:674][563]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.11.26-16.51.01:674][563]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.11.26-16.51.01:676][563]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.51.01:676][563]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.11.26-16.51.01:680][563]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.26-16.51.01:680][563]LogNiagaraEditor: onPieEnd
+[2026.11.26-16.51.01:686][563]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.51.01:730][563]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.51.01:730][563]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 61
+[2026.11.26-16.51.01:730][563]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=61, StreamState=4
+[2026.11.26-16.51.01:737][563]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.11.26-16.51.01:744][563]LogUObjectHash: Compacting FUObjectHashTables data took   2.14ms
+[2026.11.26-16.51.01:936][564]LogPlayLevel: Display: Destroying online subsystem :Context_85
+[2026.11.26-16.51.04:397][695]LogSlate: Window 'Message Log' being destroyed
+[2026.11.26-16.51.04:408][695]LogSlate: Window 'Message Log' being destroyed
+[2026.11.26-16.53.11:497][ 75]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftTexture has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.11.26-16.53.11:497][ 75]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftMaterial has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.11.26-16.53.11:497][ 75]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftInputAction has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_LoadSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.11.26-16.53.11:497][ 75]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_MakeBrushFromSoftTexture has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_MakeBrushFromSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.11.26-16.53.11:497][ 75]LogEditorClassViewer: Warning: Class /Script/ModelViewViewModelBlueprint.MVVMK2Node_MakeBrushFromSoftMaterial has parent /Script/ModelViewViewModelBlueprint.MVVMK2Node_MakeBrushFromSoftResource, but this parent is not found. The Class will not be shown in ClassViewer.
+[2026.11.26-16.53.13:171][ 75]LogSlate: Window 'Pick Parent Class' being destroyed
+[2026.11.26-16.53.13:180][ 75]LogContentBrowser: Deferred new asset file creation: NewBlueprint
+[2026.11.26-16.53.13:202][ 75]LogContentBrowser: Creating deferred item: NewBlueprint
+[2026.11.26-16.53.13:245][ 76]LogContentBrowser: Renaming the item being created (Deferred Item: NewBlueprint).
+[2026.11.26-16.53.24:556][534]LogContentBrowser: Attempting asset rename: NewBlueprint -> SavePoint
+[2026.11.26-16.53.24:565][534]LogContentBrowser: End creating deferred item NewBlueprint
+[2026.11.26-16.53.26:440][599]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/SavePoint.SavePoint
+[2026.11.26-16.53.46:557][659]LogUObjectHash: Compacting FUObjectHashTables data took   1.49ms
+[2026.11.26-16.53.46:619][660]LogUObjectHash: Compacting FUObjectHashTables data took   1.45ms
+[2026.11.26-16.53.46:677][661]LogUObjectHash: Compacting FUObjectHashTables data took   0.83ms
+[2026.11.26-16.53.46:734][662]LogUObjectHash: Compacting FUObjectHashTables data took   0.81ms
+[2026.11.26-16.53.46:789][663]LogUObjectHash: Compacting FUObjectHashTables data took   0.78ms
+[2026.11.26-16.53.46:849][664]LogUObjectHash: Compacting FUObjectHashTables data took   0.78ms
+[2026.11.26-16.53.46:906][665]LogUObjectHash: Compacting FUObjectHashTables data took   0.80ms
+[2026.11.26-16.53.46:961][666]LogUObjectHash: Compacting FUObjectHashTables data took   0.85ms
+[2026.11.26-16.53.47:018][667]LogUObjectHash: Compacting FUObjectHashTables data took   0.77ms
+[2026.11.26-16.53.47:091][668]LogUObjectHash: Compacting FUObjectHashTables data took   0.79ms
+[2026.11.26-16.53.47:164][669]LogUObjectHash: Compacting FUObjectHashTables data took   0.79ms
+[2026.11.26-16.53.47:250][670]LogUObjectHash: Compacting FUObjectHashTables data took   0.77ms
+[2026.11.26-16.54.20:422][528]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 7817.013184
+[2026.11.26-16.54.20:575][537]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.26-16.54.20:575][537]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 7817.145508, Update Interval: 324.458130
+[2026.11.26-16.55.18:212][704]LogBlueprint: Compiling Blueprint '/Game/SavePoint.SavePoint'
+[2026.11.26-16.55.18:216][704]LogBlueprint: Error: [AssetLog] /Game/SavePoint.SavePoint: [Compiler] This blueprint (self) is not a MyGameInstance_C, therefore ' Target ' must have a connection.
+[2026.11.26-16.55.18:275][704]LogUObjectHash: Compacting FUObjectHashTables data took   1.68ms
+[2026.11.26-16.56.56:572][607]LogWorld: UWorld::CleanupWorld for World_10, bSessionEnded=true, bCleanupResources=true
+[2026.11.26-16.56.56:572][607]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.56.56:630][607]LogUObjectHash: Compacting FUObjectHashTables data took   1.49ms
+[2026.11.26-16.56.58:724][716]LogWorld: UWorld::CleanupWorld for World_12, bSessionEnded=true, bCleanupResources=true
+[2026.11.26-16.56.58:724][716]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.56.59:089][716]LogUObjectHash: Compacting FUObjectHashTables data took   1.28ms
+[2026.11.26-16.56.59:132][717]LogNiagara: Compiling System NiagaraSystem /Game/Fire.Fire took 0.454232 sec (time since issued).
+[2026.11.26-16.57.01:189][822]LogWorld: UWorld::CleanupWorld for World_13, bSessionEnded=true, bCleanupResources=true
+[2026.11.26-16.57.01:189][822]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.57.01:249][822]LogUObjectHash: Compacting FUObjectHashTables data took   1.44ms
+[2026.11.26-16.57.01:376][824]LogNiagara: Compiling System NiagaraSystem /Game/Characters/FireTrail.FireTrail took 0.228211 sec (time since issued).
+[2026.11.26-16.57.02:133][861]LogWorld: UWorld::CleanupWorld for World_14, bSessionEnded=true, bCleanupResources=true
+[2026.11.26-16.57.02:133][861]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.57.02:192][861]LogUObjectHash: Compacting FUObjectHashTables data took   1.41ms
+[2026.11.26-16.57.02:602][881]LogNiagara: Compiling System NiagaraSystem /Game/Characters/Explosion.Explosion took 0.509861 sec (time since issued).
+[2026.11.26-16.57.03:344][921]LogWorld: UWorld::CleanupWorld for World_15, bSessionEnded=true, bCleanupResources=true
+[2026.11.26-16.57.03:344][921]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.57.03:430][921]LogUObjectHash: Compacting FUObjectHashTables data took   1.41ms
+[2026.11.26-16.57.06:082][ 76]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.11.26-16.57.06:082][ 76]LogWorld: UWorld::CleanupWorld for World_16, bSessionEnded=true, bCleanupResources=true
+[2026.11.26-16.57.06:082][ 76]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.57.06:166][ 76]LogUObjectHash: Compacting FUObjectHashTables data took   1.39ms
+[2026.11.26-16.57.53:411][632]LogBlueprint: Compiling Blueprint '/Game/SavePoint.SavePoint'
+[2026.11.26-16.57.53:470][632]LogUObjectHash: Compacting FUObjectHashTables data took   1.48ms
+[2026.11.26-16.57.56:436][801]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.26-16.57.56:446][801]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.11.26-16.57.56:446][801]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.11.26-16.57.56:447][801]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 1.809 ms (total: 79.010 ms)
+[2026.11.26-16.57.56:447][801]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.11.26-16.57.56:447][801]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.26-16.57.56:447][801]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.57.56:464][801]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.11.26-16.57.56:467][801]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 2.567 ms (total: 142.580 ms)
+[2026.11.26-16.57.56:467][801]LogPlayLevel: PIE: StaticDuplicateObject took: (0.018785s)
+[2026.11.26-16.57.56:467][801]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.018824s)
+[2026.11.26-16.57.56:504][801]LogUObjectHash: Compacting FUObjectHashTables data took   1.42ms
+[2026.11.26-16.57.56:510][801]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.11.26-16.57.56:512][801]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.11.26-16.57.56:512][801]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.11.26-16.57.56:512][801]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.11.26-16.57.56:512][801]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.11.26-16.57.56:515][801]LogWorldPartition: Display: WorldPartition initialize took 3.256 ms (total: 1.88 sec)
+[2026.11.26-16.57.56:516][801]LogPlayLevel: PIE: World Init took: (0.005536s)
+[2026.11.26-16.57.56:516][801]LogAudio: Display: Creating Audio Device:                 Id: 62, Scope: Unique, Realtime: True
+[2026.11.26-16.57.56:516][801]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.11.26-16.57.56:516][801]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.26-16.57.56:516][801]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.26-16.57.56:516][801]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.26-16.57.56:516][801]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.26-16.57.56:516][801]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.26-16.57.56:516][801]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.26-16.57.56:516][801]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.26-16.57.56:516][801]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.26-16.57.56:516][801]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.26-16.57.56:516][801]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.26-16.57.56:516][801]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.26-16.57.56:516][801]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.11.26-16.57.56:517][801]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='DELL U2723QE (NVIDIA High Definition Audio)'
+[2026.11.26-16.57.56:518][801]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='DELL U2723QE (NVIDIA High Definition Audio)'
+[2026.11.26-16.57.56:518][801]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='DELL U2723QE (NVIDIA High Definition Audio)'
+[2026.11.26-16.57.56:523][801]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.11.26-16.57.56:523][801]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.11.26-16.57.56:523][801]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.11.26-16.57.56:524][801]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.11.26-16.57.56:527][801]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.11.26-16.57.56:527][801]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.11.26-16.57.56:527][801]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.11.26-16.57.56:527][801]LogAudioMixer: Display: Using Audio Hardware Device DELL U2723QE (NVIDIA High Definition Audio)
+[2026.11.26-16.57.56:527][801]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.26-16.57.56:527][801]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.26-16.57.56:527][801]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.26-16.57.56:527][801]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=62
+[2026.11.26-16.57.56:529][801]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=62
+[2026.11.26-16.57.56:530][801]LogInit: FAudioDevice initialized with ID 62.
+[2026.11.26-16.57.56:530][801]LogAudio: Display: Audio Device (ID: 62) registered with world 'Lvl_FirstPerson'.
+[2026.11.26-16.57.56:530][801]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 62
+[2026.11.26-16.57.56:531][801]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.57.56:534][801]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.11.26-16.57.56:546][801]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 60) at 2026.11.26-16.57.56
+[2026.11.26-16.57.56:547][801]LogWorld: Bringing up level for play took: 0.012867
+[2026.11.26-16.57.56:551][801]LogOnline: OSS: Created online subsystem instance for: :Context_87
+[2026.11.26-16.57.56:551][801]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.11.26-16.57.56:555][801]PIE: Server logged in
+[2026.11.26-16.57.56:557][801]PIE: Play in editor total start time 0.111 seconds.
+[2026.11.26-16.57.56:590][802]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.11.26-16.57.56:990][826]Cmd: DebugManager.CycleToPreviousColumn
+[2026.11.26-16.57.59:488][974]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.57.59:488][974]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.57.59:488][974]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.11.26-16.57.59:489][974]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.11.26-16.57.59:491][974]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.57.59:492][974]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.11.26-16.57.59:503][974]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.26-16.57.59:503][974]LogNiagaraEditor: onPieEnd
+[2026.11.26-16.57.59:510][974]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.57.59:553][974]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.57.59:554][974]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 62
+[2026.11.26-16.57.59:554][974]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=62, StreamState=4
+[2026.11.26-16.57.59:561][974]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.11.26-16.57.59:569][974]LogUObjectHash: Compacting FUObjectHashTables data took   1.79ms
+[2026.11.26-16.57.59:669][975]LogPlayLevel: Display: Destroying online subsystem :Context_87
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: ================================================
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Total job queries 511, among them cache hits 82 (16.05%), DDC hits 381 (74.56%), Duplicates 44 (8.61%)
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Tracking 385 distinct input hashes that result in 281 distinct outputs (72.99%)
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: RAM used: 3.55 MiB of 3.20 GiB budget. Usage: 0.11%
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Shaders Compiled: 11
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Jobs assigned 11, completed 11 (100%)
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Average time worker was idle: 1550.22 s
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Time job spent in pending queue: average 0.04 s, longest 0.08 s
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Job execution time: average 0.71 s, max 1.26 s
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Job life time (pending + execution): average 0.75 s, max 1.27
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Shader code size: total 110.965 KiB, numShaders 11, average 10.087 KiB, min 4.43 KiB, max 22.109 KiB
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 2.12 s
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Jobs were issued in 11 batches (only local compilation was used), average 1.00 jobs/batch
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Average processing rate: 5.18 jobs/sec
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Total thread time: 1.802 s
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Total thread preprocess time: 6.673 s
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Percentage time preprocessing: 370.35%
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Effective parallelization: 0.85 (times faster than compiling all shaders on one thread). Compare with number of workers: 12 - 0.070709
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy (compiled    1 times, average 0.48 sec, max 0.48 sec, min 0.48 sec)
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy (compiled    3 times, average 0.16 sec, max 0.17 sec, min 0.14 sec)
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display:                                               FNiagaraShader (compiled    2 times, average 0.13 sec, max 0.14 sec, min 0.12 sec)
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display:                                                 FLumenCardPS (compiled    1 times, average 0.13 sec, max 0.13 sec, min 0.13 sec)
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy (compiled    3 times, average 0.11 sec, max 0.12 sec, min 0.11 sec)
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display:                                TMaterialCHSFNoLightMapPolicy - 26.88% of total time (compiled    1 times, average 0.48 sec, max 0.48 sec, min 0.48 sec)
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 26.27% of total time (compiled    3 times, average 0.16 sec, max 0.17 sec, min 0.14 sec)
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 18.95% of total time (compiled    3 times, average 0.11 sec, max 0.12 sec, min 0.11 sec)
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display:                                               FNiagaraShader - 14.55% of total time (compiled    2 times, average 0.13 sec, max 0.14 sec, min 0.12 sec)
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display:                                                 FLumenCardPS - 7.13% of total time (compiled    1 times, average 0.13 sec, max 0.13 sec, min 0.13 sec)
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: === Material stats ===
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Materials Translated:    188
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Material Total Translate Time: 0.11 s
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Material Translation Only: 0.04 s (38%)
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: Material Cache Hits: 5 (3%)
+[2026.11.26-16.59.10:597][157]LogShaderCompilers: Display: ================================================
+[2026.11.26-16.59.28:384][160]LogBlueprint: Compiling Blueprint '/Game/SavePoint.SavePoint'
+[2026.11.26-16.59.28:443][160]LogUObjectHash: Compacting FUObjectHashTables data took   1.99ms
+[2026.11.26-16.59.31:310][324]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.26-16.59.31:317][324]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.11.26-16.59.31:317][324]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.11.26-16.59.31:319][324]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 1.729 ms (total: 80.739 ms)
+[2026.11.26-16.59.31:319][324]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.11.26-16.59.31:319][324]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.26-16.59.31:319][324]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.59.31:335][324]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.11.26-16.59.31:338][324]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 2.546 ms (total: 145.126 ms)
+[2026.11.26-16.59.31:338][324]LogPlayLevel: PIE: StaticDuplicateObject took: (0.018973s)
+[2026.11.26-16.59.31:338][324]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.019004s)
+[2026.11.26-16.59.31:372][324]LogUObjectHash: Compacting FUObjectHashTables data took   1.43ms
+[2026.11.26-16.59.31:376][324]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.11.26-16.59.31:379][324]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.11.26-16.59.31:379][324]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.11.26-16.59.31:379][324]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.11.26-16.59.31:379][324]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.11.26-16.59.31:382][324]LogWorldPartition: Display: WorldPartition initialize took 3.160 ms (total: 1.88 sec)
+[2026.11.26-16.59.31:382][324]LogPlayLevel: PIE: World Init took: (0.005250s)
+[2026.11.26-16.59.31:382][324]LogAudio: Display: Creating Audio Device:                 Id: 63, Scope: Unique, Realtime: True
+[2026.11.26-16.59.31:382][324]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.11.26-16.59.31:382][324]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.26-16.59.31:382][324]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.26-16.59.31:382][324]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.26-16.59.31:382][324]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.26-16.59.31:382][324]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.26-16.59.31:382][324]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.26-16.59.31:382][324]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.26-16.59.31:382][324]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.26-16.59.31:382][324]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.26-16.59.31:382][324]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.26-16.59.31:382][324]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.26-16.59.31:382][324]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.11.26-16.59.31:384][324]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='DELL U2723QE (NVIDIA High Definition Audio)'
+[2026.11.26-16.59.31:385][324]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='DELL U2723QE (NVIDIA High Definition Audio)'
+[2026.11.26-16.59.31:385][324]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='DELL U2723QE (NVIDIA High Definition Audio)'
+[2026.11.26-16.59.31:389][324]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.11.26-16.59.31:389][324]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.11.26-16.59.31:389][324]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.11.26-16.59.31:389][324]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.11.26-16.59.31:391][324]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.11.26-16.59.31:391][324]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.11.26-16.59.31:392][324]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.11.26-16.59.31:392][324]LogAudioMixer: Display: Using Audio Hardware Device DELL U2723QE (NVIDIA High Definition Audio)
+[2026.11.26-16.59.31:392][324]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.26-16.59.31:392][324]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.26-16.59.31:392][324]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.26-16.59.31:392][324]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=63
+[2026.11.26-16.59.31:394][324]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=63
+[2026.11.26-16.59.31:395][324]LogInit: FAudioDevice initialized with ID 63.
+[2026.11.26-16.59.31:395][324]LogAudio: Display: Audio Device (ID: 63) registered with world 'Lvl_FirstPerson'.
+[2026.11.26-16.59.31:395][324]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 63
+[2026.11.26-16.59.31:396][324]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.59.31:399][324]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.11.26-16.59.31:411][324]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 60) at 2026.11.26-16.59.31
+[2026.11.26-16.59.31:413][324]LogWorld: Bringing up level for play took: 0.012724
+[2026.11.26-16.59.31:415][324]LogOnline: OSS: Created online subsystem instance for: :Context_88
+[2026.11.26-16.59.31:416][324]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.11.26-16.59.31:420][324]PIE: Server logged in
+[2026.11.26-16.59.31:422][324]PIE: Play in editor total start time 0.105 seconds.
+[2026.11.26-16.59.31:457][325]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.11.26-16.59.32:121][365]Cmd: DebugManager.CycleToPreviousColumn
+[2026.11.26-16.59.36:120][603]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.59.36:120][603]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.59.36:120][603]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.11.26-16.59.36:121][603]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.11.26-16.59.36:124][603]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.59.36:124][603]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.11.26-16.59.36:127][603]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.26-16.59.36:127][603]LogNiagaraEditor: onPieEnd
+[2026.11.26-16.59.36:134][603]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-16.59.36:176][603]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.59.36:177][603]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 63
+[2026.11.26-16.59.36:178][603]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=63, StreamState=4
+[2026.11.26-16.59.36:183][603]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.11.26-16.59.36:191][603]LogUObjectHash: Compacting FUObjectHashTables data took   1.90ms
+[2026.11.26-16.59.36:291][604]LogPlayLevel: Display: Destroying online subsystem :Context_88
+[2026.11.26-16.59.39:411][768]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/SavePoint.SavePoint_C
+[2026.11.26-16.59.39:411][768]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/SavePoint.SavePoint_C
+[2026.11.26-16.59.39:412][768]LogActorFactory: Actor Factory spawned Blueprint /Game/SavePoint.SavePoint as actor: SavePoint_C /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.SavePoint_C_0
+[2026.11.26-16.59.39:413][768]LogActorFactory: Actor Factory spawned Blueprint /Game/SavePoint.SavePoint as actor: SavePoint_C /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.SavePoint_C_0
+[2026.11.26-16.59.40:062][803]LogUObjectHash: Compacting FUObjectHashTables data took   1.40ms
+[2026.11.26-16.59.40:066][803]LogEditorActor: Deleted 0 Actors (0.040 secs)
+[2026.11.26-16.59.40:077][803]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/SavePoint.SavePoint_C
+[2026.11.26-16.59.40:077][803]LogActorFactory: Actor Factory attempting to spawn BlueprintGeneratedClass /Game/SavePoint.SavePoint_C
+[2026.11.26-16.59.40:079][803]LogActorFactory: Actor Factory spawned Blueprint /Game/SavePoint.SavePoint as actor: SavePoint_C /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.SavePoint_C_UAID_D4A2CDAFE7B4A01803_1552827342
+[2026.11.26-16.59.40:080][803]LogActorFactory: Actor Factory spawned Blueprint /Game/SavePoint.SavePoint as actor: SavePoint_C /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.SavePoint_C_UAID_D4A2CDAFE7B4A01803_1552827342
+[2026.11.26-16.59.54:577][605]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.26-16.59.54:586][605]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.11.26-16.59.54:586][605]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.11.26-16.59.54:588][605]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 1.889 ms (total: 82.629 ms)
+[2026.11.26-16.59.54:590][605]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.11.26-16.59.54:590][605]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.26-16.59.54:591][605]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-16.59.54:608][605]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.11.26-16.59.54:611][605]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 2.500 ms (total: 147.626 ms)
+[2026.11.26-16.59.54:611][605]LogPlayLevel: PIE: StaticDuplicateObject took: (0.019694s)
+[2026.11.26-16.59.54:611][605]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.019724s)
+[2026.11.26-16.59.54:649][605]LogUObjectHash: Compacting FUObjectHashTables data took   1.46ms
+[2026.11.26-16.59.54:657][605]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.11.26-16.59.54:658][605]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.11.26-16.59.54:658][605]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.11.26-16.59.54:658][605]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.11.26-16.59.54:658][605]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.11.26-16.59.54:661][605]LogWorldPartition: Display: WorldPartition initialize took 3.158 ms (total: 1.88 sec)
+[2026.11.26-16.59.54:662][605]LogPlayLevel: PIE: World Init took: (0.005228s)
+[2026.11.26-16.59.54:662][605]LogAudio: Display: Creating Audio Device:                 Id: 64, Scope: Unique, Realtime: True
+[2026.11.26-16.59.54:662][605]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.11.26-16.59.54:662][605]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.26-16.59.54:662][605]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.26-16.59.54:662][605]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.26-16.59.54:662][605]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.26-16.59.54:662][605]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.26-16.59.54:662][605]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.26-16.59.54:662][605]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.26-16.59.54:662][605]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.26-16.59.54:662][605]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.26-16.59.54:662][605]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.26-16.59.54:662][605]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.26-16.59.54:662][605]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.11.26-16.59.54:664][605]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='DELL U2723QE (NVIDIA High Definition Audio)'
+[2026.11.26-16.59.54:664][605]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='DELL U2723QE (NVIDIA High Definition Audio)'
+[2026.11.26-16.59.54:665][605]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='DELL U2723QE (NVIDIA High Definition Audio)'
+[2026.11.26-16.59.54:669][605]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.11.26-16.59.54:669][605]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.11.26-16.59.54:669][605]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.11.26-16.59.54:670][605]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.11.26-16.59.54:672][605]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.11.26-16.59.54:672][605]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.11.26-16.59.54:672][605]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.11.26-16.59.54:672][605]LogAudioMixer: Display: Using Audio Hardware Device DELL U2723QE (NVIDIA High Definition Audio)
+[2026.11.26-16.59.54:672][605]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.26-16.59.54:672][605]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.26-16.59.54:672][605]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.26-16.59.54:672][605]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=64
+[2026.11.26-16.59.54:675][605]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=64
+[2026.11.26-16.59.54:676][605]LogInit: FAudioDevice initialized with ID 64.
+[2026.11.26-16.59.54:676][605]LogAudio: Display: Audio Device (ID: 64) registered with world 'Lvl_FirstPerson'.
+[2026.11.26-16.59.54:676][605]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 64
+[2026.11.26-16.59.54:677][605]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-16.59.54:679][605]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.11.26-16.59.54:691][605]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 60) at 2026.11.26-16.59.54
+[2026.11.26-16.59.54:692][605]LogWorld: Bringing up level for play took: 0.012631
+[2026.11.26-16.59.54:695][605]LogOnline: OSS: Created online subsystem instance for: :Context_89
+[2026.11.26-16.59.54:696][605]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.11.26-16.59.54:700][605]PIE: Server logged in
+[2026.11.26-16.59.54:703][605]PIE: Play in editor total start time 0.117 seconds.
+[2026.11.26-16.59.54:738][606]LogRenderer: Recreating Persistent SBTs due to initializer changes: 
+		NumShaderSlotsPerGeometrySegment changed: current: 1 - new: 2
+		NumGeometrySegments changed: current: 0 - new: 512
+[2026.11.26-17.00.30:310][738]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-17.00.30:310][738]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.26-17.00.30:310][738]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.11.26-17.00.30:311][738]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.11.26-17.00.30:314][738]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-17.00.30:314][738]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.11.26-17.00.30:318][738]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.26-17.00.30:318][738]LogNiagaraEditor: onPieEnd
+[2026.11.26-17.00.30:325][738]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.26-17.00.30:369][738]LogAudio: Display: Audio Device unregistered from world 'Lvl_FirstPerson'.
+[2026.11.26-17.00.30:370][738]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 64
+[2026.11.26-17.00.30:370][738]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=64, StreamState=4
+[2026.11.26-17.00.30:376][738]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.11.26-17.00.30:378][738]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.26-17.00.30:383][738]LogUObjectHash: Compacting FUObjectHashTables data took   1.38ms
+[2026.11.26-17.00.30:442][739]LogPlayLevel: Display: Destroying online subsystem :Context_89
+[2026.11.26-17.00.30:676][750]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 8187.266602
+[2026.11.26-17.00.30:822][759]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.26-17.00.30:822][759]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 8187.400391, Update Interval: 320.268555
+[2026.11.26-17.00.31:564][801]LogUObjectHash: Compacting FUObjectHashTables data took   1.41ms
+[2026.11.26-17.00.34:193][801]LogSlate: Window 'Save Content' being destroyed
+[2026.11.26-17.00.34:217][801]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.26-17.00.34:304][801]LogUObjectHash: Compacting FUObjectHashTables data took   0.90ms
+[2026.11.26-17.00.34:341][801]LogUObjectHash: Compacting FUObjectHashTables data took   0.79ms
+[2026.11.26-17.00.34:376][801]LogUObjectHash: Compacting FUObjectHashTables data took   0.78ms
+[2026.11.26-17.00.34:381][801]LogFileHelpers: Saving Package: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter
+[2026.11.26-17.00.34:381][801]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter] ([2] browsable assets)...
+[2026.11.26-17.00.34:381][801]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter]
+[2026.11.26-17.00.34:406][801]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter
+[2026.11.26-17.00.34:406][801]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/BP_FirstPersonCharacterFFD25D3A4BA8C96310E53FBBA74F9F2E.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset'
+[2026.11.26-17.00.34:407][801]LogFileHelpers: Saving Package: /Game/FirstPerson/Blueprints/Dummy
+[2026.11.26-17.00.34:407][801]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/FirstPerson/Blueprints/Dummy] ([2] browsable assets)...
+[2026.11.26-17.00.34:438][801]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/FirstPerson/Blueprints/Dummy.Dummy]
+[2026.11.26-17.00.34:438][801]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/Dummy]
+[2026.11.26-17.00.34:453][801]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/Dummy
+[2026.11.26-17.00.34:453][801]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Dummy7C02F525410FDCAF7501119CF8C9D688.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/FirstPerson/Blueprints/Dummy.uasset'
+[2026.11.26-17.00.34:454][801]LogFileHelpers: Saving Package: /Game/EnemyAI/EnemyAI
+[2026.11.26-17.00.34:454][801]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/EnemyAI/EnemyAI] ([2] browsable assets)...
+[2026.11.26-17.00.34:462][801]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/EnemyAI/EnemyAI.EnemyAI]
+[2026.11.26-17.00.34:462][801]OBJ SavePackage: Finished generating thumbnails for package [/Game/EnemyAI/EnemyAI]
+[2026.11.26-17.00.34:462][801]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/EnemyAI/EnemyAI" FILE="../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/EnemyAI/EnemyAI.uasset" SILENT=true
+[2026.11.26-17.00.34:477][801]LogSavePackage: Moving output files for package: /Game/EnemyAI/EnemyAI
+[2026.11.26-17.00.34:477][801]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/EnemyAI5656562C442D2DCB0964FFB649BB806A.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/EnemyAI/EnemyAI.uasset'
+[2026.11.26-17.00.34:479][801]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/0I/TSVI5M0FZ8KD9BRIJZ7K6R
+[2026.11.26-17.00.34:485][801]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/0I/TSVI5M0FZ8KD9BRIJZ7K6R
+[2026.11.26-17.00.34:486][801]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/TSVI5M0FZ8KD9BRIJZ7K6R3521ED1649BD8515DAEE74823B93557A.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/0I/TSVI5M0FZ8KD9BRIJZ7K6R.uasset'
+[2026.11.26-17.00.34:487][801]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/9D/UIKMUWY5VJCWFPOQLH46IT
+[2026.11.26-17.00.34:491][801]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/9D/UIKMUWY5VJCWFPOQLH46IT
+[2026.11.26-17.00.34:491][801]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/UIKMUWY5VJCWFPOQLH46IT600D1B9F42664F5049DE4581969C64B9.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/9D/UIKMUWY5VJCWFPOQLH46IT.uasset'
+[2026.11.26-17.00.34:493][801]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/T8/126TPEZMTIZJDP7BYRK3AV
+[2026.11.26-17.00.34:497][801]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/T8/126TPEZMTIZJDP7BYRK3AV
+[2026.11.26-17.00.34:497][801]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/126TPEZMTIZJDP7BYRK3AV67BAE0744D38AAC7927F9F919CA1C76F.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/T8/126TPEZMTIZJDP7BYRK3AV.uasset'
+[2026.11.26-17.00.34:501][801]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/4L/M4EW0CDI0BEP5B9G7Q1JTT
+[2026.11.26-17.00.34:505][801]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/4L/M4EW0CDI0BEP5B9G7Q1JTT
+[2026.11.26-17.00.34:505][801]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/M4EW0CDI0BEP5B9G7Q1JTT29D87AAB48C3E72780CAEAB3206FC788.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/4L/M4EW0CDI0BEP5B9G7Q1JTT.uasset'
+[2026.11.26-17.00.34:506][801]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/RQ/G5C8WE93FD41VOSDIOUYYN
+[2026.11.26-17.00.34:511][801]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/RQ/G5C8WE93FD41VOSDIOUYYN
+[2026.11.26-17.00.34:511][801]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/G5C8WE93FD41VOSDIOUYYN66D239E44F50F6B06E1ADABB13FCB699.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/RQ/G5C8WE93FD41VOSDIOUYYN.uasset'
+[2026.11.26-17.00.34:513][801]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/GE/B9VJR3TQI3LBONLDZ5EPG6
+[2026.11.26-17.00.34:518][801]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/GE/B9VJR3TQI3LBONLDZ5EPG6
+[2026.11.26-17.00.34:518][801]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/B9VJR3TQI3LBONLDZ5EPG670B99BDC4B5D2D57865302A0A8D0F321.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/GE/B9VJR3TQI3LBONLDZ5EPG6.uasset'
+[2026.11.26-17.00.34:519][801]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/HI/L0FH1J0I2B4EG6HHM6FN4M
+[2026.11.26-17.00.34:525][801]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/HI/L0FH1J0I2B4EG6HHM6FN4M
+[2026.11.26-17.00.34:525][801]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/L0FH1J0I2B4EG6HHM6FN4MF192D7344E0D83A444063CA98AF1818F.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/HI/L0FH1J0I2B4EG6HHM6FN4M.uasset'
+[2026.11.26-17.00.34:526][801]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/IE/O8L3C83DLN4VNFK4584BDV
+[2026.11.26-17.00.34:531][801]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/IE/O8L3C83DLN4VNFK4584BDV
+[2026.11.26-17.00.34:532][801]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/O8L3C83DLN4VNFK4584BDV716FD37E4F6D7E1EE95268905C1CC444.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/IE/O8L3C83DLN4VNFK4584BDV.uasset'
+[2026.11.26-17.00.34:532][801]LogFileHelpers: Saving Package: /Game/SavePoint
+[2026.11.26-17.00.34:533][801]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/SavePoint] ([2] browsable assets)...
+[2026.11.26-17.00.34:533][801]OBJ SavePackage: Finished generating thumbnails for package [/Game/SavePoint]
+[2026.11.26-17.00.34:533][801]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/SavePoint" FILE="../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/SavePoint.uasset" SILENT=true
+[2026.11.26-17.00.34:539][801]LogSavePackage: Moving output files for package: /Game/SavePoint
+[2026.11.26-17.00.34:539][801]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/SavePointBE7970FC4EE08B27F820D89748D0E811.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/SavePoint.uasset'
+[2026.11.26-17.00.34:542][801]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/K8/TE6R0UG90QUXCESI8KALYK
+[2026.11.26-17.00.34:547][801]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/K8/TE6R0UG90QUXCESI8KALYK
+[2026.11.26-17.00.34:547][801]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/TE6R0UG90QUXCESI8KALYKF62C5FEC414DC9DD28EB48913F61B141.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/K8/TE6R0UG90QUXCESI8KALYK.uasset'
+[2026.11.26-17.00.34:558][801]LogFileHelpers: InternalPromptForCheckoutAndSave took 340.535 ms (total: 1.46 sec)
+[2026.11.26-17.00.34:632][801]LogContentValidation: Enabled validators:
+[2026.11.26-17.00.34:633][801]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.26-17.00.34:633][801]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.11.26-17.00.34:633][801]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.26-17.00.34:633][801]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.26-17.00.34:633][801]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.26-17.00.34:633][801]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.26-17.00.34:633][801]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.26-17.00.34:633][801]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.11.26-17.00.34:633][801]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.11.26-17.00.34:633][801]LogContentValidation: Display: Starting to validate 5 assets (9 associated objects such as actors)
+[2026.11.26-17.00.34:633][801]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.11.26-17.00.34:633][801]AssetCheck: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter Validating asset
+[2026.11.26-17.00.34:633][801]AssetCheck: /Game/FirstPerson/Blueprints/Dummy Validating asset
+[2026.11.26-17.00.34:633][801]AssetCheck: /Game/EnemyAI/EnemyAI Validating asset
+[2026.11.26-17.00.34:633][801]AssetCheck: /Game/SavePoint Validating asset
+[2026.11.26-17.00.34:633][801]AssetCheck: /Game/FirstPerson/Lvl_FirstPerson Validating asset
+[2026.11.26-17.00.34:633][801]LogContentValidation: Validated asset counts for 9 validators:
+[2026.11.26-17.00.34:634][801]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.11.26-17.00.34:634][801]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.11.26-17.00.34:634][801]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 5
+[2026.11.26-17.00.34:634][801]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.11.26-17.00.34:634][801]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.11.26-17.00.34:634][801]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.11.26-17.00.34:634][801]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.11.26-17.00.34:634][801]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.11.26-17.00.34:634][801]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.11.26-17.00.34:690][801]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/SourceControl/UncontrolledChangelists.json
