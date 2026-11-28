@@ -10100,3 +10100,71 @@ Stack:
 [2026.11.28-00.09.58:447][538]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 11677.652344
 [2026.11.28-00.09.59:441][541]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.11.28-00.09.59:441][541]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 11678.311523, Update Interval: 329.889221
+[2026.11.28-00.10.29:219][768]LogUObjectHash: Compacting FUObjectHashTables data took   4.43ms
+[2026.11.28-00.10.33:246][768]LogSlate: Window 'Save Content' being destroyed
+[2026.11.28-00.10.33:259][768]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.28-00.10.33:322][768]LogFileHelpers: Saving Package: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter
+[2026.11.28-00.10.33:323][768]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter] ([2] browsable assets)...
+[2026.11.28-00.10.33:417][768]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter]
+[2026.11.28-00.10.33:417][768]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter]
+[2026.11.28-00.10.33:528][768]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter
+[2026.11.28-00.10.33:528][768]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/BP_FirstPersonCharacter5283B78B4BF64FB459F94FB16FCD53EF.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset'
+[2026.11.28-00.10.33:530][768]LogFileHelpers: Saving Package: /Game/EnemyAI/EnemyAI
+[2026.11.28-00.10.33:530][768]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/EnemyAI/EnemyAI] ([2] browsable assets)...
+[2026.11.28-00.10.33:554][768]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/EnemyAI/EnemyAI.EnemyAI]
+[2026.11.28-00.10.33:554][768]OBJ SavePackage: Finished generating thumbnails for package [/Game/EnemyAI/EnemyAI]
+[2026.11.28-00.10.33:554][768]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/EnemyAI/EnemyAI" FILE="D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/EnemyAI/EnemyAI.uasset" SILENT=true
+[2026.11.28-00.10.33:656][768]LogSavePackage: Moving output files for package: /Game/EnemyAI/EnemyAI
+[2026.11.28-00.10.33:656][768]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/EnemyAI7A37992F4F5BDD7D72A6449070FFFD3B.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/EnemyAI/EnemyAI.uasset'
+[2026.11.28-00.10.33:658][768]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/0I/TSVI5M0FZ8KD9BRIJZ7K6R
+[2026.11.28-00.10.33:680][768]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/0I/TSVI5M0FZ8KD9BRIJZ7K6R
+[2026.11.28-00.10.33:681][768]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/TSVI5M0FZ8KD9BRIJZ7K6R9B6F1E1B494F8EE5173035AD0DCFB088.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/0I/TSVI5M0FZ8KD9BRIJZ7K6R.uasset'
+[2026.11.28-00.10.33:682][768]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/9D/UIKMUWY5VJCWFPOQLH46IT
+[2026.11.28-00.10.33:686][768]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/9D/UIKMUWY5VJCWFPOQLH46IT
+[2026.11.28-00.10.33:687][768]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/UIKMUWY5VJCWFPOQLH46ITC03FB4764FABE77E26EA7181EED5899E.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/9D/UIKMUWY5VJCWFPOQLH46IT.uasset'
+[2026.11.28-00.10.33:688][768]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/T8/126TPEZMTIZJDP7BYRK3AV
+[2026.11.28-00.10.33:738][768]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/T8/126TPEZMTIZJDP7BYRK3AV
+[2026.11.28-00.10.33:739][768]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/126TPEZMTIZJDP7BYRK3AVF78892E74B8D0F591805DD8E87F90F05.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/T8/126TPEZMTIZJDP7BYRK3AV.uasset'
+[2026.11.28-00.10.33:740][768]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/4L/M4EW0CDI0BEP5B9G7Q1JTT
+[2026.11.28-00.10.33:743][768]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/4L/M4EW0CDI0BEP5B9G7Q1JTT
+[2026.11.28-00.10.33:743][768]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/M4EW0CDI0BEP5B9G7Q1JTTFA2FDD1749D3DBA4F863F19C641BDB98.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/4L/M4EW0CDI0BEP5B9G7Q1JTT.uasset'
+[2026.11.28-00.10.33:744][768]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/RQ/G5C8WE93FD41VOSDIOUYYN
+[2026.11.28-00.10.33:775][768]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/RQ/G5C8WE93FD41VOSDIOUYYN
+[2026.11.28-00.10.33:775][768]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/G5C8WE93FD41VOSDIOUYYNDFA3C4FA49AB25FB96E0548D76AD4CA8.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/RQ/G5C8WE93FD41VOSDIOUYYN.uasset'
+[2026.11.28-00.10.33:776][768]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/GE/B9VJR3TQI3LBONLDZ5EPG6
+[2026.11.28-00.10.33:780][768]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/GE/B9VJR3TQI3LBONLDZ5EPG6
+[2026.11.28-00.10.33:780][768]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/B9VJR3TQI3LBONLDZ5EPG658DD4E7D4552E00D03A0EF9C61EF68D7.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/GE/B9VJR3TQI3LBONLDZ5EPG6.uasset'
+[2026.11.28-00.10.33:781][768]LogFileHelpers: Saving Package: /Game/EnemyAI/HP_Orb
+[2026.11.28-00.10.33:781][768]OBJ SavePackage: Generating thumbnails for [2] asset(s) in package [/Game/EnemyAI/HP_Orb] ([2] browsable assets)...
+[2026.11.28-00.10.33:801][768]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/EnemyAI/HP_Orb.HP_Orb]
+[2026.11.28-00.10.33:801][768]OBJ SavePackage: Finished generating thumbnails for package [/Game/EnemyAI/HP_Orb]
+[2026.11.28-00.10.33:801][768]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/EnemyAI/HP_Orb" FILE="D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/EnemyAI/HP_Orb.uasset" SILENT=true
+[2026.11.28-00.10.33:835][768]LogSavePackage: Moving output files for package: /Game/EnemyAI/HP_Orb
+[2026.11.28-00.10.33:836][768]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/HP_Orb201D42A04BC5A50FEF86E193BEAB984B.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/EnemyAI/HP_Orb.uasset'
+[2026.11.28-00.10.33:857][768]LogFileHelpers: InternalPromptForCheckoutAndSave took 597.344 ms (total: 5.87 sec)
+[2026.11.28-00.10.34:179][768]LogContentValidation: Enabled validators:
+[2026.11.28-00.10.34:179][768]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.28-00.10.34:179][768]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.11.28-00.10.34:179][768]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.28-00.10.34:179][768]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.28-00.10.34:179][768]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.28-00.10.34:179][768]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.28-00.10.34:179][768]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.28-00.10.34:179][768]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.11.28-00.10.34:179][768]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.11.28-00.10.34:179][768]LogContentValidation: Display: Starting to validate 4 assets (6 associated objects such as actors)
+[2026.11.28-00.10.34:179][768]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.11.28-00.10.34:179][768]AssetCheck: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter Validating asset
+[2026.11.28-00.10.34:180][768]AssetCheck: /Game/EnemyAI/EnemyAI Validating asset
+[2026.11.28-00.10.34:180][768]AssetCheck: /Game/FirstPerson/Lvl_FirstPerson Validating asset
+[2026.11.28-00.10.34:180][768]AssetCheck: /Game/EnemyAI/HP_Orb Validating asset
+[2026.11.28-00.10.34:180][768]LogContentValidation: Validated asset counts for 9 validators:
+[2026.11.28-00.10.34:180][768]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.11.28-00.10.34:180][768]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.11.28-00.10.34:180][768]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 4
+[2026.11.28-00.10.34:180][768]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.11.28-00.10.34:180][768]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.11.28-00.10.34:181][768]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.11.28-00.10.34:181][768]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.11.28-00.10.34:181][768]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.11.28-00.10.34:181][768]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
