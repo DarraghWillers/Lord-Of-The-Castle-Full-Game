@@ -10168,3 +10168,225 @@ Stack:
 [2026.11.28-00.10.34:181][768]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
 [2026.11.28-00.10.34:181][768]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
 [2026.11.28-00.10.34:181][768]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.11.28-00.11.50:600][496]Cmd: EDIT COPY
+[2026.11.28-00.11.51:203][513]Cmd: EDIT PASTE
+[2026.11.28-00.12.01:117][816]Cmd: EDIT COPY
+[2026.11.28-00.12.01:707][833]Cmd: EDIT PASTE
+[2026.11.28-00.12.19:746][353]Cmd: EDIT COPY
+[2026.11.28-00.12.20:413][375]Cmd: EDIT PASTE
+[2026.11.28-00.13.27:514][415]Cmd: TRANSACTION UNDO
+[2026.11.28-00.13.27:514][415]LogEditorTransaction: Undo Transform
+[2026.11.28-00.13.28:000][415]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_22:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.28:005][415]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_32:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.29:206][452]Cmd: TRANSACTION UNDO
+[2026.11.28-00.13.29:206][452]LogEditorTransaction: Undo Transform
+[2026.11.28-00.13.29:685][452]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_22:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.29:689][452]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_32:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.36:392][659]Cmd: TRANSACTION UNDO
+[2026.11.28-00.13.36:392][659]LogEditorTransaction: Undo Transform
+[2026.11.28-00.13.36:821][659]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_22:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.36:827][659]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_32:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.37:390][677]Cmd: TRANSACTION UNDO
+[2026.11.28-00.13.37:390][677]LogEditorTransaction: Undo Transform
+[2026.11.28-00.13.37:844][677]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_22:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.37:849][677]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_32:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.38:986][719]Cmd: TRANSACTION UNDO
+[2026.11.28-00.13.38:986][719]LogEditorTransaction: Undo Transform
+[2026.11.28-00.13.39:446][719]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_22:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.39:452][719]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_32:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.39:638][725]Cmd: TRANSACTION UNDO
+[2026.11.28-00.13.39:638][725]LogEditorTransaction: Undo Transform
+[2026.11.28-00.13.40:041][725]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_22:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.40:046][725]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_32:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.40:116][726]Cmd: TRANSACTION UNDO
+[2026.11.28-00.13.40:116][726]LogEditorTransaction: Undo Transform
+[2026.11.28-00.13.40:504][726]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_22:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.40:509][726]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_32:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.44:169][835]Cmd: TRANSACTION REDO
+[2026.11.28-00.13.44:170][835]LogEditorTransaction: Redo Transform
+[2026.11.28-00.13.44:607][835]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_22:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.44:614][835]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_32:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.44:650][835]Cmd: TRANSACTION REDO
+[2026.11.28-00.13.44:650][835]LogEditorTransaction: Redo Transform
+[2026.11.28-00.13.45:070][835]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_22:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.45:076][835]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_32:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.45:091][835]Cmd: TRANSACTION REDO
+[2026.11.28-00.13.45:091][835]LogEditorTransaction: Redo Transform
+[2026.11.28-00.13.45:557][835]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_22:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.45:564][835]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_32:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.45:580][835]Cmd: TRANSACTION REDO
+[2026.11.28-00.13.45:580][835]LogEditorTransaction: Redo Transform
+[2026.11.28-00.13.46:069][835]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_22:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.46:075][835]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_32:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.46:093][835]Cmd: TRANSACTION REDO
+[2026.11.28-00.13.46:094][835]LogEditorTransaction: Redo Transform
+[2026.11.28-00.13.46:521][835]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_22:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.46:526][835]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_32:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.46:544][835]Cmd: TRANSACTION REDO
+[2026.11.28-00.13.46:544][835]LogEditorTransaction: Redo Transform
+[2026.11.28-00.13.46:974][835]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_22:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.46:980][835]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_32:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.46:987][835]Cmd: TRANSACTION REDO
+[2026.11.28-00.13.46:987][835]LogEditorTransaction: Redo Transform
+[2026.11.28-00.13.47:387][835]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_22:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.47:392][835]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_32:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2026.11.28-00.13.57:216][102]Cmd: EDIT COPY
+[2026.11.28-00.13.57:770][118]Cmd: EDIT PASTE
+[2026.11.28-00.14.35:888][181]Cmd: DELETE
+[2026.11.28-00.14.35:888][181]Cmd: ACTOR DELETE
+[2026.11.28-00.14.35:906][181]LogEditorActor: Deleted Actor: StaticMeshActor
+[2026.11.28-00.14.35:995][181]LogUObjectHash: Compacting FUObjectHashTables data took   5.11ms
+[2026.11.28-00.14.36:004][181]LogEditorActor: Deleted 1 Actors (0.115 secs)
+[2026.11.28-00.15.10:002][227]Cmd: EDIT COPY
+[2026.11.28-00.15.10:594][246]Cmd: EDIT PASTE
+[2026.11.28-00.15.28:237][777]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.11.28-00.15.28:261][777]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.11.28-00.15.28:261][777]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.11.28-00.15.28:283][777]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 22.558 ms (total: 298.934 ms)
+[2026.11.28-00.15.28:283][777]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.11.28-00.15.28:283][777]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.11.28-00.15.28:284][777]LogPlayLevel: Display: Creating online subsystem for client :Context_94
+[2026.11.28-00.15.28:290][777]LogOnline: OSS: Created online subsystem instance for: :Context_94
+[2026.11.28-00.15.28:328][778]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.28-00.15.28:406][778]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.11.28-00.15.28:420][778]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 13.703 ms (total: 663.894 ms)
+[2026.11.28-00.15.28:420][778]LogPlayLevel: PIE: StaticDuplicateObject took: (0.092516s)
+[2026.11.28-00.15.28:421][778]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.092601s)
+[2026.11.28-00.15.28:497][778]LogUObjectHash: Compacting FUObjectHashTables data took   5.34ms
+[2026.11.28-00.15.28:504][778]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.11.28-00.15.28:508][778]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.11.28-00.15.28:508][778]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.11.28-00.15.28:508][778]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.11.28-00.15.28:508][778]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.11.28-00.15.28:524][778]LogWorldPartition: Display: WorldPartition initialize took 15.409 ms (total: 2.09 sec)
+[2026.11.28-00.15.28:524][778]LogPlayLevel: PIE: World Init took: (0.020317s)
+[2026.11.28-00.15.28:524][778]LogAudio: Display: Creating Audio Device:                 Id: 57, Scope: Unique, Realtime: True
+[2026.11.28-00.15.28:524][778]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.11.28-00.15.28:524][778]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.11.28-00.15.28:525][778]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.11.28-00.15.28:525][778]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.11.28-00.15.28:525][778]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.11.28-00.15.28:525][778]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.11.28-00.15.28:525][778]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.11.28-00.15.28:525][778]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.11.28-00.15.28:525][778]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.11.28-00.15.28:525][778]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.11.28-00.15.28:525][778]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.11.28-00.15.28:525][778]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.11.28-00.15.28:525][778]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.11.28-00.15.28:544][778]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='19W_LCD_TV (NVIDIA High Definition Audio)'
+[2026.11.28-00.15.28:547][778]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone (Steam Streaming Microphone)'
+[2026.11.28-00.15.28:550][778]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='19W_LCD_TV (NVIDIA High Definition Audio)'
+[2026.11.28-00.15.28:553][778]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone (Steam Streaming Microphone)'
+[2026.11.28-00.15.28:556][778]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (Steam Streaming Microphone)'
+[2026.11.28-00.15.28:559][778]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone (Steam Streaming Microphone)'
+[2026.11.28-00.15.28:569][778]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.11.28-00.15.28:569][778]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.11.28-00.15.28:569][778]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.11.28-00.15.28:571][778]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.11.28-00.15.28:575][778]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.11.28-00.15.28:575][778]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.11.28-00.15.28:575][778]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.11.28-00.15.28:575][778]LogAudioMixer: Display: Using Audio Hardware Device 19W_LCD_TV (NVIDIA High Definition Audio)
+[2026.11.28-00.15.28:576][778]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.11.28-00.15.28:576][778]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.11.28-00.15.28:576][778]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.11.28-00.15.28:577][778]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=57
+[2026.11.28-00.15.28:583][778]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=57
+[2026.11.28-00.15.28:588][778]LogInit: FAudioDevice initialized with ID 57.
+[2026.11.28-00.15.28:589][778]LogAudio: Display: Audio Device (ID: 57) registered with world 'Lvl_FirstPerson'.
+[2026.11.28-00.15.28:589][778]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 57
+[2026.11.28-00.15.28:590][778]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-00.15.28:596][778]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.11.28-00.15.28:630][778]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 0) at 2026.11.28-00.15.28
+[2026.11.28-00.15.28:636][778]LogWorld: Bringing up level for play took: 0.038967
+[2026.11.28-00.15.28:637][778]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.11.28-00.15.28:645][778]PIE: Server logged in
+[2026.11.28-00.15.28:649][778]PIE: Play in editor total start time 0.388 seconds.
+[2026.11.28-00.15.56:708][ 47]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-00.15.56:708][ 47]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.11.28-00.15.56:709][ 47]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.11.28-00.15.56:712][ 47]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.11.28-00.15.56:720][ 47]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-00.15.56:720][ 47]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.11.28-00.15.56:729][ 47]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.11.28-00.15.56:744][ 47]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.11.28-00.15.56:837][ 47]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.11.28-00.15.56:839][ 47]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 57
+[2026.11.28-00.15.56:996][ 47]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=57, StreamState=4
+[2026.11.28-00.15.57:032][ 47]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.11.28-00.15.57:062][ 47]LogUObjectHash: Compacting FUObjectHashTables data took   3.81ms
+[2026.11.28-00.15.57:164][ 48]LogPlayLevel: Display: Destroying online subsystem :Context_94
+[2026.11.28-00.15.59:140][111]LogUObjectHash: Compacting FUObjectHashTables data took   4.24ms
+[2026.11.28-00.16.00:563][111]LogSlate: Window 'Save Content' being destroyed
+[2026.11.28-00.16.00:589][111]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.28-00.16.00:653][111]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/FO/DD6EXICOG71LNXSN5QSO2O
+[2026.11.28-00.16.00:660][111]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/FO/DD6EXICOG71LNXSN5QSO2O
+[2026.11.28-00.16.00:660][111]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/DD6EXICOG71LNXSN5QSO2ODD124A134B24802E1992F4843858C1EB.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/FO/DD6EXICOG71LNXSN5QSO2O.uasset'
+[2026.11.28-00.16.00:662][111]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/8O/TUPMUNAN0YPKJYPLMPXWIR
+[2026.11.28-00.16.00:670][111]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/8O/TUPMUNAN0YPKJYPLMPXWIR
+[2026.11.28-00.16.00:670][111]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/TUPMUNAN0YPKJYPLMPXWIR8889703146905AA2C6A604B970C2A117.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/A/8O/TUPMUNAN0YPKJYPLMPXWIR.uasset'
+[2026.11.28-00.16.00:672][111]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/HC/ZJNKXROT56I3WUYIR6EP66
+[2026.11.28-00.16.00:725][111]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/HC/ZJNKXROT56I3WUYIR6EP66
+[2026.11.28-00.16.00:725][111]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/ZJNKXROT56I3WUYIR6EP663200B48F44721C31F8AD23BCD029468C.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/D/HC/ZJNKXROT56I3WUYIR6EP66.uasset'
+[2026.11.28-00.16.00:748][111]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/1G/3EZ2XD9ZK52OQQDPHW2W6H
+[2026.11.28-00.16.00:757][111]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/1G/3EZ2XD9ZK52OQQDPHW2W6H
+[2026.11.28-00.16.00:757][111]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/3EZ2XD9ZK52OQQDPHW2W6H379616BB4B6CF5B24CD79BB5B5FAE9A3.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/1G/3EZ2XD9ZK52OQQDPHW2W6H.uasset'
+[2026.11.28-00.16.00:759][111]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/AX/9I8DQCONI0FM8A9S89LNZ8
+[2026.11.28-00.16.00:768][111]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/AX/9I8DQCONI0FM8A9S89LNZ8
+[2026.11.28-00.16.00:768][111]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/9I8DQCONI0FM8A9S89LNZ8C863DB3F4371EF04FC61878F79FA456A.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/E/AX/9I8DQCONI0FM8A9S89LNZ8.uasset'
+[2026.11.28-00.16.00:772][111]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/SC/4QYWJ787TQ5U4SSIS08EO0
+[2026.11.28-00.16.00:782][111]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/SC/4QYWJ787TQ5U4SSIS08EO0
+[2026.11.28-00.16.00:782][111]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/4QYWJ787TQ5U4SSIS08EO0B6343A8847C8E2EC80165CBC3DBA2CE7.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/SC/4QYWJ787TQ5U4SSIS08EO0.uasset'
+[2026.11.28-00.16.00:784][111]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/K8/9R6227PBNI8MT5AN4HU51R
+[2026.11.28-00.16.00:793][111]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/K8/9R6227PBNI8MT5AN4HU51R
+[2026.11.28-00.16.00:793][111]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/9R6227PBNI8MT5AN4HU51R2AD4ED9947A07D979C5601A14892E1A3.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/K8/9R6227PBNI8MT5AN4HU51R.uasset'
+[2026.11.28-00.16.00:795][111]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/SB/JP5VHXWI6IK3PI96OURK8F
+[2026.11.28-00.16.00:805][111]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/SB/JP5VHXWI6IK3PI96OURK8F
+[2026.11.28-00.16.00:805][111]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/JP5VHXWI6IK3PI96OURK8FFEF3E65D47D0983B30B2A2AA922C6F19.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/SB/JP5VHXWI6IK3PI96OURK8F.uasset'
+[2026.11.28-00.16.00:807][111]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/AD/7XXQGS0QW919DZ62CEKJXN
+[2026.11.28-00.16.00:819][111]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/AD/7XXQGS0QW919DZ62CEKJXN
+[2026.11.28-00.16.00:819][111]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/7XXQGS0QW919DZ62CEKJXN2BC298DF49B1ACB8E11AAAB4F554FFBF.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/AD/7XXQGS0QW919DZ62CEKJXN.uasset'
+[2026.11.28-00.16.00:824][111]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/MM/DW5YUWAGEI3O7TACIXAEGN
+[2026.11.28-00.16.00:834][111]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/MM/DW5YUWAGEI3O7TACIXAEGN
+[2026.11.28-00.16.00:834][111]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/DW5YUWAGEI3O7TACIXAEGNAC24E2A04FE93EBF839246B5F3279BA7.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/MM/DW5YUWAGEI3O7TACIXAEGN.uasset'
+[2026.11.28-00.16.00:837][111]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/3P/UVXAWAOY2E3MU84WY9DUAK
+[2026.11.28-00.16.00:882][111]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/3P/UVXAWAOY2E3MU84WY9DUAK
+[2026.11.28-00.16.00:882][111]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/UVXAWAOY2E3MU84WY9DUAKFD833A294A90BD7ADD78BCBE298EF05B.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/7/3P/UVXAWAOY2E3MU84WY9DUAK.uasset'
+[2026.11.28-00.16.00:885][111]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/P4/UP3L3AL7XL0NFTI83ZGPT6
+[2026.11.28-00.16.00:896][111]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/P4/UP3L3AL7XL0NFTI83ZGPT6
+[2026.11.28-00.16.00:896][111]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/UP3L3AL7XL0NFTI83ZGPT67457FCBC48164AB0E7BDDF827F6E29F7.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/P4/UP3L3AL7XL0NFTI83ZGPT6.uasset'
+[2026.11.28-00.16.00:898][111]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/J3/A532JU6KDAP1FX1V1ZT7Q4
+[2026.11.28-00.16.00:910][111]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/J3/A532JU6KDAP1FX1V1ZT7Q4
+[2026.11.28-00.16.00:910][111]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/A532JU6KDAP1FX1V1ZT7Q41BBEB7DA4C110049C0A545840AB097E6.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/2/J3/A532JU6KDAP1FX1V1ZT7Q4.uasset'
+[2026.11.28-00.16.00:914][111]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/ER/L8ATPQ9XSDISCX0WW619VK
+[2026.11.28-00.16.00:925][111]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/ER/L8ATPQ9XSDISCX0WW619VK
+[2026.11.28-00.16.00:925][111]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/L8ATPQ9XSDISCX0WW619VKA605502C44C8502AF10AB780E70AFF99.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/ER/L8ATPQ9XSDISCX0WW619VK.uasset'
+[2026.11.28-00.16.00:957][111]LogFileHelpers: InternalPromptForCheckoutAndSave took 368.521 ms (total: 6.24 sec)
+[2026.11.28-00.16.01:037][111]LogContentValidation: Enabled validators:
+[2026.11.28-00.16.01:037][111]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.28-00.16.01:037][111]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.11.28-00.16.01:037][111]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.28-00.16.01:037][111]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.28-00.16.01:037][111]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.28-00.16.01:037][111]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.28-00.16.01:037][111]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.28-00.16.01:037][111]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.11.28-00.16.01:037][111]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.11.28-00.16.01:037][111]LogContentValidation: Display: Starting to validate 1 assets (14 associated objects such as actors)
+[2026.11.28-00.16.01:037][111]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.11.28-00.16.01:037][111]AssetCheck: /Game/FirstPerson/Lvl_FirstPerson Validating asset
+[2026.11.28-00.16.01:037][111]LogContentValidation: Validated asset counts for 9 validators:
+[2026.11.28-00.16.01:037][111]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.11.28-00.16.01:037][111]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.11.28-00.16.01:037][111]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 1
+[2026.11.28-00.16.01:037][111]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.11.28-00.16.01:037][111]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.11.28-00.16.01:037][111]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.11.28-00.16.01:037][111]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.11.28-00.16.01:037][111]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.11.28-00.16.01:037][111]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.11.28-00.16.01:085][111]LogSourceControl: Display: Uncontrolled Changelist persistency file saved D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/SourceControl/UncontrolledChangelists.json
+[2026.11.28-00.16.07:806][161]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 12046.997070
+[2026.11.28-00.16.08:806][164]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.28-00.16.08:806][164]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 12047.664062, Update Interval: 324.165161
