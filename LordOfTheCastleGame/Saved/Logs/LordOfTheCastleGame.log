@@ -15240,3 +15240,190 @@ Stack:
 [2026.11.30-17.31.00:390][ 19]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
 [2026.11.30-17.31.00:397][ 19]LogUObjectHash: Compacting FUObjectHashTables data took   1.58ms
 [2026.11.30-17.31.00:546][ 20]LogPlayLevel: Display: Destroying online subsystem :Context_122
+[2026.11.30-17.36.46:877][134]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 16634.205078
+[2026.11.30-17.36.47:874][137]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.30-17.36.47:874][137]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 16634.869141, Update Interval: 346.297791
+[2026.11.30-17.37.53:957][335]LogUObjectHash: Compacting FUObjectHashTables data took   2.28ms
+[2026.11.30-17.37.53:972][335]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/47/K56V4QG3INFW0XS6XOB4E8_Auto3
+[2026.11.30-17.37.53:972][335]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/K56V4QG3INFW0XS6XOB4E8_Auto33F58ECF94AC3F61088A611BDDEE5D5E3.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/47/K56V4QG3INFW0XS6XOB4E8_Auto3.uasset'
+[2026.11.30-17.37.53:983][335]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/0L/DB6G9T2ZPBM7VER68MU6XG_Auto3
+[2026.11.30-17.37.53:983][335]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/DB6G9T2ZPBM7VER68MU6XG_Auto345B0AD20407D266A4A2C219602B98C6E.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/0L/DB6G9T2ZPBM7VER68MU6XG_Auto3.uasset'
+[2026.11.30-17.37.53:988][335]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/4L/M4EW0CDI0BEP5B9G7Q1JTT_Auto3
+[2026.11.30-17.37.53:988][335]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/M4EW0CDI0BEP5B9G7Q1JTT_Auto3611F8F6240E9DAE077BC41BD001D3712.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/4L/M4EW0CDI0BEP5B9G7Q1JTT_Auto3.uasset'
+[2026.11.30-17.37.53:996][335]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/9D/UIKMUWY5VJCWFPOQLH46IT_Auto3
+[2026.11.30-17.37.53:996][335]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/UIKMUWY5VJCWFPOQLH46IT_Auto3B725BFB143896BB848D6B5B98A6FEEDD.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/9D/UIKMUWY5VJCWFPOQLH46IT_Auto3.uasset'
+[2026.11.30-17.37.54:002][335]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/0I/TSVI5M0FZ8KD9BRIJZ7K6R_Auto3
+[2026.11.30-17.37.54:002][335]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/TSVI5M0FZ8KD9BRIJZ7K6R_Auto3371B282A489D54815BE0C9BB8C8A26BE.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/0I/TSVI5M0FZ8KD9BRIJZ7K6R_Auto3.uasset'
+[2026.11.30-17.37.54:009][335]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/34/AQXWFH90DQO9Q7UCD2TTW5_Auto3
+[2026.11.30-17.37.54:009][335]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/AQXWFH90DQO9Q7UCD2TTW5_Auto3DB46761947B80867ECD7A992D9416655.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/34/AQXWFH90DQO9Q7UCD2TTW5_Auto3.uasset'
+[2026.11.30-17.37.54:017][335]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/RQ/G5C8WE93FD41VOSDIOUYYN_Auto3
+[2026.11.30-17.37.54:017][335]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/G5C8WE93FD41VOSDIOUYYN_Auto379B8CDAA4320860CF2FF97A4D69293AD.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Autosaves/Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/RQ/G5C8WE93FD41VOSDIOUYYN_Auto3.uasset'
+[2026.11.30-17.37.54:018][335]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/FirstPerson/Lvl_FirstPerson' took 0.102
+[2026.11.30-17.37.54:018][335]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.102
+[2026.11.30-17.37.54:018][335]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/EnemyAI/EnemyAI] ([2] browsable assets)...
+[2026.11.30-17.37.54:201][335]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/EnemyAI/EnemyAI.EnemyAI]
+[2026.11.30-17.37.54:201][335]OBJ SavePackage: Finished generating thumbnails for package [/Game/EnemyAI/EnemyAI]
+[2026.11.30-17.37.54:221][335]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/EnemyAI/EnemyAI_Auto3
+[2026.11.30-17.37.54:221][335]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/EnemyAI_Auto313B444F9419CA1BB9105EAAF13CDA061.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Autosaves/Game/EnemyAI/EnemyAI_Auto3.uasset'
+[2026.11.30-17.37.54:222][335]LogFileHelpers: Auto-saving content packages took 0.203
+[2026.11.30-17.39.14:903][707]LogSlate: Window 'Message Log' being destroyed
+[2026.11.30-17.39.14:947][707]LogSlate: Window 'Message Log' being destroyed
+[2026.11.30-17.39.16:015][764]LogUObjectHash: Compacting FUObjectHashTables data took   0.84ms
+[2026.11.30-17.39.17:433][764]LogSlate: Window 'Save Content' being destroyed
+[2026.11.30-17.39.17:463][764]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.11.30-17.39.17:506][764]LogFileHelpers: Saving Package: /Game/EnemyAI/EnemyAnimation/BasicEnemy/ABP_BasicEnemy
+[2026.11.30-17.39.17:506][764]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/EnemyAI/EnemyAnimation/BasicEnemy/ABP_BasicEnemy] ([2] browsable assets)...
+[2026.11.30-17.39.17:506][764]OBJ SavePackage: Finished generating thumbnails for package [/Game/EnemyAI/EnemyAnimation/BasicEnemy/ABP_BasicEnemy]
+[2026.11.30-17.39.17:518][764]LogSavePackage: Moving output files for package: /Game/EnemyAI/EnemyAnimation/BasicEnemy/ABP_BasicEnemy
+[2026.11.30-17.39.17:518][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/ABP_BasicEnemyF7AE8DA94960CE3BF33049979722A130.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/EnemyAI/EnemyAnimation/BasicEnemy/ABP_BasicEnemy.uasset'
+[2026.11.30-17.39.17:519][764]LogFileHelpers: Saving Package: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter
+[2026.11.30-17.39.17:519][764]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter] ([2] browsable assets)...
+[2026.11.30-17.39.17:519][764]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter]
+[2026.11.30-17.39.17:547][764]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter
+[2026.11.30-17.39.17:547][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/BP_FirstPersonCharacterF23AB5924C627CD4B973F3BF5B2B50E0.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset'
+[2026.11.30-17.39.17:548][764]LogFileHelpers: Saving Package: /Game/EnemyAI/EnemyAI
+[2026.11.30-17.39.17:548][764]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/EnemyAI/EnemyAI] ([2] browsable assets)...
+[2026.11.30-17.39.17:548][764]OBJ SavePackage: Finished generating thumbnails for package [/Game/EnemyAI/EnemyAI]
+[2026.11.30-17.39.17:548][764]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/EnemyAI/EnemyAI" FILE="../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/EnemyAI/EnemyAI.uasset" SILENT=true
+[2026.11.30-17.39.17:564][764]LogSavePackage: Moving output files for package: /Game/EnemyAI/EnemyAI
+[2026.11.30-17.39.17:565][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/EnemyAIA00404D641B67449194C91AF2569DBEA.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/EnemyAI/EnemyAI.uasset'
+[2026.11.30-17.39.17:565][764]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/0I/TSVI5M0FZ8KD9BRIJZ7K6R
+[2026.11.30-17.39.17:570][764]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/0I/TSVI5M0FZ8KD9BRIJZ7K6R
+[2026.11.30-17.39.17:571][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/TSVI5M0FZ8KD9BRIJZ7K6R7C8169F04B46630889B1968488A4C49D.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/0I/TSVI5M0FZ8KD9BRIJZ7K6R.uasset'
+[2026.11.30-17.39.17:572][764]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/9D/UIKMUWY5VJCWFPOQLH46IT
+[2026.11.30-17.39.17:579][764]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/9D/UIKMUWY5VJCWFPOQLH46IT
+[2026.11.30-17.39.17:580][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/UIKMUWY5VJCWFPOQLH46ITC6F58F4A48BA5C583C2176BB195C799F.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/9D/UIKMUWY5VJCWFPOQLH46IT.uasset'
+[2026.11.30-17.39.17:581][764]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/34/AQXWFH90DQO9Q7UCD2TTW5
+[2026.11.30-17.39.17:587][764]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/34/AQXWFH90DQO9Q7UCD2TTW5
+[2026.11.30-17.39.17:587][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/AQXWFH90DQO9Q7UCD2TTW5969ADDD744F50E98AC9D008D86C1B125.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/34/AQXWFH90DQO9Q7UCD2TTW5.uasset'
+[2026.11.30-17.39.17:587][764]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/4L/M4EW0CDI0BEP5B9G7Q1JTT
+[2026.11.30-17.39.17:592][764]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/4L/M4EW0CDI0BEP5B9G7Q1JTT
+[2026.11.30-17.39.17:592][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/M4EW0CDI0BEP5B9G7Q1JTT7157EBDA49F51E7B648B55A8E6F14135.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/4L/M4EW0CDI0BEP5B9G7Q1JTT.uasset'
+[2026.11.30-17.39.17:594][764]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/RQ/G5C8WE93FD41VOSDIOUYYN
+[2026.11.30-17.39.17:600][764]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/RQ/G5C8WE93FD41VOSDIOUYYN
+[2026.11.30-17.39.17:600][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/G5C8WE93FD41VOSDIOUYYN41D04C2E49AB1F0B0AAB0395A90A29EF.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/B/RQ/G5C8WE93FD41VOSDIOUYYN.uasset'
+[2026.11.30-17.39.17:601][764]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/47/K56V4QG3INFW0XS6XOB4E8
+[2026.11.30-17.39.17:607][764]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/47/K56V4QG3INFW0XS6XOB4E8
+[2026.11.30-17.39.17:607][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/K56V4QG3INFW0XS6XOB4E8EA246D88464EDE1174605C8786883290.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/47/K56V4QG3INFW0XS6XOB4E8.uasset'
+[2026.11.30-17.39.17:608][764]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/0L/DB6G9T2ZPBM7VER68MU6XG
+[2026.11.30-17.39.17:614][764]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/0L/DB6G9T2ZPBM7VER68MU6XG
+[2026.11.30-17.39.17:615][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/DB6G9T2ZPBM7VER68MU6XG97B6E9DE48FDF8A720FA5AB9AC2B609A.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/1/0L/DB6G9T2ZPBM7VER68MU6XG.uasset'
+[2026.11.30-17.39.17:616][764]LogFileHelpers: Saving Package: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Ganfaul_diffuse
+[2026.11.30-17.39.17:616][764]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Ganfaul_diffuse] ([1] browsable assets)...
+[2026.11.30-17.39.17:616][764]OBJ SavePackage: Finished generating thumbnails for package [/Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Ganfaul_diffuse]
+[2026.11.30-17.39.17:654][764]LogSavePackage: Moving output files for package: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Ganfaul_diffuse
+[2026.11.30-17.39.17:655][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Ganfaul_diffuse3A70055543185A13C28F96B1DBD6AE6B.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Ganfaul_diffuse.uasset'
+[2026.11.30-17.39.17:656][764]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/8A/K8LQUIYNDIASUCUUFZR2JU
+[2026.11.30-17.39.17:661][764]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/8A/K8LQUIYNDIASUCUUFZR2JU
+[2026.11.30-17.39.17:661][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/K8LQUIYNDIASUCUUFZR2JUEA960BFF4208972678A527A9EBF3A1A4.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/8A/K8LQUIYNDIASUCUUFZR2JU.uasset'
+[2026.11.30-17.39.17:662][764]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/FL/K75UAD7WWDMQMHXCU57VY0
+[2026.11.30-17.39.17:667][764]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/FL/K75UAD7WWDMQMHXCU57VY0
+[2026.11.30-17.39.17:667][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/K75UAD7WWDMQMHXCU57VY030BB91D74B5086726FD530853501DB93.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/0/FL/K75UAD7WWDMQMHXCU57VY0.uasset'
+[2026.11.30-17.39.17:668][764]LogFileHelpers: Saving Package: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/Standing_2H_Magic_Attack_05/Standing_2H_Magic_Attack_05
+[2026.11.30-17.39.17:668][764]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/Standing_2H_Magic_Attack_05/Standing_2H_Magic_Attack_05] ([1] browsable assets)...
+[2026.11.30-17.39.17:668][764]OBJ SavePackage: Finished generating thumbnails for package [/Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/Standing_2H_Magic_Attack_05/Standing_2H_Magic_Attack_05]
+[2026.11.30-17.39.17:678][764]LogSavePackage: Moving output files for package: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/Standing_2H_Magic_Attack_05/Standing_2H_Magic_Attack_05
+[2026.11.30-17.39.17:678][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Standing_2H_Magic_Attack_0567C3B08F4CA6B1715B9F95A060E88346.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/Standing_2H_Magic_Attack_05/Standing_2H_Magic_Attack_05.uasset'
+[2026.11.30-17.39.17:708][764]LogFileHelpers: Saving Package: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Standing_Idle
+[2026.11.30-17.39.17:708][764]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Standing_Idle] ([1] browsable assets)...
+[2026.11.30-17.39.17:708][764]OBJ SavePackage: Finished generating thumbnails for package [/Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Standing_Idle]
+[2026.11.30-17.39.17:727][764]LogSavePackage: Moving output files for package: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Standing_Idle
+[2026.11.30-17.39.17:727][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Standing_IdleAF2FA7134E6B42F4C8989E9EA54BFE82.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Standing_Idle.uasset'
+[2026.11.30-17.39.17:758][764]LogFileHelpers: Saving Package: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Standing_Idle_Anim
+[2026.11.30-17.39.17:758][764]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Standing_Idle_Anim] ([1] browsable assets)...
+[2026.11.30-17.39.17:758][764]OBJ SavePackage: Finished generating thumbnails for package [/Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Standing_Idle_Anim]
+[2026.11.30-17.39.17:770][764]LogSavePackage: Moving output files for package: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Standing_Idle_Anim
+[2026.11.30-17.39.17:770][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Standing_Idle_Anim307A352A434D5615CD91F6B6BBE51AE2.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Standing_Idle_Anim.uasset'
+[2026.11.30-17.39.17:803][764]LogFileHelpers: Saving Package: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Standing_Idle_Skeleton
+[2026.11.30-17.39.17:803][764]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Standing_Idle_Skeleton] ([1] browsable assets)...
+[2026.11.30-17.39.17:803][764]OBJ SavePackage: Finished generating thumbnails for package [/Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Standing_Idle_Skeleton]
+[2026.11.30-17.39.17:810][764]LogSavePackage: Moving output files for package: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Standing_Idle_Skeleton
+[2026.11.30-17.39.17:810][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Standing_Idle_Skeleton72E4AC57451EB19524C845A3A42C3215.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Standing_Idle_Skeleton.uasset'
+[2026.11.30-17.39.17:842][764]LogFileHelpers: Saving Package: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/Standing_React_Death_Backward/Standing_React_Death_Backward
+[2026.11.30-17.39.17:842][764]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/Standing_React_Death_Backward/Standing_React_Death_Backward] ([1] browsable assets)...
+[2026.11.30-17.39.17:842][764]OBJ SavePackage: Finished generating thumbnails for package [/Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/Standing_React_Death_Backward/Standing_React_Death_Backward]
+[2026.11.30-17.39.17:854][764]LogSavePackage: Moving output files for package: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/Standing_React_Death_Backward/Standing_React_Death_Backward
+[2026.11.30-17.39.17:854][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Standing_React_Death_BackwardCE436DE64D45C6B690D45DBF1A7A90EB.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/Standing_React_Death_Backward/Standing_React_Death_Backward.uasset'
+[2026.11.30-17.39.17:884][764]LogFileHelpers: Saving Package: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Summoner
+[2026.11.30-17.39.17:884][764]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Summoner] ([2] browsable assets)...
+[2026.11.30-17.39.17:884][764]OBJ SavePackage: Finished generating thumbnails for package [/Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Summoner]
+[2026.11.30-17.39.17:892][764]LogSavePackage: Moving output files for package: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Summoner
+[2026.11.30-17.39.17:892][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Summoner2D23197144A9CC5D5055FDA43CD27C7D.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Summoner.uasset'
+[2026.11.30-17.39.17:929][764]LogFileHelpers: Saving Package: /Game/EnemyAI/Summoner
+[2026.11.30-17.39.17:929][764]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/EnemyAI/Summoner] ([2] browsable assets)...
+[2026.11.30-17.39.17:929][764]OBJ SavePackage: Finished generating thumbnails for package [/Game/EnemyAI/Summoner]
+[2026.11.30-17.39.17:929][764]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/EnemyAI/Summoner" FILE="../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/EnemyAI/Summoner.uasset" SILENT=true
+[2026.11.30-17.39.17:943][764]LogSavePackage: Moving output files for package: /Game/EnemyAI/Summoner
+[2026.11.30-17.39.17:943][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Summoner6AD38D18437995DFEC2FC8861C297490.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/EnemyAI/Summoner.uasset'
+[2026.11.30-17.39.17:944][764]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/W0/O4JE54U6USEBURPYCEGIF3
+[2026.11.30-17.39.17:950][764]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/W0/O4JE54U6USEBURPYCEGIF3
+[2026.11.30-17.39.17:951][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/O4JE54U6USEBURPYCEGIF3AD6F7CF443596B0F6A36F9AD59415560.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/5/W0/O4JE54U6USEBURPYCEGIF3.uasset'
+[2026.11.30-17.39.17:952][764]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/GA/7KMKNTN9VOAXNBJOOG8NSH
+[2026.11.30-17.39.17:959][764]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/GA/7KMKNTN9VOAXNBJOOG8NSH
+[2026.11.30-17.39.17:960][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/7KMKNTN9VOAXNBJOOG8NSHA92BBC4D4FBD870670BB6E8D5CE8C958.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/C/GA/7KMKNTN9VOAXNBJOOG8NSH.uasset'
+[2026.11.30-17.39.17:961][764]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/M7/VEYX8AYUIGPRI8VP1TR5U9
+[2026.11.30-17.39.17:966][764]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/M7/VEYX8AYUIGPRI8VP1TR5U9
+[2026.11.30-17.39.17:966][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/VEYX8AYUIGPRI8VP1TR5U997B8797F4EEF18C15348FE8E1AEEDB17.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/M7/VEYX8AYUIGPRI8VP1TR5U9.uasset'
+[2026.11.30-17.39.17:967][764]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/IV/5Y6JZ7N3EP44QNBYN597W5
+[2026.11.30-17.39.17:973][764]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/IV/5Y6JZ7N3EP44QNBYN597W5
+[2026.11.30-17.39.17:974][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/5Y6JZ7N3EP44QNBYN597W52F3CE66C4862CBB5E4CB9A942BA35C54.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/3/IV/5Y6JZ7N3EP44QNBYN597W5.uasset'
+[2026.11.30-17.39.17:975][764]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/5G/BRHTCTO5QB6L93ONHVRXJ1
+[2026.11.30-17.39.17:981][764]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/5G/BRHTCTO5QB6L93ONHVRXJ1
+[2026.11.30-17.39.17:981][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/BRHTCTO5QB6L93ONHVRXJ1661F51274B8408CE18F0A18604FA61AC.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/4/5G/BRHTCTO5QB6L93ONHVRXJ1.uasset'
+[2026.11.30-17.39.17:982][764]LogFileHelpers: Saving Package: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/SummonerCast
+[2026.11.30-17.39.17:982][764]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/SummonerCast] ([1] browsable assets)...
+[2026.11.30-17.39.17:982][764]OBJ SavePackage: Finished generating thumbnails for package [/Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/SummonerCast]
+[2026.11.30-17.39.17:987][764]LogSavePackage: Moving output files for package: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/SummonerCast
+[2026.11.30-17.39.17:987][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/SummonerCast709D0D6E474F7D5A922E2486521F3B03.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/SummonerCast.uasset'
+[2026.11.30-17.39.18:017][764]LogFileHelpers: Saving Package: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/SummonerDeath
+[2026.11.30-17.39.18:017][764]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/SummonerDeath] ([1] browsable assets)...
+[2026.11.30-17.39.18:017][764]OBJ SavePackage: Finished generating thumbnails for package [/Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/SummonerDeath]
+[2026.11.30-17.39.18:023][764]LogSavePackage: Moving output files for package: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/SummonerDeath
+[2026.11.30-17.39.18:023][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/SummonerDeathC6B443904BE7148049F8B8B621C052B6.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/SummonerDeath.uasset'
+[2026.11.30-17.39.18:056][764]LogFileHelpers: Saving Package: /Game/Characters/Tutorial/Tutorial1
+[2026.11.30-17.39.18:057][764]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Characters/Tutorial/Tutorial1] ([2] browsable assets)...
+[2026.11.30-17.39.18:057][764]OBJ SavePackage: Finished generating thumbnails for package [/Game/Characters/Tutorial/Tutorial1]
+[2026.11.30-17.39.18:066][764]LogSavePackage: Moving output files for package: /Game/Characters/Tutorial/Tutorial1
+[2026.11.30-17.39.18:066][764]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Tutorial1B148D42B4E56719DF5852A89F7AB6D81.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/Characters/Tutorial/Tutorial1.uasset'
+[2026.11.30-17.39.18:076][764]LogFileHelpers: InternalPromptForCheckoutAndSave took 614.080 ms (total: 1.93 sec)
+[2026.11.30-17.39.18:137][764]LogContentValidation: Enabled validators:
+[2026.11.30-17.39.18:137][764]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.11.30-17.39.18:137][764]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.11.30-17.39.18:137][764]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.11.30-17.39.18:137][764]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.11.30-17.39.18:137][764]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.11.30-17.39.18:137][764]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.11.30-17.39.18:137][764]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.11.30-17.39.18:137][764]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.11.30-17.39.18:137][764]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.11.30-17.39.18:137][764]LogContentValidation: Display: Starting to validate 15 assets (17 associated objects such as actors)
+[2026.11.30-17.39.18:137][764]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.11.30-17.39.18:137][764]AssetCheck: /Game/EnemyAI/EnemyAnimation/BasicEnemy/ABP_BasicEnemy Validating asset
+[2026.11.30-17.39.18:137][764]AssetCheck: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter Validating asset
+[2026.11.30-17.39.18:137][764]AssetCheck: /Game/EnemyAI/EnemyAI Validating asset
+[2026.11.30-17.39.18:137][764]AssetCheck: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Ganfaul_diffuse Validating asset
+[2026.11.30-17.39.18:137][764]AssetCheck: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/Standing_2H_Magic_Attack_05/Standing_2H_Magic_Attack_05 Validating asset
+[2026.11.30-17.39.18:137][764]AssetCheck: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Standing_Idle Validating asset
+[2026.11.30-17.39.18:137][764]AssetCheck: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Standing_Idle_Anim Validating asset
+[2026.11.30-17.39.18:137][764]AssetCheck: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Standing_Idle_Skeleton Validating asset
+[2026.11.30-17.39.18:137][764]AssetCheck: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/Standing_React_Death_Backward/Standing_React_Death_Backward Validating asset
+[2026.11.30-17.39.18:137][764]AssetCheck: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/Summoner Validating asset
+[2026.11.30-17.39.18:137][764]AssetCheck: /Game/EnemyAI/Summoner Validating asset
+[2026.11.30-17.39.18:137][764]AssetCheck: /Game/FirstPerson/Lvl_FirstPerson Validating asset
+[2026.11.30-17.39.18:137][764]AssetCheck: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/SummonerCast Validating asset
+[2026.11.30-17.39.18:137][764]AssetCheck: /Game/EnemyAI/EnemyAnimation/Summoner/Standing_Idle/AnimMontage/SummonerDeath Validating asset
+[2026.11.30-17.39.18:137][764]AssetCheck: /Game/Characters/Tutorial/Tutorial1 Validating asset
+[2026.11.30-17.39.18:137][764]LogContentValidation: Validated asset counts for 9 validators:
+[2026.11.30-17.39.18:137][764]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.11.30-17.39.18:137][764]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.11.30-17.39.18:137][764]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 15
+[2026.11.30-17.39.18:137][764]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.11.30-17.39.18:137][764]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.11.30-17.39.18:137][764]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.11.30-17.39.18:137][764]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.11.30-17.39.18:137][764]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.11.30-17.39.18:137][764]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.11.30-17.39.18:173][764]LogSourceControl: Display: Uncontrolled Changelist persistency file saved ../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/SourceControl/UncontrolledChangelists.json
+[2026.11.30-17.43.19:100][519]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 17026.435547
+[2026.11.30-17.43.20:102][522]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.11.30-17.43.20:102][522]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 17027.105469, Update Interval: 314.775238
