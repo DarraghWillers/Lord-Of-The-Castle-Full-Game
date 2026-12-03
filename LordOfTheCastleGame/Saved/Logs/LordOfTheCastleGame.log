@@ -9459,3 +9459,134 @@ Make sure '/Game/Characters/Magic/Lightning.Lightning_C' has been compiled for  
 [2026.12.03-17.16.41:651][467]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 10095.688477
 [2026.12.03-17.16.41:809][478]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
 [2026.12.03-17.16.41:809][478]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 10095.831055, Update Interval: 324.016846
+[2026.12.03-17.18.23:176][ 84]LogSlate: Window 'BP_FirstPersonCharacter' being destroyed
+[2026.12.03-17.18.23:180][ 84]LogSlate: Window 'BP_FirstPersonCharacter' being destroyed
+[2026.12.03-17.18.23:220][ 84]LogWorld: UWorld::CleanupWorld for World_32, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.18.23:220][ 84]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.18.23:267][ 84]LogActorComponent: UnregisterComponent: (/Engine/Transient.EditorFloorComp) Not registered. Aborting.
+[2026.12.03-17.18.23:268][ 84]LogWorld: UWorld::CleanupWorld for World_33, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.18.23:268][ 84]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.18.23:347][ 84]LogUObjectHash: Compacting FUObjectHashTables data took   1.95ms
+[2026.12.03-17.18.24:630][194]LogUObjectHash: Compacting FUObjectHashTables data took   0.82ms
+[2026.12.03-17.18.26:241][194]LogSlate: Window 'Save Content' being destroyed
+[2026.12.03-17.18.26:248][194]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.03-17.18.26:303][194]LogFileHelpers: Saving Package: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter
+[2026.12.03-17.18.26:304][194]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter] ([2] browsable assets)...
+[2026.12.03-17.18.26:304][194]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter]
+[2026.12.03-17.18.26:334][194]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter
+[2026.12.03-17.18.26:335][194]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/BP_FirstPersonCharacterCE46602144A7091B90A982B6154BE1B4.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset'
+[2026.12.03-17.18.26:336][194]LogFileHelpers: Saving Package: /Game/Characters/Magic/Lightning
+[2026.12.03-17.18.26:336][194]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Characters/Magic/Lightning] ([2] browsable assets)...
+[2026.12.03-17.18.26:336][194]OBJ SavePackage: Finished generating thumbnails for package [/Game/Characters/Magic/Lightning]
+[2026.12.03-17.18.26:344][194]LogSavePackage: Moving output files for package: /Game/Characters/Magic/Lightning
+[2026.12.03-17.18.26:345][194]LogSavePackage: Moving '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Saved/Lightning3FAD51824A5E1111373BC6820E47E1FE.tmp' to '../../../../../Users/n00254575/Desktop/Lord Of The Castle Full Game/LordOfTheCastleGame/Content/Characters/Magic/Lightning.uasset'
+[2026.12.03-17.18.26:370][194]LogFileHelpers: InternalPromptForCheckoutAndSave took 121.499 ms (total: 2.21 sec)
+[2026.12.03-17.18.26:407][194]LogStall: Shutdown...
+[2026.12.03-17.18.26:412][194]LogStall: Shutdown complete.
+[2026.12.03-17.18.26:421][194]LogSlate: Window 'LordOfTheCastleGame - Unreal Editor' being destroyed
+[2026.12.03-17.18.26:713][194]LogContentValidation: Enabled validators:
+[2026.12.03-17.18.26:713][194]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.03-17.18.26:713][194]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.03-17.18.26:713][194]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.03-17.18.26:713][194]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.03-17.18.26:713][194]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.03-17.18.26:713][194]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.03-17.18.26:713][194]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.03-17.18.26:713][194]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.03-17.18.26:713][194]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.03-17.18.26:713][194]LogContentValidation: Display: Starting to validate 2 assets (0 associated objects such as actors)
+[2026.12.03-17.18.26:713][194]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.03-17.18.26:713][194]AssetCheck: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter Validating asset
+[2026.12.03-17.18.26:714][194]AssetCheck: /Game/Characters/Magic/Lightning Validating asset
+[2026.12.03-17.18.26:714][194]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.03-17.18.26:714][194]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.03-17.18.26:714][194]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.03-17.18.26:714][194]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 2
+[2026.12.03-17.18.26:714][194]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.03-17.18.26:714][194]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.03-17.18.26:714][194]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.03-17.18.26:714][194]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.03-17.18.26:714][194]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.03-17.18.26:714][194]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.03-17.18.26:718][194]LogAutomationController: Ignoring very large delta of 2.15 seconds in calls to FAutomationControllerManager::Tick() and not penalizing unresponsive tests
+[2026.12.03-17.18.26:719][194]Cmd: QUIT_EDITOR
+[2026.12.03-17.18.26:719][194]LogCore: Engine exit requested (reason: UUnrealEdEngine::CloseEditor())
+[2026.12.03-17.18.26:723][195]LogCore: Engine exit requested (reason: EngineExit() was called; note: exit was already requested)
+[2026.12.03-17.18.26:724][195]LogStaticMesh: Abandoning remaining async distance field tasks for shutdown
+[2026.12.03-17.18.26:724][195]LogStaticMesh: Abandoning remaining async card representation tasks for shutdown
+[2026.12.03-17.18.26:732][195]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.18.26:732][195]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.03-17.18.26:732][195]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.18.26:732][195]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson
+[2026.12.03-17.18.26:733][195]LogMovieScene: USequencerBakeSubsystem subsystem deinitialized.
+[2026.12.03-17.18.26:740][195]LogTedsSettings: UTedsSettingsEditorSubsystem::Deinitialize
+[2026.12.03-17.18.26:751][195]LogLevelSequenceEditor: LevelSequenceEditor subsystem deinitialized.
+[2026.12.03-17.18.26:765][195]LogWorld: UWorld::CleanupWorld for World_6, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.18.26:765][195]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.18.26:769][195]LogWorld: UWorld::CleanupWorld for World_9, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.18.26:769][195]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.18.26:772][195]LogWorld: UWorld::CleanupWorld for World_8, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.18.26:772][195]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.18.26:776][195]LogWorld: UWorld::CleanupWorld for World_3, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.18.26:776][195]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.18.26:782][195]LogWorld: UWorld::CleanupWorld for World_2, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.18.26:783][195]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.18.26:786][195]LogWorld: UWorld::CleanupWorld for World_1, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.18.26:786][195]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.18.26:788][195]LogWorld: UWorld::CleanupWorld for World_0, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.18.26:788][195]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.18.26:794][195]LogWorld: UWorld::CleanupWorld for World_7, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.18.26:794][195]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.18.26:801][195]LogWorld: UWorld::CleanupWorld for World_23, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.18.26:801][195]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.18.26:807][195]LogWorld: UWorld::CleanupWorld for World_15, bSessionEnded=true, bCleanupResources=true
+[2026.12.03-17.18.26:807][195]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.03-17.18.26:815][195]LogRuntimeTelemetry: Recording EnginePreExit events
+[2026.12.03-17.18.26:821][195]LogAnalytics: Display: [UEEditor.Rocket.Release] AnalyticsET::EndSession
+[2026.12.03-17.18.27:604][195]LogAudio: Display: Beginning Audio Device Manager Shutdown (Module: AudioMixerWasapi)...
+[2026.12.03-17.18.27:604][195]LogAudio: Display: Destroying 1 Remaining Audio Device(s)...
+[2026.12.03-17.18.27:604][195]LogAudio: Display: Audio Device unregistered from world 'Lvl_FirstPerson'.
+[2026.12.03-17.18.27:604][195]LogAudio: Display: Shutting down audio device while 1 references to it are still alive. For more information, compile with INSTRUMENT_AUDIODEVICE_HANDLES.
+[2026.12.03-17.18.27:605][195]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=1, StreamState=4
+[2026.12.03-17.18.27:612][195]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.03-17.18.27:619][195]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID -1
+[2026.12.03-17.18.27:619][195]LogAudio: Display: Audio Device Manager Shutdown
+[2026.12.03-17.18.27:634][195]LogWindowsTextInputMethodSystem: Activated input method: English (United Kingdom) - (Keyboard).
+[2026.12.03-17.18.27:638][195]LogSlate: Slate User Destroyed.  User Index 0, Is Virtual User: 0
+[2026.12.03-17.18.27:639][195]LogExit: Preparing to exit.
+[2026.12.03-17.18.27:819][195]LogUObjectHash: Compacting FUObjectHashTables data took   2.09ms
+[2026.12.03-17.18.27:883][195]LogPython: Display: Object '/ControlRig/Python/RigHierarchy/add_controls_for_selected_PY.ControlOutputFormat' was externally referenced when shutting down Python. Forcibly releasing its Python resources!
+[2026.12.03-17.18.29:002][195]LogAssetRegistry: Display: CleanupOrphanedCacheFiles (PostWrite): 1 .ref files found, 1 referenced binaries
+[2026.12.03-17.18.29:002][195]LogAssetRegistry: Display: CleanupOrphanedCacheFiles: 1 total binaries, 1 referenced (kept), 0 old-style pre-migration (kept), 0 orphans deleted, 0 orphans locked (kept)
+[2026.12.03-17.18.29:005][195]LogEditorDataStorage: Deinitializing
+[2026.12.03-17.18.29:007][195]LogEditorDataStorage: De-initializing TEDS Compatibility.
+[2026.12.03-17.18.29:007][195]LogEditorDataStorage: De-initialized TEDS Compatibility.
+[2026.12.03-17.18.29:007][195]LogEditorDataStorage: De-initializing TEDS Core.
+[2026.12.03-17.18.29:007][195]LogEditorDataStorage: Resetting TEDS Core.
+[2026.12.03-17.18.29:008][195]LogEditorDataStorage: Reset TEDS Core.
+[2026.12.03-17.18.29:009][195]LogEditorDataStorage: De-initialized TEDS Core.
+[2026.12.03-17.18.29:124][195]LogDemo: Cleaned up 0 splitscreen connections, owner deletion: enabled
+[2026.12.03-17.18.29:135][195]LogExit: Editor shut down
+[2026.12.03-17.18.29:138][195]LogExit: Transaction tracking system shut down
+[2026.12.03-17.18.29:213][195]LogEditorDataStorage: Destroyed TEDS Core.
+[2026.12.03-17.18.29:213][195]LogEditorDataStorage: Destroyed TEDS Compatibility.
+[2026.12.03-17.18.29:216][195]LogEditorDataStorage: Destroyed TEDS Core.
+[2026.12.03-17.18.29:216][195]LogEditorDataStorage: Destroyed TEDS Compatibility.
+[2026.12.03-17.18.29:301][195]LogExit: Object subsystem successfully closed.
+[2026.12.03-17.18.29:397][195]LogShaderCompilers: Display: Exiting ShaderCompilingThread
+[2026.12.03-17.18.29:468][195]LogObjectProfiler: Shutdown
+[2026.12.03-17.18.29:468][195]LogMemoryProfiler: Shutdown
+[2026.12.03-17.18.29:468][195]LogNetworkingProfiler: Shutdown
+[2026.12.03-17.18.29:468][195]LogLoadingProfiler: Shutdown
+[2026.12.03-17.18.29:468][195]LogTimingProfiler: Shutdown
+[2026.12.03-17.18.29:470][195]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDGenericDebugDrawExtension] ...
+[2026.12.03-17.18.29:470][195]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDAccelerationStructuresExtension] ...
+[2026.12.03-17.18.29:470][195]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDCameraTracesExtension] ...
+[2026.12.03-17.18.29:470][195]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FChaosVDParticleExtraDataExtension] ...
+[2026.12.03-17.18.29:470][195]LogChaosVDEditor: [FChaosVDExtensionsManager::UnRegisterExtension] UnRegistering CVD Extension [FPerformanceMetricsExtension] ...
+[2026.12.03-17.18.29:742][195]LogChaosDD: Chaos Debug Draw Shutdown
+[2026.12.03-17.18.29:753][195]LogNFORDenoise: NFORDenoise function shutting down
+[2026.12.03-17.18.29:753][195]RenderDocPlugin: plugin has been unloaded.
+[2026.12.03-17.18.29:760][195]LogHttp: Warning: [FHttpManager::Shutdown] Unbinding delegates for 2 outstanding Http Requests:
+[2026.12.03-17.18.29:760][195]LogHttp: Warning: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7B392C0D9B-43D4-2CF7-5D76-D39DBA01EB53%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.8.2-56702186%2B%2B%2BUE5%2BRelease-5.8&UserID=d769995b420be00fc52e71be61f71b7c%7Cf0b3bd9cc69147b6840e5f48eb8b8d51%7Cbb4fbf97-b8d5-4437-87b7-df16c65a9dc0&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[3] status=Processing
+[2026.12.03-17.18.29:760][195]LogHttp: Warning: 	verb=[POST] url=[https://datarouter.ol.epicgames.com/datarouter/api/v1/public/data?SessionID=%7B392C0D9B-43D4-2CF7-5D76-D39DBA01EB53%7D&AppID=UEEditor.Rocket.Release&AppVersion=5.8.2-56702186%2B%2B%2BUE5%2BRelease-5.8&UserID=d769995b420be00fc52e71be61f71b7c%7Cf0b3bd9cc69147b6840e5f48eb8b8d51%7Cbb4fbf97-b8d5-4437-87b7-df16c65a9dc0&AppEnvironment=datacollector-binary&UploadType=eteventstream] refs=[2] status=Processing
