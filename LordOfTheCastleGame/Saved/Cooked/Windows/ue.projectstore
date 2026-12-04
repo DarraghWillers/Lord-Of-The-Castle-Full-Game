@@ -4,18 +4,17 @@
 		"islocalhost": true,
 		"hostname": "[::1]",
 		"remotehostnames": [
-			"172.17.102.69",
-			"172.23.208.1",
-			"hostname://C014-NEW-08A.institute.local"
+			"192.168.0.3",
+			"hostname://b1g-b3artha.Home"
 		],
 		"hostport": 8558,
 		"hostauth":
 		{
 			"type": "password",
 			"username": "ue",
-			"password": "91D7316D452A5A85B68E09ACC0C30B85"
+			"password": "398F45F644284940BE32AD8AA8DF6D1D"
 		},
-		"projectid": "LordOfTheCastleGame.327ef02b",
+		"projectid": "LordOfTheCastleGame.9dcca8d0",
 		"oplogid": "Windows"
 	}
 }

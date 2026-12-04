@@ -1,0 +1,14 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "d:\\unrealengine5\\lord-of-the-castle-full-game\\lordofthecastlegame\\intermediate\\build\\win64\\x64\\unrealgame\\development\\lordofthecastlegame\\module.lordofthecastlegame.cpp",
+        "ProvidedModule": "",
+        "PCH": "d:\\unrealengine5\\lord-of-the-castle-full-game\\lordofthecastlegame\\intermediate\\build\\win64\\x64\\lordofthecastlegame\\development\\core\\sharedpch.core.project.valapi.valexpapi.cpp20.h.pch",
+        "Includes": [
+            "d:\\unrealengine5\\lord-of-the-castle-full-game\\lordofthecastlegame\\intermediate\\build\\win64\\x64\\unrealgame\\development\\lordofthecastlegame\\definitions.lordofthecastlegame.h",
+            "d:\\unrealengine5\\lord-of-the-castle-full-game\\lordofthecastlegame\\intermediate\\source\\lordofthecastlegame.cpp"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

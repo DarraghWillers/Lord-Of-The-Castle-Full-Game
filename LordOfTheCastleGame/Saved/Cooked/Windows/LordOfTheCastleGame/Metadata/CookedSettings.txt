@@ -6,5 +6,4 @@ CookIncrementalVersion=FFA12FDCC8221FE27757627A12F1D3A7
 ProjectCookIncrementalVersion=00000000000000000000000000000000
 CookMode=CookByTheBook
 DLCName=
-CookInProgress=true
 

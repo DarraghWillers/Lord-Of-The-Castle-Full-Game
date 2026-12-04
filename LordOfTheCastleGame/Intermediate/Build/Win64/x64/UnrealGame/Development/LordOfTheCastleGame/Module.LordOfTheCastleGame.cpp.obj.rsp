@@ -1,0 +1,14 @@
+"D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Intermediate/Build/Win64/x64/UnrealGame/Development/LordOfTheCastleGame/Module.LordOfTheCastleGame.cpp"
+@"D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Intermediate/Build/Win64/x64/UnrealGame/Development/LordOfTheCastleGame/LordOfTheCastleGame.Shared.rsp"
+/FI"D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Intermediate/Build/Win64/x64/LordOfTheCastleGame/Development/Core/SharedPCH.Core.Project.ValApi.ValExpApi.Cpp20.h"
+/FI"D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Intermediate/Build/Win64/x64/UnrealGame/Development/LordOfTheCastleGame/Definitions.LordOfTheCastleGame.h"
+/Yu"D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Intermediate/Build/Win64/x64/LordOfTheCastleGame/Development/Core/SharedPCH.Core.Project.ValApi.ValExpApi.Cpp20.h"
+/Fp"D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Intermediate/Build/Win64/x64/LordOfTheCastleGame/Development/Core/SharedPCH.Core.Project.ValApi.ValExpApi.Cpp20.h.pch"
+/Fo"D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Intermediate/Build/Win64/x64/UnrealGame/Development/LordOfTheCastleGame/Module.LordOfTheCastleGame.cpp.obj"
+/experimental:log "D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Intermediate/Build/Win64/x64/UnrealGame/Development/LordOfTheCastleGame/Module.LordOfTheCastleGame.cpp.sarif"
+/sourceDependencies "D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Intermediate/Build/Win64/x64/UnrealGame/Development/LordOfTheCastleGame/Module.LordOfTheCastleGame.cpp.dep.json"
+/nologo
+/TP
+/GR-
+/std:c++20
+/wd5054

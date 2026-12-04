@@ -1,0 +1,8 @@
+{
+	"RemapUnityFiles": 
+	{
+		"Module.LordOfTheCastleGame.cpp.obj": [
+			"LordOfTheCastleGame.cpp.obj"
+		]
+	}
+}
