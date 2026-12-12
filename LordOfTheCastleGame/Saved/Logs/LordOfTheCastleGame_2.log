@@ -23403,3 +23403,1221 @@ Stack:
 [2026.12.12-22.11.51:536][279]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
 [2026.12.12-22.11.51:536][279]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
 [2026.12.12-22.11.51:581][279]LogSourceControl: Display: Uncontrolled Changelist persistency file saved D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.12-22.17.39:778][366]LogStreaming: Display: FlushAsyncLoading(1363): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.17.39:779][366]LogStreaming: Warning: LoadPackage: SkipPackage: /Temp/MovieRenderPipeline/QuickRenderSettings (0xF2639BAA7AC88F28) - The package to load does not exist on disk or in the loader
+[2026.12.12-22.17.42:865][366]LogSlate: Window 'Message' being destroyed
+[2026.12.12-22.17.42:873][366]Message dialog closed, result: Ok, title: Message, text: Quick Render needs a level sequence opened in Sequencer in order to function in the current mode [Current Sequence]. Open a level sequence, then try again.
+[2026.12.12-22.17.45:369][481]LogStreaming: Display: FlushAsyncLoading(1364): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.17.45:370][481]LogStreaming: Warning: LoadPackage: SkipPackage: /Temp/MovieRenderPipeline/MostRecentOutputData (0xBA7ACD7486299D67) - The package to load does not exist on disk or in the loader
+[2026.12.12-22.17.59:724][ 85]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 18066.722656
+[2026.12.12-22.17.59:944][ 94]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.12-22.17.59:944][ 94]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 18066.916016, Update Interval: 358.487488
+[2026.12.12-22.18.03:732][272]LogAssetEditorSubsystem: Opening Asset editor for LevelScriptBlueprint /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Lvl_FirstPerson
+[2026.12.12-22.18.42:764][672]LogWorld: UWorld::CleanupWorld for World_11, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-22.18.42:764][672]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-22.18.42:947][672]LogUObjectHash: Compacting FUObjectHashTables data took   4.04ms
+[2026.12.12-22.19.24:324][732]LogDerivedDataCache: C:/Users/DarW/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:57.547 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 29774 files in 30380 folders with total size 827 MiB.
+[2026.12.12-22.19.26:836][809]LogBlueprint: Compiling Blueprint '/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter'
+[2026.12.12-22.19.27:188][809]LogUObjectHash: Compacting FUObjectHashTables data took   4.39ms
+[2026.12.12-22.19.30:912][924]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.12-22.19.30:935][924]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.12-22.19.30:935][924]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.12.12-22.19.30:942][924]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 6.912 ms (total: 224.590 ms)
+[2026.12.12-22.19.30:942][924]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.12-22.19.30:942][924]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.12-22.19.30:943][924]LogPlayLevel: Display: Creating online subsystem for client :Context_42
+[2026.12.12-22.19.30:950][924]LogOnline: OSS: Created online subsystem instance for: :Context_42
+[2026.12.12-22.19.30:989][925]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.12-22.19.31:130][925]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.12-22.19.31:151][925]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 21.180 ms (total: 644.188 ms)
+[2026.12.12-22.19.31:152][925]LogPlayLevel: PIE: StaticDuplicateObject took: (0.163472s)
+[2026.12.12-22.19.31:152][925]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.163561s)
+[2026.12.12-22.19.31:254][925]LogUObjectHash: Compacting FUObjectHashTables data took   2.97ms
+[2026.12.12-22.19.31:263][925]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.12.12-22.19.31:266][925]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.12-22.19.31:266][925]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.12-22.19.31:266][925]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.12-22.19.31:266][925]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.12-22.19.31:285][925]LogWorldPartition: Display: WorldPartition initialize took 19.168 ms (total: 11.0 sec)
+[2026.12.12-22.19.31:285][925]LogPlayLevel: PIE: World Init took: (0.022436s)
+[2026.12.12-22.19.31:285][925]LogAudio: Display: Creating Audio Device:                 Id: 31, Scope: Unique, Realtime: True
+[2026.12.12-22.19.31:285][925]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.12-22.19.31:285][925]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.12-22.19.31:285][925]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.12-22.19.31:286][925]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.12-22.19.31:286][925]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.12-22.19.31:286][925]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.12-22.19.31:286][925]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.12-22.19.31:286][925]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.12-22.19.31:286][925]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.12-22.19.31:286][925]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.12-22.19.31:286][925]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.12-22.19.31:286][925]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.12-22.19.31:286][925]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.12-22.19.31:299][925]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='19W_LCD_TV (NVIDIA High Definition Audio)'
+[2026.12.12-22.19.31:301][925]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone (TONOR TC30 Audio Device)'
+[2026.12.12-22.19.31:303][925]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='19W_LCD_TV (NVIDIA High Definition Audio)'
+[2026.12.12-22.19.31:305][925]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone (TONOR TC30 Audio Device)'
+[2026.12.12-22.19.31:307][925]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (Steam Streaming Microphone)'
+[2026.12.12-22.19.31:310][925]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone (TONOR TC30 Audio Device)'
+[2026.12.12-22.19.31:318][925]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.12-22.19.31:318][925]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.12-22.19.31:318][925]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.12-22.19.31:320][925]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.12-22.19.31:324][925]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.12-22.19.31:324][925]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.12-22.19.31:324][925]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.12-22.19.31:324][925]LogAudioMixer: Display: Using Audio Hardware Device 19W_LCD_TV (NVIDIA High Definition Audio)
+[2026.12.12-22.19.31:324][925]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.12-22.19.31:324][925]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.12-22.19.31:324][925]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.12-22.19.31:325][925]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=31
+[2026.12.12-22.19.31:329][925]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=31
+[2026.12.12-22.19.31:342][925]LogInit: FAudioDevice initialized with ID 31.
+[2026.12.12-22.19.31:342][925]LogAudio: Display: Audio Device (ID: 31) registered with world 'Lvl_FirstPerson'.
+[2026.12.12-22.19.31:342][925]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 31
+[2026.12.12-22.19.31:343][925]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.12-22.19.31:348][925]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.12-22.19.31:394][925]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 60) at 2026.12.12-22.19.31
+[2026.12.12-22.19.31:402][925]LogWorld: Bringing up level for play took: 0.053563
+[2026.12.12-22.19.31:404][925]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.12-22.19.31:413][925]PIE: Server logged in
+[2026.12.12-22.19.31:416][925]PIE: Play in editor total start time 0.481 seconds.
+[2026.12.12-22.19.38:635][334]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] WinnerWinner
+[2026.12.12-22.19.38:635][334]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.12-22.19.42:150][519]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.12-22.19.42:151][519]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.12-22.19.42:151][519]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.12-22.19.42:160][519]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-22.19.42:173][519]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-22.19.42:174][519]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.12.12-22.19.42:178][519]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.12-22.19.42:192][519]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-22.19.42:290][519]LogAudio: Display: Audio Device unregistered from world 'Lvl_FirstPerson'.
+[2026.12.12-22.19.42:292][519]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 31
+[2026.12.12-22.19.42:293][519]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=31, StreamState=4
+[2026.12.12-22.19.42:308][519]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.12-22.19.42:313][519]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.12-22.19.42:327][519]LogUObjectHash: Compacting FUObjectHashTables data took   3.45ms
+[2026.12.12-22.19.42:561][520]LogPlayLevel: Display: Destroying online subsystem :Context_42
+[2026.12.12-22.20.43:473][426]LogBlueprint: Compiling Blueprint '/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter'
+[2026.12.12-22.20.43:806][426]LogUObjectHash: Compacting FUObjectHashTables data took   4.76ms
+[2026.12.12-22.21.33:082][876]LogBlueprint: Compiling Blueprint '/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter'
+[2026.12.12-22.21.33:415][876]LogUObjectHash: Compacting FUObjectHashTables data took   4.14ms
+[2026.12.12-22.21.42:159][134]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.12-22.21.42:181][134]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.12-22.21.42:181][134]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.12.12-22.21.42:188][134]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 6.660 ms (total: 231.251 ms)
+[2026.12.12-22.21.42:188][134]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.12-22.21.42:188][134]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.12-22.21.42:189][134]LogPlayLevel: Display: Creating online subsystem for client :Context_43
+[2026.12.12-22.21.42:197][134]LogOnline: OSS: Created online subsystem instance for: :Context_43
+[2026.12.12-22.21.42:229][135]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.12-22.21.42:377][135]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.12-22.21.42:402][135]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 25.272 ms (total: 669.460 ms)
+[2026.12.12-22.21.42:402][135]LogPlayLevel: PIE: StaticDuplicateObject took: (0.173051s)
+[2026.12.12-22.21.42:402][135]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.173141s)
+[2026.12.12-22.21.42:460][135]LogUObjectHash: Compacting FUObjectHashTables data took   3.52ms
+[2026.12.12-22.21.42:472][135]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.12.12-22.21.42:475][135]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.12-22.21.42:475][135]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.12-22.21.42:475][135]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.12-22.21.42:475][135]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.12-22.21.42:500][135]LogWorldPartition: Display: WorldPartition initialize took 24.439 ms (total: 11.0 sec)
+[2026.12.12-22.21.42:500][135]LogPlayLevel: PIE: World Init took: (0.028544s)
+[2026.12.12-22.21.42:500][135]LogAudio: Display: Creating Audio Device:                 Id: 32, Scope: Unique, Realtime: True
+[2026.12.12-22.21.42:501][135]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.12-22.21.42:501][135]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.12-22.21.42:501][135]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.12-22.21.42:501][135]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.12-22.21.42:501][135]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.12-22.21.42:501][135]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.12-22.21.42:501][135]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.12-22.21.42:501][135]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.12-22.21.42:501][135]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.12-22.21.42:501][135]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.12-22.21.42:501][135]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.12-22.21.42:501][135]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.12-22.21.42:501][135]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.12-22.21.42:517][135]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='19W_LCD_TV (NVIDIA High Definition Audio)'
+[2026.12.12-22.21.42:520][135]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone (TONOR TC30 Audio Device)'
+[2026.12.12-22.21.42:523][135]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='19W_LCD_TV (NVIDIA High Definition Audio)'
+[2026.12.12-22.21.42:526][135]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone (TONOR TC30 Audio Device)'
+[2026.12.12-22.21.42:528][135]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (Steam Streaming Microphone)'
+[2026.12.12-22.21.42:531][135]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone (TONOR TC30 Audio Device)'
+[2026.12.12-22.21.42:541][135]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.12-22.21.42:541][135]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.12-22.21.42:541][135]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.12-22.21.42:543][135]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.12-22.21.42:547][135]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.12-22.21.42:547][135]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.12-22.21.42:547][135]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.12-22.21.42:547][135]LogAudioMixer: Display: Using Audio Hardware Device 19W_LCD_TV (NVIDIA High Definition Audio)
+[2026.12.12-22.21.42:547][135]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.12-22.21.42:547][135]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.12-22.21.42:547][135]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.12-22.21.42:564][135]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=32
+[2026.12.12-22.21.42:569][135]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=32
+[2026.12.12-22.21.42:574][135]LogInit: FAudioDevice initialized with ID 32.
+[2026.12.12-22.21.42:574][135]LogAudio: Display: Audio Device (ID: 32) registered with world 'Lvl_FirstPerson'.
+[2026.12.12-22.21.42:574][135]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 32
+[2026.12.12-22.21.42:575][135]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.12-22.21.42:580][135]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.12-22.21.42:628][135]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 60) at 2026.12.12-22.21.42
+[2026.12.12-22.21.42:635][135]LogWorld: Bringing up level for play took: 0.055017
+[2026.12.12-22.21.42:637][135]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.12-22.21.42:646][135]PIE: Server logged in
+[2026.12.12-22.21.42:650][135]PIE: Play in editor total start time 0.468 seconds.
+[2026.12.12-22.21.43:405][173]Cmd: DebugManager.CycleToPreviousColumn
+[2026.12.12-22.21.45:581][300]LogBlueprintUserMessages: [BP_FirstPersonCharacter_C_0] WinnerWinner
+[2026.12.12-22.21.45:581][300]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.12-22.22.00:828][200]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.12-22.22.00:828][200]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.12-22.22.00:828][200]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.12-22.22.00:835][200]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-22.22.00:849][200]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-22.22.00:850][200]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.12.12-22.22.00:854][200]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.12-22.22.00:869][200]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-22.22.00:979][200]LogAudio: Display: Audio Device unregistered from world 'Lvl_FirstPerson'.
+[2026.12.12-22.22.00:980][200]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 32
+[2026.12.12-22.22.01:002][200]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=32, StreamState=4
+[2026.12.12-22.22.01:017][200]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.12-22.22.01:023][200]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.12-22.22.01:037][200]LogUObjectHash: Compacting FUObjectHashTables data took   4.41ms
+[2026.12.12-22.22.01:190][201]LogPlayLevel: Display: Destroying online subsystem :Context_43
+[2026.12.12-22.22.29:415][278]LogAssetEditorSubsystem: Opening Asset editor for LevelSequence /Game/GrandFinale.GrandFinale
+[2026.12.12-22.22.30:219][278]LogSequenceNavigator: Activating provider: LevelSequence
+[2026.12.12-22.22.30:219][278]LogSequenceNavigator: Loading provider state: LevelSequence
+[2026.12.12-22.22.30:364][278]LogSequenceNavigator: Tool instance 'LevelSequenceEditor' provider 'LevelSequence' registered
+[2026.12.12-22.22.30:452][278]LogStreaming: Display: FlushAsyncLoading(1365): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.22.35:438][388]LogUObjectHash: Compacting FUObjectHashTables data took   2.75ms
+[2026.12.12-22.22.35:443][388]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/FirstPerson/Lvl_FirstPerson' took 0.109
+[2026.12.12-22.22.35:445][388]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter] ([2] browsable assets)...
+[2026.12.12-22.22.35:453][388]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter.BP_FirstPersonCharacter]
+[2026.12.12-22.22.35:453][388]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter]
+[2026.12.12-22.22.35:563][388]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter_Auto1
+[2026.12.12-22.22.35:564][388]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/BP_FirstPersonCharacter_Auto1ED0022DE43AC934FB9A3CDA3A121125E.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter_Auto1.uasset'
+[2026.12.12-22.22.35:572][388]LogFileHelpers: Auto-saving content packages took 0.127
+[2026.12.12-22.23.24:357][290]LogPSOHitching: Encountered 100 PSO creation hitches so far (84 graphics, 16 compute). 0 of them were precached.
+[2026.12.12-22.23.52:293][511]LogSequenceNavigator: Deactivating provider: LevelSequence
+[2026.12.12-22.23.52:309][511]LogSequenceNavigator: Provider unregistered: LevelSequence
+[2026.12.12-22.24.00:398][860]LogFab: Display: Logging in using persist
+[2026.12.12-22.24.00:401][860]LogEOSSDK: Warning: LogEOSAuth: No existing persistent auth credentials were found for automatic login.
+[2026.12.12-22.24.02:127][860]LogFab: Error: Login failed - error code: EOS_InvalidAuth
+[2026.12.12-22.24.02:127][860]LogFab: Display: Logging in using exchange code
+[2026.12.12-22.24.02:128][860]LogFab: Display: Reading exchange code from commandline
+[2026.12.12-22.24.02:411][873]LogEOSSDK: Warning: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrantv2], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GVtZO99O1kWnQf8C4iY5aw-QuLVxaZ3pEG2PFu88zXkuw]
+[2026.12.12-22.24.02:411][873]LogEOSSDK: LogEOSAuth: FTokenGrantRequestTask: Received ResultCode: EOS_Auth_ExchangeCodeNotFound
+[2026.12.12-22.24.02:456][875]LogEOSSDK: LogEOSAuth: UserAuthGenerated: Received EOS_Auth_ExchangeCodeNotFound
+[2026.12.12-22.24.02:472][876]LogFab: Error: Login failed - error code: EOS_Auth_ExchangeCodeNotFound
+[2026.12.12-22.24.33:446][440]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 18460.378906
+[2026.12.12-22.24.33:667][451]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.12-22.24.33:667][451]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 18460.578125, Update Interval: 329.999084
+[2026.12.12-22.24.45:252][ 38]LogFab: Display: Add listing to project - cd60f30a-0532-4205-ae47-054fa1840e23
+[2026.12.12-22.24.45:253][ 38]LogFab: Display: Listing type - glb
+[2026.12.12-22.24.45:253][ 38]LogFab: Display: Fab workflow registered for asset cd60f30a-0532-4205-ae47-054fa1840e23 (1 in flight)
+[2026.12.12-22.24.59:634][791]LogStreaming: Display: FlushAsyncLoading(1366): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.24.59:651][791]LogInterchangeEngine: Display: Interchange import: Using stack [OverridePipeline] to import.
+[2026.12.12-22.24.59:688][791]LogInterchangeEngine: Display: Interchange start importing source [C:/Users/DarW/AppData/Local/Temp/FabLibrary/cd60f30a-0532-4205-ae47-054fa1840e23/weathered_grey_natural_rock_texture.glb]
+[2026.12.12-22.24.59:965][803]LogStreaming: Display: FlushAsyncLoading(1367): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.25.01:615][873]LogStreaming: Display: FlushAsyncLoading(1370): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.25.01:696][876]LogStreaming: Display: FlushAsyncLoading(1371): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.25.01:949][878]LogTexture: Display: Building texture TwoD: /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_1.weathered_grey_natural_rock_texture_texture_1 (TFO_AutoDXT, 4096x4096 x1x1x1) (Required Memory Estimate: 1120.999983 MB), EncodeSpeed: Fast
+[2026.12.12-22.25.01:949][878]LogTexture: Display: Building texture TwoD: /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_0.weathered_grey_natural_rock_texture_texture_0 (TFO_AutoDXT, 4096x4096 x1x1x1) (Required Memory Estimate: 1120.999983 MB), EncodeSpeed: Fast
+[2026.12.12-22.25.01:954][878]LogTexture: Display: Building texture TwoD: /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_2.weathered_grey_natural_rock_texture_texture_2 (TFO_BC5, 4096x4096 x1x1x1) (Required Memory Estimate: 1152.999984 MB), EncodeSpeed: Fast
+[2026.12.12-22.25.06:013][975]LogStaticMesh: Display: Building static mesh weathered_grey_natural_rock_texture (Required Memory Estimate: 2.192747 MB)...
+[2026.12.12-22.25.06:220][983]LogStaticMesh: Built static mesh [0.25s] /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/StaticMeshes/weathered_grey_natural_rock_texture.weathered_grey_natural_rock_texture
+[2026.12.12-22.25.16:167][988]LogMeshUtilities: Finished distance field build in 9.9s - 126x126x126 sparse distance field, 3.0Mb total, 0.1Mb always loaded, 90% occupied, 0 triangles, weathered_grey_natural_rock_texture
+[2026.12.12-22.25.16:303][989]LogInterchangeEngine: Display: Interchange import completed [C:/Users/DarW/AppDat...05-ae47-054fa1840e23/weathered_grey_natural_rock_texture.glb]
+[2026.12.12-22.25.16:552][989]LogContentBrowser: Migrated 0 editor favorites to project favorites
+[2026.12.12-22.25.17:368][990]LogFab: Display: Fab workflow completed for asset cd60f30a-0532-4205-ae47-054fa1840e23
+[2026.12.12-22.25.24:641][234]LogFab: Display: Logging in using persist
+[2026.12.12-22.25.24:642][234]LogEOSSDK: Warning: LogEOSAuth: No existing persistent auth credentials were found for automatic login.
+[2026.12.12-22.25.25:642][234]LogFab: Error: Login failed - error code: EOS_InvalidAuth
+[2026.12.12-22.25.25:642][234]LogFab: Display: Logging in using exchange code
+[2026.12.12-22.25.25:642][234]LogFab: Display: Reading exchange code from commandline
+[2026.12.12-22.25.25:854][241]LogEOSSDK: Warning: LogEOS: Error response received from backend. ServiceName=[OAuth], OperationName=[TokenGrantv2], Url=[<Redacted>], HttpStatus=[400], ErrorCode=[errors.com.epicgames.account.oauth.exchange_code_not_found], NumericErrorCode=[18057], ErrorMessage=[Sorry the exchange code you supplied was not found. It is possible that it was no longer valid], CorrId=[EOS-GVtZO99O1kWnQf8C4iY5aw-j8d3Z4NITUaSPLRuG0FXoA]
+[2026.12.12-22.25.25:854][241]LogEOSSDK: LogEOSAuth: FTokenGrantRequestTask: Received ResultCode: EOS_Auth_ExchangeCodeNotFound
+[2026.12.12-22.25.25:983][243]LogEOSSDK: LogEOSAuth: UserAuthGenerated: Received EOS_Auth_ExchangeCodeNotFound
+[2026.12.12-22.25.26:018][244]LogFab: Error: Login failed - error code: EOS_Auth_ExchangeCodeNotFound
+[2026.12.12-22.25.35:210][522]LogMeshUtilities: Finished distance field build in 17.8s - 126x126x126 sparse distance field, 3.0Mb total, 0.1Mb always loaded, 90% occupied, 0 triangles, weathered_grey_natural_rock_texture
+[2026.12.12-22.26.02:541][840]LogSlate: Display: Synchronously lazy loading font file '../../../Engine/Content/Slate/Fonts/DroidSansFallback.ttf' with subface index 0 in Game thread.
+[2026.12.12-22.26.02:541][840]LogSlate: Display: Took 0.007355 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansFallback.ttf' (3848K) on Game thread.
+[2026.12.12-22.26.02:541][840]LogSlate: Display: Freetype font face in memory successfully created with synchronously loaded raw font file '../../../Engine/Content/Slate/Fonts/DroidSansFallback.ttf' subface 0 in Game thread.
+[2026.12.12-22.26.02:541][840]LogSlate: Display: Font face '../../../Engine/Content/Slate/Fonts/DroidSansFallback.ttf' subface index 0 successfully added to font face map in Game thread.
+[2026.12.12-22.26.12:390][262]LogFab: Display: Add listing to project - 94bfee39-8d7d-409c-89c9-40433550ee3a
+[2026.12.12-22.26.12:390][262]LogFab: Display: Listing type - glb
+[2026.12.12-22.26.12:390][262]LogFab: Display: Fab workflow registered for asset 94bfee39-8d7d-409c-89c9-40433550ee3a (1 in flight)
+[2026.12.12-22.26.16:703][444]LogStreaming: Display: FlushAsyncLoading(1372): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.26.16:705][444]LogInterchangeEngine: Display: Interchange import: Using stack [OverridePipeline] to import.
+[2026.12.12-22.26.16:705][444]LogInterchangeEngine: Display: Interchange start importing source [C:/Users/DarW/AppData/Local/Temp/FabLibrary/94bfee39-8d7d-409c-89c9-40433550ee3a/1024_mat_025_grass_extracted/1024_Mat_025_grass/GLB/Mat_025_grass.glb]
+[2026.12.12-22.26.16:787][448]LogStreaming: Display: FlushAsyncLoading(1373): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.26.16:924][454]LogStreaming: Display: FlushAsyncLoading(1377): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.26.16:985][457]LogStreaming: Display: FlushAsyncLoading(1378): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.26.17:117][458]LogTexture: Display: Building texture TwoD: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_basecolor_1k.025_basecolor_1k (BGRA8, 1263x842 x1x1x1) (Required Memory Estimate: 37.510521 MB), EncodeSpeed: Fast
+[2026.12.12-22.26.17:118][458]LogTexture: Display: Building texture TwoD: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/Mat_025_grass_MetallicRoughness.Mat_025_grass_MetallicRoughness (TFO_AutoDXT, 1024x1024 x1x1x1) (Required Memory Estimate: 94.208323 MB), EncodeSpeed: Fast
+[2026.12.12-22.26.17:160][459]LogTexture: Display: Building texture TwoD: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_normal_1k.025_normal_1k (BGRA8, 1263x842 x1x1x1) (Required Memory Estimate: 37.510521 MB), EncodeSpeed: Fast
+[2026.12.12-22.26.17:251][462]LogStaticMesh: Display: Building static mesh Mat_025_grass (Required Memory Estimate: 6.318716 MB)...
+[2026.12.12-22.26.17:307][464]LogTexture: Display: Building texture TwoD: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_ao_1k.025_ao_1k (BGRA8, 1263x842 x1x1x1) (Required Memory Estimate: 37.510521 MB), EncodeSpeed: Fast
+[2026.12.12-22.26.17:372][466]LogStaticMesh: Built static mesh [0.12s] /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/StaticMeshes/Mat_025_grass.Mat_025_grass
+[2026.12.12-22.26.18:711][467]LogMeshUtilities: Finished distance field build in 1.3s - 63x63x63 sparse distance field, 0.4Mb total, 0.0Mb always loaded, 84% occupied, 0 triangles, Mat_025_grass
+[2026.12.12-22.26.18:916][468]LogInterchangeEngine: Display: Interchange import completed [C:/Users/DarW/AppDat...24_Mat_025_grass/GLB/Mat_025_grass.glb]
+[2026.12.12-22.26.19:062][469]LogFab: Display: Fab workflow completed for asset 94bfee39-8d7d-409c-89c9-40433550ee3a
+[2026.12.12-22.26.21:253][547]LogMeshUtilities: Finished distance field build in 2.2s - 63x63x63 sparse distance field, 0.4Mb total, 0.0Mb always loaded, 84% occupied, 0 triangles, Mat_025_grass
+[2026.12.12-22.28.00:609][406]LogFab: Display: Add listing to project - 6c464b0c-cfc3-4b2f-bea1-5d303bc38c77
+[2026.12.12-22.28.00:609][406]LogFab: Display: Listing type - glb
+[2026.12.12-22.28.00:609][406]LogFab: Display: Fab workflow registered for asset 6c464b0c-cfc3-4b2f-bea1-5d303bc38c77 (1 in flight)
+[2026.12.12-22.28.22:131][344]LogStreaming: Display: FlushAsyncLoading(1379): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.28.22:133][344]LogInterchangeEngine: Display: Interchange import: Using stack [OverridePipeline] to import.
+[2026.12.12-22.28.22:134][344]LogInterchangeEngine: Display: Interchange start importing source [C:/Users/DarW/AppData/Local/Temp/FabLibrary/6c464b0c-cfc3-4b2f-bea1-5d303bc38c77/belarra_zohikatz_hezegunean.glb]
+[2026.12.12-22.28.22:243][349]LogStreaming: Display: FlushAsyncLoading(1380): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.28.24:718][455]LogStreaming: Display: FlushAsyncLoading(1381): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.28.27:271][472]LogStreaming: Display: FlushAsyncLoading(1383): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.28.41:301][966]LogSlate: Window 'Results for "dirt texture" | Search | Fab' being destroyed
+[2026.12.12-22.28.41:318][966]LogSlate: Window 'Results for "dirt texture" | Search | Fab' being destroyed
+[2026.12.12-22.28.41:538][966]LogAsyncCompilation: Display: BEWARE: AssetCompile memory estimate is greater than available, but we're running it [TextureDerivedData] anyway! RequiredMemory = 0.000 MiB + 4481.000 MiB, MemoryLimit = 3095.40625 MiB 
+[2026.12.12-22.28.41:538][966]LogAsyncCompilation: Display: BEWARE: AssetCompile memory estimate is greater than available, but we're running it [TextureDerivedData] anyway! RequiredMemory = 0.000 MiB + 4481.000 MiB, MemoryLimit = 3095.496094 MiB 
+[2026.12.12-22.28.41:595][970]LogStaticMesh: Display: Building static mesh belarra_zohikatz_hezegunean (Required Memory Estimate: 1916.118582 MB)...
+[2026.12.12-22.28.41:678][972]LogTexture: Display: Building texture TwoD: /Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Textures/belarra_zohikatz_hezegunean_texture_0.belarra_zohikatz_hezegunean_texture_0 (TFO_AutoDXT, 8192x8192 x1x1x1) (Required Memory Estimate: 4480.999983 MB), EncodeSpeed: Fast
+[2026.12.12-22.28.42:812][  4]LogWebBrowser: Deleting browser for Url=https://www.fab.com/plugins/ue5/search?q=dirt+texture.
+[2026.12.12-22.28.46:318][103]LogSlate: Window '025_Grass【Material & SeamlessTexture & Instance & Blueprint】 | Fab' being destroyed
+[2026.12.12-22.28.46:342][103]LogSlate: Window '025_Grass【Material & SeamlessTexture & Instance & Blueprint】 | Fab' being destroyed
+[2026.12.12-22.28.47:844][149]LogWebBrowser: Deleting browser for Url=https://www.fab.com/plugins/ue5/listings/94bfee39-8d7d-409c-89c9-40433550ee3a.
+[2026.12.12-22.28.57:569][444]Cmd: DELETE
+[2026.12.12-22.28.57:569][444]Cmd: ACTOR DELETE
+[2026.12.12-22.28.57:685][444]LogStaticMesh: Display: Waiting for static meshes to be ready 0/1 (/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/StaticMeshes/belarra_zohikatz_hezegunean) ...
+[2026.12.12-22.29.05:545][444]LogStaticMesh: Built static mesh [24.01s] /Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/StaticMeshes/belarra_zohikatz_hezegunean.belarra_zohikatz_hezegunean
+[2026.12.12-22.29.08:731][444]LogEditorActor: Deleted Actor: LandscapeStreamingProxy
+[2026.12.12-22.29.09:000][444]LogUObjectHash: Compacting FUObjectHashTables data took   4.90ms
+[2026.12.12-22.29.09:009][444]LogEditorActor: Deleted 1 Actors (11.439 secs)
+[2026.12.12-22.29.10:969][444]LogMeshUtilities: Finished distance field build in 2.5s - 126x126x14 sparse distance field, 0.3Mb total, 0.0Mb always loaded, 93% occupied, 0 triangles, belarra_zohikatz_hezegunean
+[2026.12.12-22.29.11:573][445]LogInterchangeEngine: Display: Interchange import completed [C:/Users/DarW/AppDat...2f-bea1-5d303bc38c77/belarra_zohikatz_hezegunean.glb]
+[2026.12.12-22.29.11:784][446]LogFab: Display: Fab workflow completed for asset 6c464b0c-cfc3-4b2f-bea1-5d303bc38c77
+[2026.12.12-22.29.22:466][832]LogMeshUtilities: Finished distance field build in 4.5s - 126x126x14 sparse distance field, 0.3Mb total, 0.0Mb always loaded, 93% occupied, 0 triangles, belarra_zohikatz_hezegunean
+[2026.12.12-22.29.23:541][868]LogMeshUtilities: Finished mesh card build in 1.1s belarra_zohikatz_hezegunean tris:0 surfels:3733
+[2026.12.12-22.29.33:354][302]Cmd: DELETE
+[2026.12.12-22.29.33:354][302]Cmd: ACTOR DELETE
+[2026.12.12-22.29.33:361][302]LogEditorActor: Deleted Actor: Landscape
+[2026.12.12-22.29.33:782][302]LogUObjectHash: Compacting FUObjectHashTables data took   9.15ms
+[2026.12.12-22.29.33:793][302]LogEditorActor: Deleted 1 Actors (0.440 secs)
+[2026.12.12-22.29.41:370][660]LogStreaming: Display: FlushAsyncLoading(1384): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.29.44:244][660]LogTexture: Display: Building texture TwoD: /Engine/Transient.Texture2D_6 (BGRA8, 128x128 x1x1x1) (Required Memory Estimate: 1.515617 MB), EncodeSpeed: Fast
+[2026.12.12-22.29.45:703][661]LogEditorModes: Warning: ITF Gizmos and Controls have been disabled. The "Landscape" Editor Mode requires the legacy systems.
+[2026.12.12-22.30.27:845][851]LogContentBrowser: Deferred new asset file creation: NewMaterial
+[2026.12.12-22.30.27:872][851]LogContentBrowser: Creating deferred item: NewMaterial
+[2026.12.12-22.30.27:916][852]LogContentBrowser: Renaming the item being created (Deferred Item: NewMaterial).
+[2026.12.12-22.30.40:991][402]LogContentBrowser: Attempting asset rename: NewMaterial -> Landscape
+[2026.12.12-22.30.40:997][402]LogContentBrowser: End creating deferred item NewMaterial
+[2026.12.12-22.30.43:090][480]LogAssetEditorSubsystem: Opening Asset editor for Material /Game/Landscape.Landscape
+[2026.12.12-22.30.55:591][845]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 18842.730469
+[2026.12.12-22.30.55:780][852]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.12-22.30.55:780][852]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 18842.892578, Update Interval: 304.881744
+[2026.12.12-22.32.27:728][269]LogShaderCompilers: Display: ================================================
+[2026.12.12-22.32.27:728][269]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.12-22.32.27:728][269]LogShaderCompilers: Display: Total job queries 776, among them cache hits 192 (24.74%), DDC hits 371 (47.81%), Duplicates 70 (9.02%)
+[2026.12.12-22.32.27:728][269]LogShaderCompilers: Display: Tracking 514 distinct input hashes that result in 343 distinct outputs (66.73%)
+[2026.12.12-22.32.27:728][269]LogShaderCompilers: Display: RAM used: 4.59 MiB of 819.20 MiB budget. Usage: 0.56%
+[2026.12.12-22.32.27:728][269]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display: Shaders Compiled: 144
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display: Jobs assigned 144, completed 144 (100%)
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display: Average time worker was idle: 2656.14 s
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display: Time job spent in pending queue: average 10.59 s, longest 35.97 s
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display: Job execution time: average 11.38 s, max 20.13 s
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display: Job life time (pending + execution): average 21.97 s, max 39.44
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display: Shader code size: total 1.512 MiB, numShaders 144, average 10.751 KiB, min 1.912 KiB, max 40.471 KiB
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 63.92 s
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display: Jobs were issued in 39 batches (only local compilation was used), average 3.69 jobs/batch
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display: Average processing rate: 2.25 jobs/sec
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display: Total thread time: 208.264 s
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display: Total thread preprocess time: 37.719 s
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display: Percentage time preprocessing: 18.11%
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display: Effective parallelization: 3.26 (times faster than compiling all shaders on one thread). Compare with number of workers: 4 - 0.814564
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    1 times, average 9.03 sec, max 9.03 sec, min 9.03 sec)
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    1 times, average 6.88 sec, max 6.88 sec, min 6.88 sec)
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled    7 times, average 3.74 sec, max 4.48 sec, min 2.97 sec)
+[2026.12.12-22.32.27:729][269]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS (compiled    7 times, average 3.71 sec, max 4.61 sec, min 3.03 sec)
+[2026.12.12-22.32.27:730][269]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled   15 times, average 2.76 sec, max 4.06 sec, min 1.86 sec)
+[2026.12.12-22.32.27:730][269]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.12-22.32.27:730][269]LogShaderCompilers: Display:                                             FDebugViewModePS - 19.91% of total time (compiled   15 times, average 2.76 sec, max 4.06 sec, min 1.86 sec)
+[2026.12.12-22.32.27:730][269]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader - 12.56% of total time (compiled    7 times, average 3.74 sec, max 4.48 sec, min 2.97 sec)
+[2026.12.12-22.32.27:730][269]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS - 12.48% of total time (compiled    7 times, average 3.71 sec, max 4.61 sec, min 3.03 sec)
+[2026.12.12-22.32.27:730][269]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 8.03% of total time (compiled   16 times, average 1.05 sec, max 1.38 sec, min 0.71 sec)
+[2026.12.12-22.32.27:730][269]LogShaderCompilers: Display:                        FLumenTranslucencyRadianceCacheMarkPS - 5.68% of total time (compiled   14 times, average 0.85 sec, max 1.09 sec, min 0.53 sec)
+[2026.12.12-22.32.27:730][269]LogShaderCompilers: Display: === Material stats ===
+[2026.12.12-22.32.27:730][269]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.12-22.32.27:730][269]LogShaderCompilers: Display: Materials Translated:    239
+[2026.12.12-22.32.27:730][269]LogShaderCompilers: Display: Material Total Translate Time: 0.92 s
+[2026.12.12-22.32.27:730][269]LogShaderCompilers: Display: Material Translation Only: 0.32 s (34%)
+[2026.12.12-22.32.27:730][269]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.12-22.32.27:730][269]LogShaderCompilers: Display: Material Cache Hits: 42 (18%)
+[2026.12.12-22.32.27:730][269]LogShaderCompilers: Display: ================================================
+[2026.12.12-22.34.15:825][196]LogStreaming: Display: FlushAsyncLoading(1393): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.34.16:317][196]LogTextureFormatOodle: Display: Oodle Texture loading DLL: oo2tex_win64_2.9.10.dll
+[2026.12.12-22.34.22:620][335]LogShaderCompilers: Display: Cancelled job 0x0000020337010A00 with pending SubmitJob call.
+[2026.12.12-22.34.22:621][335]LogShaderCompilers: Display: Cancelled job 0x0000020337013C00 with pending SubmitJob call.
+[2026.12.12-22.34.54:422][338]LogShaderCompilers: Display: Cancelled job 0x0000020337012800 with pending SubmitJob call.
+[2026.12.12-22.34.54:423][338]LogShaderCompilers: Display: Cancelled job 0x0000020337010000 with pending SubmitJob call.
+[2026.12.12-22.35.27:730][408]LogShaderCompilers: Display: ================================================
+[2026.12.12-22.35.27:730][408]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.12-22.35.27:730][408]LogShaderCompilers: Display: Total job queries 805, among them cache hits 208 (25.84%), DDC hits 371 (46.09%), Duplicates 72 (8.94%)
+[2026.12.12-22.35.27:730][408]LogShaderCompilers: Display: Tracking 517 distinct input hashes that result in 344 distinct outputs (66.54%)
+[2026.12.12-22.35.27:730][408]LogShaderCompilers: Display: RAM used: 4.61 MiB of 819.20 MiB budget. Usage: 0.56%
+[2026.12.12-22.35.27:730][408]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.12-22.35.27:730][408]LogShaderCompilers: Display: Shaders Compiled: 168
+[2026.12.12-22.35.27:730][408]LogShaderCompilers: Display: Jobs assigned 168, completed 168 (100%)
+[2026.12.12-22.35.27:730][408]LogShaderCompilers: Display: Average time worker was idle: 1566.85 s
+[2026.12.12-22.35.27:730][408]LogShaderCompilers: Display: Time job spent in pending queue: average 9.09 s, longest 35.97 s
+[2026.12.12-22.35.27:730][408]LogShaderCompilers: Display: Job execution time: average 9.88 s, max 20.13 s
+[2026.12.12-22.35.27:730][408]LogShaderCompilers: Display: Job life time (pending + execution): average 18.97 s, max 39.44
+[2026.12.12-22.35.27:730][408]LogShaderCompilers: Display: Shader code size: total 1.712 MiB, numShaders 168, average 10.437 KiB, min 1.912 KiB, max 40.471 KiB
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 76.68 s
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display: Jobs were issued in 63 batches (only local compilation was used), average 2.67 jobs/batch
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display: Average processing rate: 2.19 jobs/sec
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display: Total thread time: 224.593 s
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display: Total thread preprocess time: 39.151 s
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display: Percentage time preprocessing: 17.43%
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display: Effective parallelization: 2.93 (times faster than compiling all shaders on one thread). Compare with number of workers: 4 - 0.732226
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    1 times, average 9.03 sec, max 9.03 sec, min 9.03 sec)
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    1 times, average 6.88 sec, max 6.88 sec, min 6.88 sec)
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled    7 times, average 3.74 sec, max 4.48 sec, min 2.97 sec)
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS (compiled    7 times, average 3.71 sec, max 4.61 sec, min 3.03 sec)
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled   15 times, average 2.76 sec, max 4.06 sec, min 1.86 sec)
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display:                                             FDebugViewModePS - 18.46% of total time (compiled   15 times, average 2.76 sec, max 4.06 sec, min 1.86 sec)
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 11.91% of total time (compiled   28 times, average 0.96 sec, max 2.30 sec, min 0.58 sec)
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader - 11.64% of total time (compiled    7 times, average 3.74 sec, max 4.48 sec, min 2.97 sec)
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS - 11.57% of total time (compiled    7 times, average 3.71 sec, max 4.61 sec, min 3.03 sec)
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 7.82% of total time (compiled   23 times, average 0.76 sec, max 1.74 sec, min 0.27 sec)
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display: === Material stats ===
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display: Materials Translated:    265
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display: Material Total Translate Time: 0.93 s
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display: Material Translation Only: 0.33 s (35%)
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.12-22.35.27:731][408]LogShaderCompilers: Display: Material Cache Hits: 42 (16%)
+[2026.12.12-22.35.27:732][408]LogShaderCompilers: Display: ================================================
+[2026.12.12-22.36.32:594][671]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 19179.718750
+[2026.12.12-22.36.32:784][678]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.12-22.36.32:784][679]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 19179.880859, Update Interval: 322.099670
+[2026.12.12-22.37.16:214][276]LogStreaming: Display: FlushAsyncLoading(1482): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.37.16:245][276]LogTexture: Display: Building texture TwoD: /Game/Fab/Modular_Medieval_Tavern_v_1_0/SM_1_Wall_and_window/Textures/dirt_4-1K.dirt_4-1K (TFO_AutoDXT, 1024x1024 x1x1x1) (Required Memory Estimate: 94.208323 MB), EncodeSpeed: Fast
+[2026.12.12-22.37.20:185][401]LogAssetEditorSubsystem: Opening Asset editor for MaterialInstanceConstant /Game/Fab/Modular_Medieval_Tavern_v_1_0/SM_1_Wall_and_window/Materials/Window_Glass_dirty.Window_Glass_dirty
+[2026.12.12-22.38.10:438][765]LogAssetEditorSubsystem: Opening Asset editor for MaterialInstanceConstant /Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Materials/material0.material0
+[2026.12.12-22.38.25:110][179]LogWorld: UWorld::CleanupWorld for World_13, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-22.38.25:110][179]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-22.38.25:401][179]LogUObjectHash: Compacting FUObjectHashTables data took   3.06ms
+[2026.12.12-22.38.27:750][262]LogShaderCompilers: Display: ================================================
+[2026.12.12-22.38.27:750][262]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.12-22.38.27:750][262]LogShaderCompilers: Display: Total job queries 848, among them cache hits 222 (26.18%), DDC hits 391 (46.11%), Duplicates 72 (8.49%)
+[2026.12.12-22.38.27:750][262]LogShaderCompilers: Display: Tracking 541 distinct input hashes that result in 356 distinct outputs (65.80%)
+[2026.12.12-22.38.27:750][262]LogShaderCompilers: Display: RAM used: 4.75 MiB of 819.20 MiB budget. Usage: 0.58%
+[2026.12.12-22.38.27:750][262]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.12-22.38.27:750][262]LogShaderCompilers: Display: Shaders Compiled: 182
+[2026.12.12-22.38.27:750][262]LogShaderCompilers: Display: Jobs assigned 182, completed 182 (100%)
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display: Average time worker was idle: 1266.31 s
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display: Time job spent in pending queue: average 8.39 s, longest 35.97 s
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display: Job execution time: average 9.20 s, max 20.13 s
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display: Job life time (pending + execution): average 17.60 s, max 39.44
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display: Shader code size: total 1.876 MiB, numShaders 182, average 10.555 KiB, min 1.912 KiB, max 64.676 KiB
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 87.22 s
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display: Jobs were issued in 77 batches (only local compilation was used), average 2.36 jobs/batch
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display: Average processing rate: 2.09 jobs/sec
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display: Total thread time: 237.161 s
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display: Total thread preprocess time: 40.575 s
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display: Percentage time preprocessing: 17.11%
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display: Effective parallelization: 2.72 (times faster than compiling all shaders on one thread). Compare with number of workers: 4 - 0.679779
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    1 times, average 9.03 sec, max 9.03 sec, min 9.03 sec)
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    1 times, average 6.88 sec, max 6.88 sec, min 6.88 sec)
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled    7 times, average 3.74 sec, max 4.48 sec, min 2.97 sec)
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS (compiled    7 times, average 3.71 sec, max 4.61 sec, min 3.03 sec)
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled   15 times, average 2.76 sec, max 4.06 sec, min 1.86 sec)
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display:                                             FDebugViewModePS - 17.48% of total time (compiled   15 times, average 2.76 sec, max 4.06 sec, min 1.86 sec)
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 14.59% of total time (compiled   34 times, average 1.02 sec, max 4.45 sec, min 0.58 sec)
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader - 11.03% of total time (compiled    7 times, average 3.74 sec, max 4.48 sec, min 2.97 sec)
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS - 10.96% of total time (compiled    7 times, average 3.71 sec, max 4.61 sec, min 3.03 sec)
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 8.86% of total time (compiled   29 times, average 0.72 sec, max 1.74 sec, min 0.27 sec)
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display: === Material stats ===
+[2026.12.12-22.38.27:751][262]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.12-22.38.27:752][262]LogShaderCompilers: Display: Materials Translated:    276
+[2026.12.12-22.38.27:752][262]LogShaderCompilers: Display: Material Total Translate Time: 0.95 s
+[2026.12.12-22.38.27:752][262]LogShaderCompilers: Display: Material Translation Only: 0.33 s (35%)
+[2026.12.12-22.38.27:752][262]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.12-22.38.27:752][262]LogShaderCompilers: Display: Material Cache Hits: 42 (15%)
+[2026.12.12-22.38.27:752][262]LogShaderCompilers: Display: ================================================
+[2026.12.12-22.39.13:527][748]LogUObjectHash: Compacting FUObjectHashTables data took   3.63ms
+[2026.12.12-22.39.13:532][748]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/FirstPerson/Lvl_FirstPerson' took 0.065
+[2026.12.12-22.39.13:534][748]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_0] ([1] browsable assets)...
+[2026.12.12-22.39.13:537][748]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_0.weathered_grey_natural_rock_texture_texture_0]
+[2026.12.12-22.39.13:537][748]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_0]
+[2026.12.12-22.39.14:236][748]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_0_Auto2
+[2026.12.12-22.39.14:236][748]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/weathered_grey_natural_rock_text457DF72D490CDDBC540E7DA327C612CA.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_0_Auto2.uasset'
+[2026.12.12-22.39.14:237][748]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_1] ([1] browsable assets)...
+[2026.12.12-22.39.14:239][748]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_1.weathered_grey_natural_rock_texture_texture_1]
+[2026.12.12-22.39.14:239][748]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_1]
+[2026.12.12-22.39.15:125][748]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_1_Auto2
+[2026.12.12-22.39.15:125][748]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/weathered_grey_natural_rock_textB3F685EA4F2200EEF6436184B331FC2F.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_1_Auto2.uasset'
+[2026.12.12-22.39.15:125][748]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_2] ([1] browsable assets)...
+[2026.12.12-22.39.15:127][748]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_2.weathered_grey_natural_rock_texture_texture_2]
+[2026.12.12-22.39.15:128][748]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_2]
+[2026.12.12-22.39.15:808][748]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_2_Auto2
+[2026.12.12-22.39.15:808][748]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/weathered_grey_natural_rock_text70738ED24DFA208271E6CCB1564BA2FA.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_2_Auto2.uasset'
+[2026.12.12-22.39.15:808][748]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Materials/initialShadingGroup] ([1] browsable assets)...
+[2026.12.12-22.39.15:817][748]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Materials/initialShadingGroup.initialShadingGroup]
+[2026.12.12-22.39.15:817][748]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Materials/initialShadingGroup]
+[2026.12.12-22.39.15:826][748]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Materials/initialShadingGroup_Auto2
+[2026.12.12-22.39.15:826][748]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/initialShadingGroup_Auto2D9D0EBB34998E0B8B87DA9A9B2876BEB.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Materials/initialShadingGroup_Auto2.uasset'
+[2026.12.12-22.39.15:828][748]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/StaticMeshes/weathered_grey_natural_rock_texture] ([1] browsable assets)...
+[2026.12.12-22.39.15:835][748]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/StaticMeshes/weathered_grey_natural_rock_texture.weathered_grey_natural_rock_texture]
+[2026.12.12-22.39.15:835][748]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/StaticMeshes/weathered_grey_natural_rock_texture]
+[2026.12.12-22.39.15:892][748]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/StaticMeshes/weathered_grey_natural_rock_texture_Auto2
+[2026.12.12-22.39.15:892][748]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/weathered_grey_natural_rock_textC6230EB444471A54E63459BEA48EBCEE.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/StaticMeshes/weathered_grey_natural_rock_texture_Auto2.uasset'
+[2026.12.12-22.39.15:959][748]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_basecolor_1k] ([1] browsable assets)...
+[2026.12.12-22.39.15:965][748]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_basecolor_1k.025_basecolor_1k]
+[2026.12.12-22.39.15:965][748]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_basecolor_1k]
+[2026.12.12-22.39.15:977][748]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_basecolor_1k_Auto2
+[2026.12.12-22.39.15:977][748]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/025_basecolor_1k_Auto205F65F804AD209869AFAF986969D6941.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_basecolor_1k_Auto2.uasset'
+[2026.12.12-22.39.15:978][748]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/Mat_025_grass_MetallicRoughness] ([1] browsable assets)...
+[2026.12.12-22.39.15:980][748]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/Mat_025_grass_MetallicRoughness.Mat_025_grass_MetallicRoughness]
+[2026.12.12-22.39.15:980][748]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/Mat_025_grass_MetallicRoughness]
+[2026.12.12-22.39.15:989][748]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/Mat_025_grass_MetallicRoughness_Auto2
+[2026.12.12-22.39.15:989][748]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Mat_025_grass_MetallicRoughness_5C70C50B4EFFD224BBCBC7A0D80C0132.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/Mat_025_grass_MetallicRoughness_Auto2.uasset'
+[2026.12.12-22.39.15:990][748]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_normal_1k] ([1] browsable assets)...
+[2026.12.12-22.39.15:992][748]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_normal_1k.025_normal_1k]
+[2026.12.12-22.39.15:992][748]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_normal_1k]
+[2026.12.12-22.39.16:010][748]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_normal_1k_Auto2
+[2026.12.12-22.39.16:010][748]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/025_normal_1k_Auto214BBBACF4C9EF379FB2195805859CCEB.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_normal_1k_Auto2.uasset'
+[2026.12.12-22.39.16:011][748]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_ao_1k] ([1] browsable assets)...
+[2026.12.12-22.39.16:013][748]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_ao_1k.025_ao_1k]
+[2026.12.12-22.39.16:013][748]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_ao_1k]
+[2026.12.12-22.39.16:023][748]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_ao_1k_Auto2
+[2026.12.12-22.39.16:023][748]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/025_ao_1k_Auto2DA4A3735473F7547B408E7A395A4A013.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_ao_1k_Auto2.uasset'
+[2026.12.12-22.39.16:024][748]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Materials/Mat_025_grass] ([1] browsable assets)...
+[2026.12.12-22.39.16:031][748]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Materials/Mat_025_grass.Mat_025_grass]
+[2026.12.12-22.39.16:031][748]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Materials/Mat_025_grass]
+[2026.12.12-22.39.16:040][748]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Materials/Mat_025_grass_Auto2
+[2026.12.12-22.39.16:040][748]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Mat_025_grass_Auto2534D17D34F76244DCA666DAC57F9E289.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Materials/Mat_025_grass_Auto2.uasset'
+[2026.12.12-22.39.16:040][748]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/StaticMeshes/Mat_025_grass] ([1] browsable assets)...
+[2026.12.12-22.39.16:049][748]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/StaticMeshes/Mat_025_grass.Mat_025_grass]
+[2026.12.12-22.39.16:049][748]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/StaticMeshes/Mat_025_grass]
+[2026.12.12-22.39.16:081][748]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/StaticMeshes/Mat_025_grass_Auto2
+[2026.12.12-22.39.16:081][748]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Mat_025_grass_Auto282B2788047EACA78A02FFE8E348329D6.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/StaticMeshes/Mat_025_grass_Auto2.uasset'
+[2026.12.12-22.39.16:083][748]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Textures/belarra_zohikatz_hezegunean_texture_0] ([1] browsable assets)...
+[2026.12.12-22.39.16:085][748]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Textures/belarra_zohikatz_hezegunean_texture_0.belarra_zohikatz_hezegunean_texture_0]
+[2026.12.12-22.39.16:085][748]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Textures/belarra_zohikatz_hezegunean_texture_0]
+[2026.12.12-22.39.17:642][748]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Textures/belarra_zohikatz_hezegunean_texture_0_Auto2
+[2026.12.12-22.39.17:642][748]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/belarra_zohikatz_hezegunean_text315DC70D49943A9B62D8F5AFCC12C195.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Textures/belarra_zohikatz_hezegunean_texture_0_Auto2.uasset'
+[2026.12.12-22.39.17:643][748]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Materials/material0] ([1] browsable assets)...
+[2026.12.12-22.39.17:651][748]OBJ SavePackage:     Rendered thumbnail for [MaterialInstanceConstant /Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Materials/material0.material0]
+[2026.12.12-22.39.17:651][748]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Materials/material0]
+[2026.12.12-22.39.17:689][748]LogUObjectHash: Compacting FUObjectHashTables data took   1.01ms
+[2026.12.12-22.39.20:252][748]LogUObjectHash: Compacting FUObjectHashTables data took   1.18ms
+[2026.12.12-22.39.20:265][748]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Materials/material0_Auto2
+[2026.12.12-22.39.20:265][748]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/material0_Auto214CD6A5C4F87D7D72D64D0AF46465339.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Materials/material0_Auto2.uasset'
+[2026.12.12-22.39.20:267][748]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/StaticMeshes/belarra_zohikatz_hezegunean] ([1] browsable assets)...
+[2026.12.12-22.39.20:288][748]OBJ SavePackage:     Rendered thumbnail for [StaticMesh /Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/StaticMeshes/belarra_zohikatz_hezegunean.belarra_zohikatz_hezegunean]
+[2026.12.12-22.39.20:288][748]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/StaticMeshes/belarra_zohikatz_hezegunean]
+[2026.12.12-22.39.21:012][748]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/StaticMeshes/belarra_zohikatz_hezegunean_Auto2
+[2026.12.12-22.39.21:013][748]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/belarra_zohikatz_hezegunean_Auto705EB27D464931C6DC614B9A469D71FD.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/StaticMeshes/belarra_zohikatz_hezegunean_Auto2.uasset'
+[2026.12.12-22.39.21:014][748]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Landscape] ([1] browsable assets)...
+[2026.12.12-22.39.21:024][748]OBJ SavePackage:     Rendered thumbnail for [Material /Game/Landscape.Landscape]
+[2026.12.12-22.39.21:024][748]OBJ SavePackage: Finished generating thumbnails for package [/Game/Landscape]
+[2026.12.12-22.39.21:024][748]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Landscape" FILE="D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/Landscape_Auto2.uasset" SILENT=false AUTOSAVING=true
+[2026.12.12-22.39.21:033][748]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/Landscape_Auto2
+[2026.12.12-22.39.21:033][748]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Landscape_Auto2C00652934A2EA2370090A68302D47708.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/Landscape_Auto2.uasset'
+[2026.12.12-22.39.21:034][748]LogFileHelpers: Auto-saving content packages took 7.502
+[2026.12.12-22.40.36:344][153]LogEditorTransaction: Undo Clear Children
+[2026.12.12-22.40.40:614][153]LogUObjectHash: Compacting FUObjectHashTables data took   3.63ms
+[2026.12.12-22.40.42:393][153]LogUObjectHash: Compacting FUObjectHashTables data took   0.97ms
+[2026.12.12-22.41.06:067][865]LogD3D12RHI: Waited for PSO creation for 100.000000ms
+[2026.12.12-22.41.09:853][972]LogStreaming: Display: FlushAsyncLoading(1483): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-22.41.13:243][ 40]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Landscape_UAID_B42E99360A2ABA1D03_2139040194.Heightmap_0 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.12-22.41.13:317][ 40]LogLandscape: RegisterLandscapeActorWithProxyInternal: Automatically enabling edit layers on ALandscape: Landscape /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Landscape_UAID_B42E99360A2ABA1D03_2139040194
+[2026.12.12-22.41.13:326][ 40]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Landscape_UAID_B42E99360A2ABA1D03_2139040194.Heightmap_1 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.140617 MB), EncodeSpeed: Fast
+[2026.12.12-22.41.13:329][ 40]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.Landscape_UAID_B42E99360A2ABA1D03_2139040194.Heightmap_1 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.140617 MB), EncodeSpeed: Fast
+[2026.12.12-22.41.13:673][ 40]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.LandscapeStreamingProxy_2PYR6EK5FPHG2BIFFGH5V62S9_126_0_0_0.Heightmap_0 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.12-22.41.13:673][ 40]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.LandscapeStreamingProxy_2PYR6EK5FPHG2BIFFGH5V62S9_126_0_0_0.Heightmap_1 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: ================================================
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: Total job queries 910, among them cache hits 242 (26.59%), DDC hits 408 (44.84%), Duplicates 80 (8.79%)
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: Tracking 570 distinct input hashes that result in 377 distinct outputs (66.14%)
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: RAM used: 4.98 MiB of 819.20 MiB budget. Usage: 0.61%
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: Shaders Compiled: 206
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: Jobs assigned 206, completed 206 (100%)
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: Average time worker was idle: 972.91 s
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: Time job spent in pending queue: average 7.43 s, longest 35.97 s
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: Job execution time: average 8.22 s, max 20.13 s
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: Job life time (pending + execution): average 15.65 s, max 39.44
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: Shader code size: total 2.091 MiB, numShaders 206, average 10.395 KiB, min 1.912 KiB, max 64.676 KiB
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 96.72 s
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: Jobs were issued in 101 batches (only local compilation was used), average 2.04 jobs/batch
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: Average processing rate: 2.13 jobs/sec
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: Total thread time: 251.605 s
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: Total thread preprocess time: 44.43 s
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: Percentage time preprocessing: 17.66%
+[2026.12.12-22.41.27:751][511]LogShaderCompilers: Display: Effective parallelization: 2.60 (times faster than compiling all shaders on one thread). Compare with number of workers: 4 - 0.650337
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    1 times, average 9.03 sec, max 9.03 sec, min 9.03 sec)
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    1 times, average 6.88 sec, max 6.88 sec, min 6.88 sec)
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled    7 times, average 3.74 sec, max 4.48 sec, min 2.97 sec)
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS (compiled    7 times, average 3.71 sec, max 4.61 sec, min 3.03 sec)
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled   18 times, average 2.48 sec, max 4.06 sec, min 1.01 sec)
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display:                                             FDebugViewModePS - 17.76% of total time (compiled   18 times, average 2.48 sec, max 4.06 sec, min 1.01 sec)
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 15.56% of total time (compiled   42 times, average 0.93 sec, max 4.45 sec, min 0.31 sec)
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader - 10.39% of total time (compiled    7 times, average 3.74 sec, max 4.48 sec, min 2.97 sec)
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS - 10.33% of total time (compiled    7 times, average 3.71 sec, max 4.61 sec, min 3.03 sec)
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 9.73% of total time (compiled   37 times, average 0.66 sec, max 1.74 sec, min 0.25 sec)
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display: === Material stats ===
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display: Materials Translated:    298
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display: Material Total Translate Time: 1.71 s
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display: Material Translation Only: 0.34 s (20%)
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display: Material Cache Hits: 42 (14%)
+[2026.12.12-22.41.27:752][511]LogShaderCompilers: Display: ================================================
+[2026.12.12-22.42.26:502][466]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 19533.595703
+[2026.12.12-22.42.26:700][474]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.12-22.42.26:700][474]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 19533.767578, Update Interval: 340.284424
+[2026.12.12-22.43.41:943][838]Cmd: TRANSACTION UNDO
+[2026.12.12-22.43.41:943][838]LogEditorTransaction: Undo Landscape Editing: Sculpt
+[2026.12.12-22.43.41:958][838]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.LandscapeStreamingProxy_2PYR6EK5FPHG2BIFFGH5V62S9_126_0_0_0.Heightmap_1 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.12-22.44.08:773][616]Cmd: TRANSACTION UNDO
+[2026.12.12-22.44.08:773][616]LogEditorTransaction: Undo Landscape Editing: Sculpt
+[2026.12.12-22.44.08:785][616]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.LandscapeStreamingProxy_2PYR6EK5FPHG2BIFFGH5V62S9_126_0_0_0.Heightmap_1 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.12-22.44.09:743][629]Cmd: TRANSACTION UNDO
+[2026.12.12-22.44.09:743][629]LogEditorTransaction: Undo Landscape Editing: Sculpt
+[2026.12.12-22.44.09:754][629]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.LandscapeStreamingProxy_2PYR6EK5FPHG2BIFFGH5V62S9_126_0_0_0.Heightmap_1 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.12-22.44.56:861][191]Cmd: TRANSACTION UNDO
+[2026.12.12-22.44.56:861][191]LogEditorTransaction: Undo Landscape Editing: Sculpt
+[2026.12.12-22.44.57:008][191]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.LandscapeStreamingProxy_2PYR6EK5FPHG2BIFFGH5V62S9_126_0_0_0.Heightmap_1 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.12-22.45.00:166][275]LogViewportSelectionUtilities: Clicking on Actor (context menu): StaticMeshActor (SM_Stone_Portal_Complete_A)
+[2026.12.12-22.45.00:500][284]Cmd: TRANSACTION UNDO
+[2026.12.12-22.45.00:500][284]LogEditorTransaction: Undo Landscape Editing: Sculpt
+[2026.12.12-22.45.02:342][326]Cmd: TRANSACTION UNDO
+[2026.12.12-22.45.02:342][326]LogEditorTransaction: Undo Landscape Editing: Sculpt
+[2026.12.12-22.45.05:365][436]Cmd: TRANSACTION UNDO
+[2026.12.12-22.45.05:366][436]LogEditorTransaction: Undo Landscape Editing: Sculpt
+[2026.12.12-22.45.12:062][652]Cmd: TRANSACTION UNDO
+[2026.12.12-22.45.12:062][652]LogEditorTransaction: Undo Landscape Editing: Sculpt
+[2026.12.12-22.46.35:861][385]LogViewportSelectionUtilities: Clicking on Actor (double click): StaticMeshActor (House_30)
+[2026.12.12-22.46.36:301][391]LogViewportSelectionUtilities: Clicking on Actor (double click): StaticMeshActor (House_30)
+[2026.12.12-22.46.36:741][405]LogViewportSelectionUtilities: Clicking on Actor (double click): StaticMeshActor (House_30)
+[2026.12.12-22.47.09:337][609]Cmd: TRANSACTION UNDO
+[2026.12.12-22.47.09:337][609]LogEditorTransaction: Undo Landscape Editing: Sculpt
+[2026.12.12-22.47.09:433][609]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.LandscapeStreamingProxy_2PYR6EK5FPHG2BIFFGH5V62S9_126_0_0_0.Heightmap_1 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.12-22.47.11:914][680]Cmd: TRANSACTION UNDO
+[2026.12.12-22.47.11:914][680]LogEditorTransaction: Undo Landscape Editing: Sculpt
+[2026.12.12-22.48.19:162][788]Cmd: TRANSACTION UNDO
+[2026.12.12-22.48.19:162][788]LogEditorTransaction: Undo Landscape Editing: Smooth
+[2026.12.12-22.48.19:173][788]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.LandscapeStreamingProxy_2PYR6EK5FPHG2BIFFGH5V62S9_126_0_0_0.Heightmap_1 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.12-22.48.46:965][829]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 19914.085938
+[2026.12.12-22.48.47:155][836]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.12-22.48.47:155][836]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 19914.246094, Update Interval: 324.236572
+[2026.12.12-22.49.01:958][ 14]LogSlate: Window 'Create New Landscape Layer Info Object' being destroyed
+[2026.12.12-22.49.09:064][143]LogSlate: Window 'Create New Landscape Layer Info Object' being destroyed
+[2026.12.12-22.49.14:852][256]LogSlate: Window 'Create New Landscape Layer Info Object' being destroyed
+[2026.12.12-22.49.21:667][475]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.LandscapeStreamingProxy_2PYR6EK5FPHG2BIFFGH5V62S9_126_0_0_0.Weightmap_0 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.140617 MB), EncodeSpeed: Fast
+[2026.12.12-22.49.35:493][925]LogAssetEditorSubsystem: Opening Asset editor for LandscapeLayerInfoObject /Game/FirstPerson/Lvl_FirstPerson_sharedassets/Rock_LayerInfo.Rock_LayerInfo
+[2026.12.12-22.50.05:995][767]LogSlate: Window 'Message' being destroyed
+[2026.12.12-22.50.06:023][767]Message dialog closed, result: Yes, title: Message, text: Would you like to apply the changes of the modified material to the original material?
+/Game/Landscape.Landscape
+(Selecting 'No' will cause all changes to be lost!)
+[2026.12.12-22.50.08:486][767]LogUObjectHash: Compacting FUObjectHashTables data took   4.43ms
+[2026.12.12-22.50.09:546][767]LogUObjectHash: Compacting FUObjectHashTables data took   2.50ms
+[2026.12.12-22.50.09:655][767]LogSlate: Window 'Rock_LayerInfo' being destroyed
+[2026.12.12-22.50.09:663][767]LogSlate: Window 'Rock_LayerInfo' being destroyed
+[2026.12.12-22.50.09:675][767]LogWorld: UWorld::CleanupWorld for World_10, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-22.50.09:675][767]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-22.50.09:943][767]LogWorld: UWorld::CleanupWorld for World_12, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-22.50.09:943][767]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-22.50.10:025][767]LogWorld: UWorld::CleanupWorld for World_14, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-22.50.10:025][767]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-22.50.10:191][767]LogUObjectHash: Compacting FUObjectHashTables data took   3.27ms
+[2026.12.12-22.50.27:826][498]LogShaderCompilers: Display: ================================================
+[2026.12.12-22.50.27:826][498]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.12-22.50.27:826][498]LogShaderCompilers: Display: Total job queries 932, among them cache hits 259 (27.79%), DDC hits 408 (43.78%), Duplicates 82 (8.80%)
+[2026.12.12-22.50.27:826][498]LogShaderCompilers: Display: Tracking 572 distinct input hashes that result in 378 distinct outputs (66.08%)
+[2026.12.12-22.50.27:826][498]LogShaderCompilers: Display: RAM used: 4.99 MiB of 819.20 MiB budget. Usage: 0.61%
+[2026.12.12-22.50.27:826][498]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.12-22.50.27:826][498]LogShaderCompilers: Display: Shaders Compiled: 210
+[2026.12.12-22.50.27:826][498]LogShaderCompilers: Display: Jobs assigned 210, completed 210 (100%)
+[2026.12.12-22.50.27:826][498]LogShaderCompilers: Display: Average time worker was idle: 944.65 s
+[2026.12.12-22.50.27:827][498]LogShaderCompilers: Display: Time job spent in pending queue: average 7.29 s, longest 35.97 s
+[2026.12.12-22.50.27:827][498]LogShaderCompilers: Display: Job execution time: average 8.09 s, max 20.13 s
+[2026.12.12-22.50.27:827][498]LogShaderCompilers: Display: Job life time (pending + execution): average 15.38 s, max 39.44
+[2026.12.12-22.50.27:827][498]LogShaderCompilers: Display: Shader code size: total 2.123 MiB, numShaders 210, average 10.354 KiB, min 1.912 KiB, max 64.676 KiB
+[2026.12.12-22.50.27:827][498]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 99.21 s
+[2026.12.12-22.50.27:827][498]LogShaderCompilers: Display: Jobs were issued in 105 batches (only local compilation was used), average 2.00 jobs/batch
+[2026.12.12-22.50.27:827][498]LogShaderCompilers: Display: Average processing rate: 2.12 jobs/sec
+[2026.12.12-22.50.27:827][498]LogShaderCompilers: Display: Total thread time: 253.454 s
+[2026.12.12-22.50.27:827][498]LogShaderCompilers: Display: Total thread preprocess time: 45.154 s
+[2026.12.12-22.50.27:827][498]LogShaderCompilers: Display: Percentage time preprocessing: 17.82%
+[2026.12.12-22.50.27:827][498]LogShaderCompilers: Display: Effective parallelization: 2.55 (times faster than compiling all shaders on one thread). Compare with number of workers: 4 - 0.638680
+[2026.12.12-22.50.27:827][498]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.12-22.50.27:827][498]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    1 times, average 9.03 sec, max 9.03 sec, min 9.03 sec)
+[2026.12.12-22.50.27:827][498]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    1 times, average 6.88 sec, max 6.88 sec, min 6.88 sec)
+[2026.12.12-22.50.27:827][498]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled    7 times, average 3.74 sec, max 4.48 sec, min 2.97 sec)
+[2026.12.12-22.50.27:827][498]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS (compiled    7 times, average 3.71 sec, max 4.61 sec, min 3.03 sec)
+[2026.12.12-22.50.27:827][498]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled   18 times, average 2.48 sec, max 4.06 sec, min 1.01 sec)
+[2026.12.12-22.50.27:827][498]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.12-22.50.27:828][498]LogShaderCompilers: Display:                                             FDebugViewModePS - 17.63% of total time (compiled   18 times, average 2.48 sec, max 4.06 sec, min 1.01 sec)
+[2026.12.12-22.50.27:828][498]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 15.86% of total time (compiled   44 times, average 0.91 sec, max 4.45 sec, min 0.31 sec)
+[2026.12.12-22.50.27:828][498]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader - 10.32% of total time (compiled    7 times, average 3.74 sec, max 4.48 sec, min 2.97 sec)
+[2026.12.12-22.50.27:828][498]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS - 10.25% of total time (compiled    7 times, average 3.71 sec, max 4.61 sec, min 3.03 sec)
+[2026.12.12-22.50.27:828][498]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 9.99% of total time (compiled   39 times, average 0.65 sec, max 1.74 sec, min 0.25 sec)
+[2026.12.12-22.50.27:828][498]LogShaderCompilers: Display: === Material stats ===
+[2026.12.12-22.50.27:828][498]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.12-22.50.27:828][498]LogShaderCompilers: Display: Materials Translated:    306
+[2026.12.12-22.50.27:828][498]LogShaderCompilers: Display: Material Total Translate Time: 1.73 s
+[2026.12.12-22.50.27:828][498]LogShaderCompilers: Display: Material Translation Only: 0.34 s (20%)
+[2026.12.12-22.50.27:828][498]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.12-22.50.27:828][498]LogShaderCompilers: Display: Material Cache Hits: 42 (14%)
+[2026.12.12-22.50.27:828][498]LogShaderCompilers: Display: ================================================
+[2026.12.12-22.50.33:226][710]LogAssetEditorSubsystem: Opening Asset editor for LandscapeLayerInfoObject /Game/FirstPerson/Lvl_FirstPerson_sharedassets/Rock_LayerInfo.Rock_LayerInfo
+[2026.12.12-22.51.07:210][986]LogAssetEditorSubsystem: Opening Asset editor for Material /Game/Landscape.Landscape
+[2026.12.12-22.51.26:400][552]LogShaderCompilers: Display: Cancelled job 0x0000020337015000 with pending SubmitJob call.
+[2026.12.12-22.51.26:401][552]LogShaderCompilers: Display: Cancelled job 0x0000020337017800 with pending SubmitJob call.
+[2026.12.12-22.51.38:946][905]LogPSOHitching: Encountered 150 PSO creation hitches so far (132 graphics, 18 compute). 0 of them were precached.
+[2026.12.12-22.51.57:113][408]LogMaterialEditor: Applying material Landscape
+[2026.12.12-22.51.57:627][408]LogUObjectHash: Compacting FUObjectHashTables data took   3.60ms
+[2026.12.12-22.51.58:423][408]LogUObjectHash: Compacting FUObjectHashTables data took   3.35ms
+[2026.12.12-22.52.43:378][773]LogMaterialEditor: Applying material Landscape
+[2026.12.12-22.52.43:926][773]LogUObjectHash: Compacting FUObjectHashTables data took   2.87ms
+[2026.12.12-22.52.44:683][773]LogUObjectHash: Compacting FUObjectHashTables data took   1.32ms
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: ================================================
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: Total job queries 1,006, among them cache hits 289 (28.73%), DDC hits 408 (40.56%), Duplicates 90 (8.95%)
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: Tracking 584 distinct input hashes that result in 383 distinct outputs (65.58%)
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: RAM used: 5.03 MiB of 819.20 MiB budget. Usage: 0.61%
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: Shaders Compiled: 258
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: Jobs assigned 258, completed 258 (100%)
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: Average time worker was idle: 649.88 s
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: Time job spent in pending queue: average 5.95 s, longest 35.97 s
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: Job execution time: average 6.73 s, max 20.13 s
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: Job life time (pending + execution): average 12.68 s, max 39.44
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: Shader code size: total 2.492 MiB, numShaders 258, average 9.893 KiB, min 1.912 KiB, max 64.676 KiB
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 114.16 s
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: Jobs were issued in 153 batches (only local compilation was used), average 1.69 jobs/batch
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: Average processing rate: 2.26 jobs/sec
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: Total thread time: 284.15 s
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: Total thread preprocess time: 48.008 s
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: Percentage time preprocessing: 16.90%
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: Effective parallelization: 2.49 (times faster than compiling all shaders on one thread). Compare with number of workers: 4 - 0.622240
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    1 times, average 9.03 sec, max 9.03 sec, min 9.03 sec)
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    1 times, average 6.88 sec, max 6.88 sec, min 6.88 sec)
+[2026.12.12-22.53.27:835][287]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled    7 times, average 3.74 sec, max 4.48 sec, min 2.97 sec)
+[2026.12.12-22.53.27:836][287]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS (compiled    7 times, average 3.71 sec, max 4.61 sec, min 3.03 sec)
+[2026.12.12-22.53.27:836][287]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled   18 times, average 2.48 sec, max 4.06 sec, min 1.01 sec)
+[2026.12.12-22.53.27:836][287]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.12-22.53.27:836][287]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 20.10% of total time (compiled   68 times, average 0.84 sec, max 4.45 sec, min 0.31 sec)
+[2026.12.12-22.53.27:836][287]LogShaderCompilers: Display:                                             FDebugViewModePS - 15.73% of total time (compiled   18 times, average 2.48 sec, max 4.06 sec, min 1.01 sec)
+[2026.12.12-22.53.27:836][287]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 13.75% of total time (compiled   63 times, average 0.62 sec, max 1.74 sec, min 0.25 sec)
+[2026.12.12-22.53.27:836][287]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader - 9.20% of total time (compiled    7 times, average 3.74 sec, max 4.48 sec, min 2.97 sec)
+[2026.12.12-22.53.27:836][287]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS - 9.15% of total time (compiled    7 times, average 3.71 sec, max 4.61 sec, min 3.03 sec)
+[2026.12.12-22.53.27:836][287]LogShaderCompilers: Display: === Material stats ===
+[2026.12.12-22.53.27:836][287]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.12-22.53.27:836][287]LogShaderCompilers: Display: Materials Translated:    359
+[2026.12.12-22.53.27:836][287]LogShaderCompilers: Display: Material Total Translate Time: 1.95 s
+[2026.12.12-22.53.27:836][287]LogShaderCompilers: Display: Material Translation Only: 0.36 s (18%)
+[2026.12.12-22.53.27:836][287]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.12-22.53.27:836][287]LogShaderCompilers: Display: Material Cache Hits: 42 (12%)
+[2026.12.12-22.53.27:836][287]LogShaderCompilers: Display: ================================================
+[2026.12.12-22.54.52:683][ 32]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 20279.859375
+[2026.12.12-22.54.52:852][ 39]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.12-22.54.52:852][ 39]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 20280.005859, Update Interval: 353.340240
+[2026.12.12-22.58.18:909][910]Cmd: TRANSACTION UNDO
+[2026.12.12-22.58.18:909][910]LogEditorTransaction: Undo Landscape Editing: Erosion
+[2026.12.12-22.58.20:240][910]LogConsoleManager: Skipping CVar r.Mobile.AntiAliasing=2 while visiting another platform, because it was already visited with a higher priority
+[2026.12.12-22.58.20:314][910]LogDeviceProfileManager: Going up to parent DeviceProfile []
+[2026.12.12-22.58.20:391][910]LogConsoleManager: Skipping CVar r.Mobile.AntiAliasing=2 while visiting another platform, because it was already visited with a higher priority
+[2026.12.12-22.58.20:419][910]LogDeviceProfileManager: Going up to parent DeviceProfile []
+[2026.12.12-22.58.20:553][910]LogDeviceProfileManager: Going up to parent DeviceProfile []
+[2026.12.12-22.58.20:644][910]LogConsoleManager: Skipping CVar r.Mobile.AntiAliasing=2 while visiting another platform, because it was already visited with a higher priority
+[2026.12.12-22.58.20:661][910]LogDeviceProfileManager: Going up to parent DeviceProfile [AppleTV]
+[2026.12.12-22.58.20:661][910]LogDeviceProfileManager: Going up to parent DeviceProfile [IOS_Mid]
+[2026.12.12-22.58.20:661][910]LogDeviceProfileManager: Going up to parent DeviceProfile [IOS]
+[2026.12.12-22.58.20:661][910]LogDeviceProfileManager: Going up to parent DeviceProfile []
+[2026.12.12-22.58.20:661][910]LogConsoleManager: Skipping CVar r.Mobile.AntiAliasing=1 while visiting another platform, because it was already visited with a higher priority
+[2026.12.12-22.58.20:822][910]LogDeviceProfileManager: Display: Deviceprofile None not found.
+[2026.12.12-22.58.34:195][426]Cmd: TRANSACTION UNDO
+[2026.12.12-22.58.34:195][426]LogEditorTransaction: Undo Landscape Editing: Smooth
+[2026.12.12-22.58.34:208][426]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.LandscapeStreamingProxy_2PYR6EK5FPHG2BIFFGH5V62S9_126_0_0_0.Heightmap_1 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.12-22.58.38:120][555]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.LandscapeStreamingProxy_2PYR6EK5FPHG2BIFFGH5V62S9_126_0_0_0.Heightmap_0 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.12-23.00.33:455][591]LogViewportSelectionUtilities: Clicking on Actor (double click): StaticMeshActor (SM_Tiled_Floor_3x2)
+[2026.12.12-23.01.38:164][127]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 20685.347656
+[2026.12.12-23.01.38:357][137]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.12-23.01.38:357][138]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 20685.523438, Update Interval: 328.781403
+[2026.12.12-23.05.34:656][296]Cmd: TRANSACTION UNDO
+[2026.12.12-23.05.34:656][296]LogEditorTransaction: Undo Landscape Editing: Sculpt
+[2026.12.12-23.05.34:798][296]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.LandscapeStreamingProxy_2PYR6EK5FPHG2BIFFGH5V62S9_126_0_0_0.Heightmap_1 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.12-23.05.36:114][349]Cmd: TRANSACTION UNDO
+[2026.12.12-23.05.36:114][349]LogEditorTransaction: Undo Landscape Editing: Sculpt
+[2026.12.12-23.05.36:148][349]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.LandscapeStreamingProxy_2PYR6EK5FPHG2BIFFGH5V62S9_126_0_0_0.Heightmap_1 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.12-23.05.37:111][374]Cmd: TRANSACTION UNDO
+[2026.12.12-23.05.37:111][374]LogEditorTransaction: Undo Landscape Editing: Sculpt
+[2026.12.12-23.05.37:142][374]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.LandscapeStreamingProxy_2PYR6EK5FPHG2BIFFGH5V62S9_126_0_0_0.Heightmap_1 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.12-23.05.38:122][417]Cmd: TRANSACTION UNDO
+[2026.12.12-23.05.38:122][417]LogEditorTransaction: Undo Landscape Editing: Sculpt
+[2026.12.12-23.05.38:133][417]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.LandscapeStreamingProxy_2PYR6EK5FPHG2BIFFGH5V62S9_126_0_0_0.Heightmap_1 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.12-23.07.40:756][786]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 21047.937500
+[2026.12.12-23.07.40:987][790]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.12-23.07.40:987][790]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 21048.138672, Update Interval: 359.937744
+[2026.12.12-23.08.53:359][708]LogAssetEditorSubsystem: Opening Asset editor for LevelSequence /Game/GrandFinale.GrandFinale
+[2026.12.12-23.08.53:593][708]LogSequenceNavigator: Activating provider: LevelSequence
+[2026.12.12-23.08.53:593][708]LogSequenceNavigator: Loading provider state: LevelSequence
+[2026.12.12-23.08.53:684][708]LogSequenceNavigator: Tool instance 'LevelSequenceEditor' provider 'LevelSequence' registered
+[2026.12.12-23.09.57:994][669]LogDebuggerCommands: Repeating last play command: Selected Viewport
+[2026.12.12-23.09.58:022][669]LogContentBundle: [Lvl_FirstPerson(Editor)] Generating Streaming for 0 Content Bundles.
+[2026.12.12-23.09.58:022][669]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' started...
+[2026.12.12-23.09.58:034][669]LogWorldPartition: Display: GenerateStreaming for 'Lvl_FirstPerson' took 12.396 ms (total: 243.647 ms)
+[2026.12.12-23.09.58:035][669]LogCameraSystemEditor: No camera objects needed building (inspected 0 objects)
+[2026.12.12-23.09.58:035][669]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2026.12.12-23.09.58:062][669]LogPlayLevel: Display: Creating online subsystem for client :Context_48
+[2026.12.12-23.09.58:069][669]LogOnline: OSS: Created online subsystem instance for: :Context_48
+[2026.12.12-23.09.58:109][670]LogPlayLevel: Creating play world package: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.12-23.09.58:340][670]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE started...
+[2026.12.12-23.09.58:365][670]LogWorldPartition: Display: UWorldPartition::PostDuplicatePIE took 25.382 ms (total: 694.843 ms)
+[2026.12.12-23.09.58:365][670]LogPlayLevel: PIE: StaticDuplicateObject took: (0.256856s)
+[2026.12.12-23.09.58:366][670]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson to /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson (0.257007s)
+[2026.12.12-23.09.58:468][670]LogUObjectHash: Compacting FUObjectHashTables data took   4.20ms
+[2026.12.12-23.09.58:498][670]LogChaosDD: Creating Chaos Debug Draw Scene for world Lvl_FirstPerson
+[2026.12.12-23.09.58:508][670]LogWorldPartition: ULevel::OnLevelLoaded(Lvl_FirstPerson)(bIsOwningWorldGameWorld=1, bIsOwningWorldPartitioned=1, InitializeForMainWorld=1, InitializeForEditor=0, InitializeForGame=1)
+[2026.12.12-23.09.58:508][670]LogWorldPartition: Display: WorldPartition initialize started...
+[2026.12.12-23.09.58:508][670]LogWorldPartition: UWorldPartition::Initialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson, World Type = PIE, IsMainWorldPartition = 1, Location = V(0), Rotation = R(0), IsEditor = 0, IsGame = 0, IsPIEWorldTravel = 0, IsCooking = 0
+[2026.12.12-23.09.58:509][670]LogWorldPartition: UWorldPartition::Initialize Context : World NetMode = Standalone, IsServer = 0, IsDedicatedServer = 0, IsServerStreamingEnabled = 0, IsServerStreamingOutEnabled = 0, IsUsingMakingVisibleTransaction = 0, IsUsingMakingInvisibleTransaction = 0
+[2026.12.12-23.09.58:538][670]LogWorldPartition: Display: WorldPartition initialize took 29.517 ms (total: 11.1 sec)
+[2026.12.12-23.09.58:538][670]LogPlayLevel: PIE: World Init took: (0.039832s)
+[2026.12.12-23.09.58:539][670]LogAudio: Display: Creating Audio Device:                 Id: 33, Scope: Unique, Realtime: True
+[2026.12.12-23.09.58:539][670]LogAudioMixer: Display: bUseRenderScheduler set to true.
+[2026.12.12-23.09.58:539][670]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2026.12.12-23.09.58:539][670]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2026.12.12-23.09.58:539][670]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2026.12.12-23.09.58:539][670]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2026.12.12-23.09.58:539][670]LogAudioMixer: Display: 	Number of buffers to queue:			  1
+[2026.12.12-23.09.58:539][670]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2026.12.12-23.09.58:539][670]LogAudioMixer: Display: 	Number of Async Source Workers:		  4
+[2026.12.12-23.09.58:539][670]LogAudio: Display: AudioDevice MaxSources: 32
+[2026.12.12-23.09.58:539][670]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2026.12.12-23.09.58:539][670]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2026.12.12-23.09.58:539][670]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2026.12.12-23.09.58:539][670]LogAudioEnumeration: Display: Refreshing FWindowsMMDeviceCache
+[2026.12.12-23.09.58:553][670]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Console', Device='19W_LCD_TV (NVIDIA High Definition Audio)'
+[2026.12.12-23.09.58:555][670]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Console', Device='Microphone (TONOR TC30 Audio Device)'
+[2026.12.12-23.09.58:557][670]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Multimedia', Device='19W_LCD_TV (NVIDIA High Definition Audio)'
+[2026.12.12-23.09.58:560][670]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Multimedia', Device='Microphone (TONOR TC30 Audio Device)'
+[2026.12.12-23.09.58:562][670]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Render Role='Communications', Device='Speakers (Steam Streaming Microphone)'
+[2026.12.12-23.09.58:564][670]LogAudioEnumeration: Display: FWindowsMMDeviceCache: Default Capture Role='Communications', Device='Microphone (TONOR TC30 Audio Device)'
+[2026.12.12-23.09.58:572][670]LogAudioMixerWasapi: Display: FWasapiServiceWatcher started.
+[2026.12.12-23.09.58:572][670]LogAudioMixer: Display: Initializing audio mixer using platform API: 'WASAPIMixer'
+[2026.12.12-23.09.58:572][670]LogAudioMixerWasapi: Display: FWasapiServiceWatcher initial state: Audiosrv=RUNNING, AudioEndpointBuilder=RUNNING
+[2026.12.12-23.09.58:574][670]LogAudioMixerWasapi: FAudioMixerWasapiRenderStream::InitializeHardware DefaultDevicePeriod: 480 requesting buffer size: 1920
+[2026.12.12-23.09.58:579][670]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware audio mixer requested num channels: 2, Wasapi render stream hardware supports num channels: 2
+[2026.12.12-23.09.58:579][670]LogAudioMixerWasapi: Display: FAudioMixerWasapiRenderStream::InitializeHardware succeeded with sample rate: 48000, buffer period: 1024
+[2026.12.12-23.09.58:579][670]LogAudioMixer: Display: FAudioMixerWasapi initialized: SampleRate=48000 NumChannels=2 NumDirectOutChannels=0 bIsAggregateDevice=0 StreamParams.Num()=1
+[2026.12.12-23.09.58:579][670]LogAudioMixer: Display: Using Audio Hardware Device 19W_LCD_TV (NVIDIA High Definition Audio)
+[2026.12.12-23.09.58:579][670]LogAudioMixer: Display: Initializing Sound Submixes...
+[2026.12.12-23.09.58:579][670]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2026.12.12-23.09.58:579][670]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2026.12.12-23.09.58:582][670]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048, InstanceID=33
+[2026.12.12-23.09.58:586][670]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal(), InstanceID=33
+[2026.12.12-23.09.58:591][670]LogInit: FAudioDevice initialized with ID 33.
+[2026.12.12-23.09.58:591][670]LogAudio: Display: Audio Device (ID: 33) registered with world 'Lvl_FirstPerson'.
+[2026.12.12-23.09.58:591][670]LogAudioMixer: Initializing Audio Bus Subsystem for audio device with ID 33
+[2026.12.12-23.09.58:592][670]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.12-23.09.58:598][670]LogLoad: Game class is 'BP_FirstPersonGameMode_C'
+[2026.12.12-23.09.58:656][670]LogWorld: Bringing World /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson up for play (max tick rate 60) at 2026.12.12-23.09.58
+[2026.12.12-23.09.58:665][670]LogWorld: Bringing up level for play took: 0.066255
+[2026.12.12-23.09.58:667][670]LogEnhancedInput: Enhanced Input local player subsystem has initialized the user settings!
+[2026.12.12-23.09.58:678][670]PIE: Server logged in
+[2026.12.12-23.09.58:683][670]PIE: Play in editor total start time 0.663 seconds.
+[2026.12.12-23.09.59:909][720]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.12-23.09.59:910][720]LogWorld: BeginTearingDown for /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson
+[2026.12.12-23.09.59:910][720]LogCrowdFollowing: Warning: Unable to find RecastNavMesh instance while trying to create UCrowdManager instance
+[2026.12.12-23.09.59:914][720]LogWorld: UWorld::CleanupWorld for Lvl_FirstPerson, bSessionEnded=true, bCleanupResources=true
+[2026.12.12-23.09.59:928][720]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-23.09.59:928][720]LogWorldPartition: UWorldPartition::Uninitialize : World = /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson
+[2026.12.12-23.09.59:933][720]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2026.12.12-23.09.59:933][720]LogSpawn: Warning: UWorld::DestroyActor: World has no context! World: Lvl_FirstPerson, Actor: /Game/FirstPerson/UEDPIE_0_Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.CineCameraActor_0
+[2026.12.12-23.09.59:954][720]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2026.12.12-23.10.00:071][720]LogAudio: Display: Audio Device unregistered from world 'Lvl_FirstPerson'.
+[2026.12.12-23.10.00:072][720]LogAudioMixer: Deinitializing Audio Bus Subsystem for audio device with ID 33
+[2026.12.12-23.10.00:073][720]LogAudioMixer: Display: FAudioMixerWasapi::StopAudioStream() InstanceID=33, StreamState=4
+[2026.12.12-23.10.00:088][720]LogAudioMixerWasapi: Display: FWasapiServiceWatcher stopped.
+[2026.12.12-23.10.00:095][720]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2026.12.12-23.10.00:109][720]LogUObjectHash: Compacting FUObjectHashTables data took   4.29ms
+[2026.12.12-23.10.00:192][721]LogPlayLevel: Display: Destroying online subsystem :Context_48
+[2026.12.12-23.10.03:537][858]LogSequenceNavigator: Deactivating provider: LevelSequence
+[2026.12.12-23.10.03:553][858]LogSequenceNavigator: Provider unregistered: LevelSequence
+[2026.12.12-23.11.20:176][955]LogUObjectHash: Compacting FUObjectHashTables data took   3.86ms
+[2026.12.12-23.11.21:599][955]LogSlate: Window 'Save Content' being destroyed
+[2026.12.12-23.11.21:631][955]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.12-23.11.22:239][955]LogUObjectHash: Compacting FUObjectHashTables data took   2.58ms
+[2026.12.12-23.11.22:319][955]LogUObjectHash: Compacting FUObjectHashTables data took   1.30ms
+[2026.12.12-23.11.22:376][955]LogUObjectHash: Compacting FUObjectHashTables data took   1.52ms
+[2026.12.12-23.11.22:461][955]LogFileHelpers: Saving Package: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_ao_1k
+[2026.12.12-23.11.22:461][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_ao_1k] ([1] browsable assets)...
+[2026.12.12-23.11.22:461][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_ao_1k]
+[2026.12.12-23.11.22:532][955]LogSavePackage: Moving output files for package: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_ao_1k
+[2026.12.12-23.11.22:532][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/025_ao_1k8CAE245641F4DE42CD6B58A3241B0873.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_ao_1k.uasset'
+[2026.12.12-23.11.22:689][955]LogFileHelpers: Saving Package: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_basecolor_1k
+[2026.12.12-23.11.22:689][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_basecolor_1k] ([1] browsable assets)...
+[2026.12.12-23.11.22:689][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_basecolor_1k]
+[2026.12.12-23.11.22:762][955]LogSavePackage: Moving output files for package: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_basecolor_1k
+[2026.12.12-23.11.22:762][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/025_basecolor_1kE83B187D4B243A67685DDEA272AF0CE3.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_basecolor_1k.uasset'
+[2026.12.12-23.11.22:774][955]LogFileHelpers: Saving Package: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_normal_1k
+[2026.12.12-23.11.22:774][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_normal_1k] ([1] browsable assets)...
+[2026.12.12-23.11.22:774][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_normal_1k]
+[2026.12.12-23.11.22:804][955]LogSavePackage: Moving output files for package: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_normal_1k
+[2026.12.12-23.11.22:804][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/025_normal_1k3669371144F7F88DBC9B67B06FEC9436.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_normal_1k.uasset'
+[2026.12.12-23.11.22:812][955]LogFileHelpers: Saving Package: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter
+[2026.12.12-23.11.22:813][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter] ([2] browsable assets)...
+[2026.12.12-23.11.22:813][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Blueprints/BP_FirstPersonCharacter]
+[2026.12.12-23.11.22:921][955]LogSavePackage: Moving output files for package: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter
+[2026.12.12-23.11.22:922][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/BP_FirstPersonCharacterEC2A18484E0F150B83ED6580388A512D.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/FirstPerson/Blueprints/BP_FirstPersonCharacter.uasset'
+[2026.12.12-23.11.22:924][955]LogFileHelpers: Saving Package: /Game/GrandFinale
+[2026.12.12-23.11.22:924][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/GrandFinale] ([1] browsable assets)...
+[2026.12.12-23.11.22:924][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/GrandFinale]
+[2026.12.12-23.11.22:924][955]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/GrandFinale" FILE="D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/GrandFinale.uasset" SILENT=true
+[2026.12.12-23.11.22:996][955]LogSavePackage: Moving output files for package: /Game/GrandFinale
+[2026.12.12-23.11.22:997][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/GrandFinale70DB4FB44DCCE61D2315ADB70FECC0B9.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/GrandFinale.uasset'
+[2026.12.12-23.11.22:999][955]LogFileHelpers: Saving Package: /Game/FirstPerson/Lvl_FirstPerson_sharedassets/Grass_LayerInfo
+[2026.12.12-23.11.22:999][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/FirstPerson/Lvl_FirstPerson_sharedassets/Grass_LayerInfo] ([1] browsable assets)...
+[2026.12.12-23.11.22:999][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Lvl_FirstPerson_sharedassets/Grass_LayerInfo]
+[2026.12.12-23.11.23:008][955]LogSavePackage: Moving output files for package: /Game/FirstPerson/Lvl_FirstPerson_sharedassets/Grass_LayerInfo
+[2026.12.12-23.11.23:008][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Grass_LayerInfo3652D9EF4D9AD8C946377B958E9F82F5.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/FirstPerson/Lvl_FirstPerson_sharedassets/Grass_LayerInfo.uasset'
+[2026.12.12-23.11.23:025][955]LogFileHelpers: Saving Package: /Game/Landscape
+[2026.12.12-23.11.23:025][955]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Landscape] ([1] browsable assets)...
+[2026.12.12-23.11.23:034][955]OBJ SavePackage:     Rendered thumbnail for [Material /Game/Landscape.Landscape]
+[2026.12.12-23.11.23:034][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/Landscape]
+[2026.12.12-23.11.23:034][955]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Landscape" FILE="D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Landscape.uasset" SILENT=true
+[2026.12.12-23.11.23:043][955]LogSavePackage: Moving output files for package: /Game/Landscape
+[2026.12.12-23.11.23:043][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Landscape58EAEF154AB687F36EEED3AB80EF257B.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Landscape.uasset'
+[2026.12.12-23.11.23:174][955]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/DB/LZSII25XG6S2GKRYUR6LVL
+[2026.12.12-23.11.23:196][955]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/DB/LZSII25XG6S2GKRYUR6LVL
+[2026.12.12-23.11.23:197][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/LZSII25XG6S2GKRYUR6LVL31C21DE8445EFE8B39F38DA3F931C651.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/6/DB/LZSII25XG6S2GKRYUR6LVL.uasset'
+[2026.12.12-23.11.23:200][955]LogFileHelpers: Saving Package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/ZM/F8MZFKBLEZHG43Y9EWUNT9
+[2026.12.12-23.11.23:203][955]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.LandscapeStreamingProxy_2PYR6EK5FPHG2BIFFGH5V62S9_126_0_0_0.Heightmap_0 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.12-23.11.23:207][955]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.LandscapeStreamingProxy_2PYR6EK5FPHG2BIFFGH5V62S9_126_0_0_0.Heightmap_1 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.145824 MB), EncodeSpeed: Fast
+[2026.12.12-23.11.23:217][955]LogTexture: Display: Building texture TwoD: /Game/FirstPerson/Lvl_FirstPerson.Lvl_FirstPerson:PersistentLevel.LandscapeStreamingProxy_2PYR6EK5FPHG2BIFFGH5V62S9_126_0_0_0.Weightmap_0 (BGRA8, 64x64 x1x1x1) (Required Memory Estimate: 1.140617 MB), EncodeSpeed: Fast
+[2026.12.12-23.11.23:230][955]LogSavePackage: Moving output files for package: /Game/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/ZM/F8MZFKBLEZHG43Y9EWUNT9
+[2026.12.12-23.11.23:230][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/F8MZFKBLEZHG43Y9EWUNT96B1A382243BA273A35CB34BF0ECF105F.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/__ExternalActors__/FirstPerson/Lvl_FirstPerson/9/ZM/F8MZFKBLEZHG43Y9EWUNT9.uasset'
+[2026.12.12-23.11.23:232][955]LogFileHelpers: Saving Package: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Materials/Mat_025_grass
+[2026.12.12-23.11.23:232][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Materials/Mat_025_grass] ([1] browsable assets)...
+[2026.12.12-23.11.23:232][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Materials/Mat_025_grass]
+[2026.12.12-23.11.23:240][955]LogSavePackage: Moving output files for package: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Materials/Mat_025_grass
+[2026.12.12-23.11.23:240][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Mat_025_grassEA9387E24B7AF3C7FEF6DC823937EF11.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Materials/Mat_025_grass.uasset'
+[2026.12.12-23.11.23:242][955]LogFileHelpers: Saving Package: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/StaticMeshes/Mat_025_grass
+[2026.12.12-23.11.23:242][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/StaticMeshes/Mat_025_grass] ([1] browsable assets)...
+[2026.12.12-23.11.23:242][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/StaticMeshes/Mat_025_grass]
+[2026.12.12-23.11.23:256][955]LogSavePackage: Moving output files for package: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/StaticMeshes/Mat_025_grass
+[2026.12.12-23.11.23:256][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Mat_025_grassD1C1DEBF4E7C3F58BE5B07B2895BD359.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/StaticMeshes/Mat_025_grass.uasset'
+[2026.12.12-23.11.23:290][955]LogFileHelpers: Saving Package: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/Mat_025_grass_MetallicRoughness
+[2026.12.12-23.11.23:291][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/Mat_025_grass_MetallicRoughness] ([1] browsable assets)...
+[2026.12.12-23.11.23:291][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/Mat_025_grass_MetallicRoughness]
+[2026.12.12-23.11.23:335][955]LogSavePackage: Moving output files for package: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/Mat_025_grass_MetallicRoughness
+[2026.12.12-23.11.23:335][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Mat_025_grass_MetallicRoughnessEEADB7C443999BFFCC0361A4D99E2983.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/Mat_025_grass_MetallicRoughness.uasset'
+[2026.12.12-23.11.23:340][955]LogFileHelpers: Saving Package: /Game/FirstPerson/Lvl_FirstPerson_sharedassets/PathGrass_LayerInfo
+[2026.12.12-23.11.23:340][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/FirstPerson/Lvl_FirstPerson_sharedassets/PathGrass_LayerInfo] ([1] browsable assets)...
+[2026.12.12-23.11.23:340][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Lvl_FirstPerson_sharedassets/PathGrass_LayerInfo]
+[2026.12.12-23.11.23:364][955]LogSavePackage: Moving output files for package: /Game/FirstPerson/Lvl_FirstPerson_sharedassets/PathGrass_LayerInfo
+[2026.12.12-23.11.23:364][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/PathGrass_LayerInfo797E05E44687402C14265DB94881950E.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/FirstPerson/Lvl_FirstPerson_sharedassets/PathGrass_LayerInfo.uasset'
+[2026.12.12-23.11.23:366][955]LogFileHelpers: Saving Package: /Game/FirstPerson/Lvl_FirstPerson_sharedassets/Rock_LayerInfo
+[2026.12.12-23.11.23:366][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/FirstPerson/Lvl_FirstPerson_sharedassets/Rock_LayerInfo] ([1] browsable assets)...
+[2026.12.12-23.11.23:366][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/FirstPerson/Lvl_FirstPerson_sharedassets/Rock_LayerInfo]
+[2026.12.12-23.11.23:438][955]LogSavePackage: Moving output files for package: /Game/FirstPerson/Lvl_FirstPerson_sharedassets/Rock_LayerInfo
+[2026.12.12-23.11.23:438][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Rock_LayerInfo125B1450448FE07A2E71A983D2198EDB.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/FirstPerson/Lvl_FirstPerson_sharedassets/Rock_LayerInfo.uasset'
+[2026.12.12-23.11.23:440][955]LogFileHelpers: Saving Package: /Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/StaticMeshes/belarra_zohikatz_hezegunean
+[2026.12.12-23.11.23:440][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/StaticMeshes/belarra_zohikatz_hezegunean] ([1] browsable assets)...
+[2026.12.12-23.11.23:440][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/StaticMeshes/belarra_zohikatz_hezegunean]
+[2026.12.12-23.11.24:189][955]LogSavePackage: Moving output files for package: /Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/StaticMeshes/belarra_zohikatz_hezegunean
+[2026.12.12-23.11.24:189][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/belarra_zohikatz_hezeguneanA28521F6476E8DFBC41F0599AE838CFF.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/StaticMeshes/belarra_zohikatz_hezegunean.uasset'
+[2026.12.12-23.11.24:192][955]LogFileHelpers: Saving Package: /Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Textures/belarra_zohikatz_hezegunean_texture_0
+[2026.12.12-23.11.24:192][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Textures/belarra_zohikatz_hezegunean_texture_0] ([1] browsable assets)...
+[2026.12.12-23.11.24:192][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Textures/belarra_zohikatz_hezegunean_texture_0]
+[2026.12.12-23.11.26:797][955]LogSavePackage: Moving output files for package: /Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Textures/belarra_zohikatz_hezegunean_texture_0
+[2026.12.12-23.11.26:797][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/belarra_zohikatz_hezegunean_textC14C3B10436A3EAC4A2FDCABB46FA78D.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Textures/belarra_zohikatz_hezegunean_texture_0.uasset'
+[2026.12.12-23.11.26:809][955]LogFileHelpers: Saving Package: /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Materials/initialShadingGroup
+[2026.12.12-23.11.26:809][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Materials/initialShadingGroup] ([1] browsable assets)...
+[2026.12.12-23.11.26:809][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Materials/initialShadingGroup]
+[2026.12.12-23.11.26:819][955]LogSavePackage: Moving output files for package: /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Materials/initialShadingGroup
+[2026.12.12-23.11.26:819][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/initialShadingGroup219B600D4A0536DB657CFEAB140D2257.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Materials/initialShadingGroup.uasset'
+[2026.12.12-23.11.26:869][955]LogFileHelpers: Saving Package: /Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Materials/material0
+[2026.12.12-23.11.26:869][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Materials/material0] ([1] browsable assets)...
+[2026.12.12-23.11.26:869][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Materials/material0]
+[2026.12.12-23.11.26:880][955]LogSavePackage: Moving output files for package: /Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Materials/material0
+[2026.12.12-23.11.26:880][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/material09CE5665E445F1376DB4ACB80FA832C56.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Materials/material0.uasset'
+[2026.12.12-23.11.26:894][955]LogFileHelpers: Saving Package: /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/StaticMeshes/weathered_grey_natural_rock_texture
+[2026.12.12-23.11.26:894][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/StaticMeshes/weathered_grey_natural_rock_texture] ([1] browsable assets)...
+[2026.12.12-23.11.26:894][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/StaticMeshes/weathered_grey_natural_rock_texture]
+[2026.12.12-23.11.26:907][955]LogSavePackage: Moving output files for package: /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/StaticMeshes/weathered_grey_natural_rock_texture
+[2026.12.12-23.11.26:907][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/weathered_grey_natural_rock_text5A7E8ED6413C237126E0E0AEE1BC2D29.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/StaticMeshes/weathered_grey_natural_rock_texture.uasset'
+[2026.12.12-23.11.26:937][955]LogFileHelpers: Saving Package: /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_0
+[2026.12.12-23.11.26:937][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_0] ([1] browsable assets)...
+[2026.12.12-23.11.26:937][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_0]
+[2026.12.12-23.11.27:465][955]LogSavePackage: Moving output files for package: /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_0
+[2026.12.12-23.11.27:465][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/weathered_grey_natural_rock_textE7C4486343E39229EF6E1CB67A9F3D9D.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_0.uasset'
+[2026.12.12-23.11.27:475][955]LogFileHelpers: Saving Package: /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_1
+[2026.12.12-23.11.27:475][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_1] ([1] browsable assets)...
+[2026.12.12-23.11.27:475][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_1]
+[2026.12.12-23.11.27:765][955]LogSavePackage: Moving output files for package: /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_1
+[2026.12.12-23.11.27:766][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/weathered_grey_natural_rock_textAD7E1BD841EE5CC7BA3133ADDB8F695F.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_1.uasset'
+[2026.12.12-23.11.27:773][955]LogFileHelpers: Saving Package: /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_2
+[2026.12.12-23.11.27:773][955]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_2] ([1] browsable assets)...
+[2026.12.12-23.11.27:773][955]OBJ SavePackage: Finished generating thumbnails for package [/Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_2]
+[2026.12.12-23.11.28:440][955]LogSavePackage: Moving output files for package: /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_2
+[2026.12.12-23.11.28:440][955]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/weathered_grey_natural_rock_text82A0510B49A8A01E36057CB0EFF5FB8C.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_2.uasset'
+[2026.12.12-23.11.28:531][955]LogFileHelpers: InternalPromptForCheckoutAndSave took 6.89 sec (total: 10.4 sec)
+[2026.12.12-23.11.29:936][955]LogContentValidation: Enabled validators:
+[2026.12.12-23.11.29:936][955]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.12-23.11.29:936][955]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.12-23.11.29:936][955]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.12-23.11.29:936][955]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.12-23.11.29:936][955]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.12-23.11.29:936][955]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.12-23.11.29:936][955]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.12-23.11.29:936][955]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.12-23.11.29:936][955]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.12-23.11.29:936][955]LogContentValidation: Display: Starting to validate 21 assets (2 associated objects such as actors)
+[2026.12.12-23.11.29:936][955]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.12-23.11.29:936][955]AssetCheck: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_ao_1k Validating asset
+[2026.12.12-23.11.29:936][955]AssetCheck: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_basecolor_1k Validating asset
+[2026.12.12-23.11.29:936][955]AssetCheck: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/025_normal_1k Validating asset
+[2026.12.12-23.11.29:936][955]AssetCheck: /Game/FirstPerson/Blueprints/BP_FirstPersonCharacter Validating asset
+[2026.12.12-23.11.29:937][955]AssetCheck: /Game/GrandFinale Validating asset
+[2026.12.12-23.11.29:937][955]AssetCheck: /Game/FirstPerson/Lvl_FirstPerson_sharedassets/Grass_LayerInfo Validating asset
+[2026.12.12-23.11.29:937][955]AssetCheck: /Game/Landscape Validating asset
+[2026.12.12-23.11.29:937][955]AssetCheck: /Game/FirstPerson/Lvl_FirstPerson Validating asset
+[2026.12.12-23.11.29:937][955]AssetCheck: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Materials/Mat_025_grass Validating asset
+[2026.12.12-23.11.29:940][955]AssetCheck: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/StaticMeshes/Mat_025_grass Validating asset
+[2026.12.12-23.11.29:940][955]AssetCheck: /Game/Fab/025_Grass【Material___SeamlessTexture___Instance___Blueprint】/Mat_025_grass/Textures/Mat_025_grass_MetallicRoughness Validating asset
+[2026.12.12-23.11.29:940][955]AssetCheck: /Game/FirstPerson/Lvl_FirstPerson_sharedassets/PathGrass_LayerInfo Validating asset
+[2026.12.12-23.11.29:940][955]AssetCheck: /Game/FirstPerson/Lvl_FirstPerson_sharedassets/Rock_LayerInfo Validating asset
+[2026.12.12-23.11.32:100][955]AssetCheck: /Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/StaticMeshes/belarra_zohikatz_hezegunean Validating asset
+[2026.12.12-23.11.32:102][955]AssetCheck: /Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Textures/belarra_zohikatz_hezegunean_texture_0 Validating asset
+[2026.12.12-23.11.32:102][955]AssetCheck: /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Materials/initialShadingGroup Validating asset
+[2026.12.12-23.11.32:103][955]AssetCheck: /Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Materials/material0 Validating asset
+[2026.12.12-23.11.32:104][955]AssetCheck: /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/StaticMeshes/weathered_grey_natural_rock_texture Validating asset
+[2026.12.12-23.11.32:104][955]AssetCheck: /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_0 Validating asset
+[2026.12.12-23.11.32:104][955]AssetCheck: /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_1 Validating asset
+[2026.12.12-23.11.32:104][955]AssetCheck: /Game/Fab/Weathered_grey_natural_rock_texture/weathered_grey_natural_rock_texture/Textures/weathered_grey_natural_rock_texture_texture_2 Validating asset
+[2026.12.12-23.11.32:104][955]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.12-23.11.32:104][955]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.12-23.11.32:105][955]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.12-23.11.32:105][955]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 21
+[2026.12.12-23.11.32:105][955]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.12-23.11.32:105][955]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.12-23.11.32:105][955]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.12-23.11.32:105][955]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.12-23.11.32:105][955]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.12-23.11.32:105][955]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.12-23.11.32:111][955]LogShaderCompilers: Display: ================================================
+[2026.12.12-23.11.32:111][955]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2026.12.12-23.11.32:111][955]LogShaderCompilers: Display: Total job queries 1,012, among them cache hits 293 (28.95%), DDC hits 408 (40.32%), Duplicates 90 (8.89%)
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Tracking 586 distinct input hashes that result in 383 distinct outputs (65.36%)
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: RAM used: 5.03 MiB of 819.20 MiB budget. Usage: 0.61%
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: === Shader Compilation stats ===
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Shaders Compiled: 260
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Jobs assigned 260, completed 260 (100%)
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Average time worker was idle: 655.01 s
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Time job spent in pending queue: average 5.90 s, longest 35.97 s
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Job execution time: average 6.69 s, max 20.13 s
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Job life time (pending + execution): average 12.59 s, max 39.44
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Shader code size: total 2.503 MiB, numShaders 260, average 9.86 KiB, min 1.912 KiB, max 64.676 KiB
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Time at least one job was in flight (either pending or executed): 115.28 s
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Jobs were issued in 155 batches (only local compilation was used), average 1.68 jobs/batch
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Average processing rate: 2.26 jobs/sec
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Total thread time: 285.238 s
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Total thread preprocess time: 48.239 s
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Percentage time preprocessing: 16.91%
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Effective parallelization: 2.47 (times faster than compiling all shaders on one thread). Compare with number of workers: 4 - 0.618553
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Top 5 most expensive shader types by average time:
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display:                                                 FLumenCardCS (compiled    1 times, average 9.03 sec, max 9.03 sec, min 9.03 sec)
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display:                                 TBasePassCSFNoLightMapPolicy (compiled    1 times, average 6.88 sec, max 6.88 sec, min 6.88 sec)
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader (compiled    7 times, average 3.74 sec, max 4.48 sec, min 2.97 sec)
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS (compiled    7 times, average 3.71 sec, max 4.61 sec, min 3.03 sec)
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display:                                             FDebugViewModePS (compiled   18 times, average 2.48 sec, max 4.06 sec, min 1.01 sec)
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Top 5 shader types by total compile time:
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display:                                 TBasePassPSFNoLightMapPolicy - 20.02% of total time (compiled   68 times, average 0.84 sec, max 4.45 sec, min 0.31 sec)
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display:                                             FDebugViewModePS - 15.67% of total time (compiled   18 times, average 2.48 sec, max 4.06 sec, min 1.01 sec)
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display:                                 TBasePassVSFNoLightMapPolicy - 13.70% of total time (compiled   63 times, average 0.62 sec, max 1.74 sec, min 0.25 sec)
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display:                   TMaterialCHSFNoLightMapPolicyFAnyHitShader - 9.17% of total time (compiled    7 times, average 3.74 sec, max 4.48 sec, min 2.97 sec)
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display:                                  FPathTracingMaterialCHS_AHS - 9.11% of total time (compiled    7 times, average 3.71 sec, max 4.61 sec, min 3.03 sec)
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: === Material stats ===
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Materials Cooked:        0
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Materials Translated:    359
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Material Total Translate Time: 1.95 s
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Material Translation Only: 0.36 s (18%)
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Material DDC Serialization Only: 0.00 s (0%)
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: Material Cache Hits: 42 (12%)
+[2026.12.12-23.11.32:112][955]LogShaderCompilers: Display: ================================================
+[2026.12.12-23.11.32:182][955]LogSourceControl: Display: Uncontrolled Changelist persistency file saved D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.12-23.14.38:493][449]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 21466.072266
+[2026.12.12-23.14.38:659][459]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.12-23.14.38:659][459]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 21466.220703, Update Interval: 346.550476
+[2026.12.12-23.15.58:291][916]LogAssetEditorSubsystem: Opening Asset editor for LevelSequence /Game/NewLevelSequence.NewLevelSequence
+[2026.12.12-23.15.58:480][916]LogSequenceNavigator: Activating provider: LevelSequence
+[2026.12.12-23.15.58:480][916]LogSequenceNavigator: Loading provider state: LevelSequence
+[2026.12.12-23.15.58:526][916]LogSequenceNavigator: Tool instance 'LevelSequenceEditor' provider 'LevelSequence' registered
+[2026.12.12-23.16.58:686][596]LogSlate: Window 'Message' being destroyed
+[2026.12.12-23.16.58:695][596]Message dialog closed, result: Ok, title: Message, text: This Level Sequence actor does not have a Sequence asset assigned in the Details panel and cannot be opened.
+[2026.12.12-23.17.02:538][776]LogAssetEditorSubsystem: Opening Asset editor for LevelSequence /Game/CR_Mannequin_Body_Take1.CR_Mannequin_Body_Take1
+[2026.12.12-23.17.02:574][776]LogSequenceNavigator: Deactivating provider: LevelSequence
+[2026.12.12-23.17.02:587][776]LogSequenceNavigator: Provider unregistered: LevelSequence
+[2026.12.12-23.17.02:795][776]LogSequenceNavigator: Activating provider: LevelSequence
+[2026.12.12-23.17.02:795][776]LogSequenceNavigator: Loading provider state: LevelSequence
+[2026.12.12-23.17.02:860][776]LogSequenceNavigator: Tool instance 'LevelSequenceEditor' provider 'LevelSequence' registered
+[2026.12.12-23.17.56:759][428]Cmd: TRANSACTION UNDO
+[2026.12.12-23.17.56:759][428]LogEditorTransaction: Undo Add Shot Track
+[2026.12.12-23.19.24:807][686]LogDerivedDataCache: C:/Users/DarW/AppData/Local/UnrealEngine/Common/DerivedDataCache: Maintenance finished in +00:00:58.030 and deleted 0 files with total size 0 MiB and 0 empty folders. Scanned 30057 files in 30646 folders with total size 961 MiB.
+[2026.12.12-23.21.15:620][209]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 21863.392578
+[2026.12.12-23.21.15:780][217]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.12-23.21.15:780][217]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 21863.533203, Update Interval: 334.496277
+[2026.12.12-23.21.32:551][ 18]LogUObjectHash: Compacting FUObjectHashTables data took   4.33ms
+[2026.12.12-23.21.32:562][ 18]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/FirstPerson/Lvl_FirstPerson' took 0.172
+[2026.12.12-23.21.32:562][ 18]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/CR_Mannequin_Body_Take1] ([1] browsable assets)...
+[2026.12.12-23.21.32:562][ 18]OBJ SavePackage: Finished generating thumbnails for package [/Game/CR_Mannequin_Body_Take1]
+[2026.12.12-23.21.32:597][ 18]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/CR_Mannequin_Body_Take1_Auto3
+[2026.12.12-23.21.32:597][ 18]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/CR_Mannequin_Body_Take1_Auto319EDA36949B0C614A4BC799EFAA625C8.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/CR_Mannequin_Body_Take1_Auto3.uasset'
+[2026.12.12-23.21.32:599][ 18]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/NewLevelSequence] ([1] browsable assets)...
+[2026.12.12-23.21.32:599][ 18]OBJ SavePackage: Finished generating thumbnails for package [/Game/NewLevelSequence]
+[2026.12.12-23.21.32:630][ 18]LogSavePackage: Moving output files for package: /Temp/Autosaves/Game/NewLevelSequence_Auto3
+[2026.12.12-23.21.32:630][ 18]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/NewLevelSequence_Auto324D37CE94C138A88F374AE94341EE692.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Autosaves/Game/NewLevelSequence_Auto3.uasset'
+[2026.12.12-23.21.32:631][ 18]LogFileHelpers: Auto-saving content packages took 0.070
+[2026.12.12-23.27.17:745][976]LogUObjectHash: Compacting FUObjectHashTables data took   6.07ms
+[2026.12.12-23.27.21:613][976]LogSlate: Window 'Save Content' being destroyed
+[2026.12.12-23.27.21:658][976]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.12-23.27.21:767][976]LogFileHelpers: Saving Package: /Game/CR_Mannequin_Body_Take1
+[2026.12.12-23.27.21:767][976]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/CR_Mannequin_Body_Take1] ([1] browsable assets)...
+[2026.12.12-23.27.21:767][976]OBJ SavePackage: Finished generating thumbnails for package [/Game/CR_Mannequin_Body_Take1]
+[2026.12.12-23.27.21:767][976]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/CR_Mannequin_Body_Take1" FILE="D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/CR_Mannequin_Body_Take1.uasset" SILENT=true
+[2026.12.12-23.27.21:780][976]LogSavePackage: Moving output files for package: /Game/CR_Mannequin_Body_Take1
+[2026.12.12-23.27.21:780][976]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/CR_Mannequin_Body_Take1FC74558540C320D66BE2DCB55182B223.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/CR_Mannequin_Body_Take1.uasset'
+[2026.12.12-23.27.21:781][976]LogFileHelpers: Saving Package: /Game/NewLevelSequence
+[2026.12.12-23.27.21:781][976]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/NewLevelSequence] ([1] browsable assets)...
+[2026.12.12-23.27.21:781][976]OBJ SavePackage: Finished generating thumbnails for package [/Game/NewLevelSequence]
+[2026.12.12-23.27.21:781][976]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/NewLevelSequence" FILE="D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/NewLevelSequence.uasset" SILENT=true
+[2026.12.12-23.27.21:792][976]LogSavePackage: Moving output files for package: /Game/NewLevelSequence
+[2026.12.12-23.27.21:793][976]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/NewLevelSequence993D019841884EE6203455870895F68A.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/NewLevelSequence.uasset'
+[2026.12.12-23.27.21:804][976]LogFileHelpers: InternalPromptForCheckoutAndSave took 145.327 ms (total: 10.6 sec)
+[2026.12.12-23.27.21:879][976]LogContentValidation: Enabled validators:
+[2026.12.12-23.27.21:879][976]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.12-23.27.21:879][976]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.12-23.27.21:879][976]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.12-23.27.21:879][976]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.12-23.27.21:880][976]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.12-23.27.21:880][976]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.12-23.27.21:880][976]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.12-23.27.21:880][976]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.12-23.27.21:880][976]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.12-23.27.21:883][976]LogContentValidation: Display: Starting to validate 2 assets (0 associated objects such as actors)
+[2026.12.12-23.27.21:883][976]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.12-23.27.21:883][976]AssetCheck: /Game/CR_Mannequin_Body_Take1 Validating asset
+[2026.12.12-23.27.21:883][976]AssetCheck: /Game/NewLevelSequence Validating asset
+[2026.12.12-23.27.21:883][976]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.12-23.27.21:883][976]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.12-23.27.21:883][976]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.12-23.27.21:883][976]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 2
+[2026.12.12-23.27.21:883][976]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.12-23.27.21:884][976]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.12-23.27.21:884][976]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.12-23.27.21:884][976]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.12-23.27.21:884][976]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.12-23.27.21:884][976]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.12-23.27.21:959][976]LogSourceControl: Display: Uncontrolled Changelist persistency file saved D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.12-23.27.29:995][171]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 22237.613281
+[2026.12.12-23.27.30:993][174]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.12-23.27.30:993][174]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 22238.277344, Update Interval: 317.261871
+[2026.12.12-23.31.33:452][901]LogUObjectHash: Compacting FUObjectHashTables data took   1.96ms
+[2026.12.12-23.31.33:455][901]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/FirstPerson/Lvl_FirstPerson' took 0.046
+[2026.12.12-23.32.32:513][  3]LogStreaming: Display: FlushAsyncLoading(1485): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-23.32.32:755][  3]LogInterchangeEngine: [Pending] Importing
+[2026.12.12-23.32.32:755][  3]LogInterchangeEngine: Display: Interchange start importing source [C:/Users/DarW/OneDrive/Pictures/Screenshots/Screenshot (58).png]
+[2026.12.12-23.32.32:867][  5]LogStreaming: Display: FlushAsyncLoading(1490): 1 QueuedPackages, 0 AsyncPackages
+[2026.12.12-23.32.32:964][  8]LogTexture: Display: Building texture TwoD: /Game/Screenshot__58_.Screenshot__58_ (BGRA8, 1397x957 x1x1x1) (Required Memory Estimate: 46.899815 MB), EncodeSpeed: Fast
+[2026.12.12-23.32.33:020][  9]LogInterchangeEngine: Display: Interchange import completed [C:/Users/DarW/OneDrive/Pictures/Screenshots/Screenshot (58).png]
+[2026.12.12-23.32.33:040][  9]LogInterchangeEngine: Display: Import Done in 0.300265 seconds.
+[2026.12.12-23.32.33:040][  9]LogInterchangeEngine: [Pending] Importing - Operation Completed.
+[2026.12.12-23.32.33:040][  9]LogInterchangeEngine: [Success] Import Done
+[2026.12.12-23.32.44:081][425]LogMaterialEditor: Applying material Landscape
+[2026.12.12-23.32.44:968][425]LogUObjectHash: Compacting FUObjectHashTables data took   3.08ms
+[2026.12.12-23.32.45:501][425]LogUObjectHash: Compacting FUObjectHashTables data took   1.49ms
+[2026.12.12-23.33.03:322][176]LogSlate: Window 'Delete' being destroyed
+[2026.12.12-23.33.03:350][176]Message dialog closed, result: Yes, title: Delete, text: Delete folder '/Game/Fab/belarra_zohikatz_hezegunean'?
+[2026.12.12-23.33.03:398][176]LogUObjectHash: Compacting FUObjectHashTables data took   2.75ms
+[2026.12.12-23.33.08:439][176]LogSlate: Window 'Delete Assets' being destroyed
+[2026.12.12-23.33.11:843][176]LogUObjectGlobals: Force Deleting 3 Package(s):
+	Asset Name: /Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/StaticMeshes/belarra_zohikatz_hezegunean.belarra_zohikatz_hezegunean
+	Asset Type: StaticMesh
+	Asset Name: /Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Materials/material0.material0
+	Asset Type: MaterialInstanceConstant
+	Asset Name: /Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/Textures/belarra_zohikatz_hezegunean_texture_0.belarra_zohikatz_hezegunean_texture_0
+	Asset Type: Texture2D
+[2026.12.12-23.33.13:197][176]LogDatasmithContent: Do not use the UDatasmithStaticMeshCADImportData to store CAD data as the class is now deprecated.
+[2026.12.12-23.33.18:690][176]LogStaticMesh: Display: Waiting for static meshes to be ready 0/1 (/Game/Fab/belarra_zohikatz_hezegunean/belarra_zohikatz_hezegunean/StaticMeshes/belarra_zohikatz_hezegunean) ...
+[2026.12.12-23.33.22:576][176]LogMeshUtilities: Finished distance field build in 1.3s - 126x126x7 sparse distance field, 0.2Mb total, 0.0Mb always loaded, 94% occupied, 0 triangles, belarra_zohikatz_hezegunean
+[2026.12.12-23.33.23:530][176]LogUObjectHash: Compacting FUObjectHashTables data took   2.69ms
+[2026.12.12-23.33.23:605][176]LogUObjectHash: Compacting FUObjectHashTables data took   2.88ms
+[2026.12.12-23.33.23:655][176]LogUObjectHash: Compacting FUObjectHashTables data took   1.18ms
+[2026.12.12-23.33.27:251][288]LogUObjectHash: Compacting FUObjectHashTables data took   3.55ms
+[2026.12.12-23.33.28:528][288]LogSlate: Window 'Save Content' being destroyed
+[2026.12.12-23.33.28:540][288]LogFileHelpers: InternalPromptForCheckoutAndSave started...
+[2026.12.12-23.33.28:593][288]LogFileHelpers: Saving Package: /Game/CR_Mannequin_Body_Take1
+[2026.12.12-23.33.28:594][288]OBJ SavePackage: Generating thumbnails for [0] asset(s) in package [/Game/CR_Mannequin_Body_Take1] ([1] browsable assets)...
+[2026.12.12-23.33.28:594][288]OBJ SavePackage: Finished generating thumbnails for package [/Game/CR_Mannequin_Body_Take1]
+[2026.12.12-23.33.28:594][288]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/CR_Mannequin_Body_Take1" FILE="D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/CR_Mannequin_Body_Take1.uasset" SILENT=true
+[2026.12.12-23.33.28:606][288]LogSavePackage: Moving output files for package: /Game/CR_Mannequin_Body_Take1
+[2026.12.12-23.33.28:607][288]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/CR_Mannequin_Body_Take17A8B1226483F327B3A7B34B26183B96F.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/CR_Mannequin_Body_Take1.uasset'
+[2026.12.12-23.33.28:608][288]LogFileHelpers: Saving Package: /Game/Landscape
+[2026.12.12-23.33.28:608][288]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Landscape] ([1] browsable assets)...
+[2026.12.12-23.33.28:635][288]OBJ SavePackage:     Rendered thumbnail for [Material /Game/Landscape.Landscape]
+[2026.12.12-23.33.28:635][288]OBJ SavePackage: Finished generating thumbnails for package [/Game/Landscape]
+[2026.12.12-23.33.28:636][288]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Landscape" FILE="D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Landscape.uasset" SILENT=true
+[2026.12.12-23.33.28:660][288]LogSavePackage: Moving output files for package: /Game/Landscape
+[2026.12.12-23.33.28:661][288]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/LandscapeBF0B939D481B727A9D44538D6BD68E37.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Landscape.uasset'
+[2026.12.12-23.33.28:664][288]LogFileHelpers: Saving Package: /Game/Screenshot__58_
+[2026.12.12-23.33.28:664][288]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/Screenshot__58_] ([1] browsable assets)...
+[2026.12.12-23.33.28:668][288]OBJ SavePackage:     Rendered thumbnail for [Texture2D /Game/Screenshot__58_.Screenshot__58_]
+[2026.12.12-23.33.28:668][288]OBJ SavePackage: Finished generating thumbnails for package [/Game/Screenshot__58_]
+[2026.12.12-23.33.28:668][288]Cmd: OBJ SAVEPACKAGE PACKAGE="/Game/Screenshot__58_" FILE="D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Screenshot__58_.uasset" SILENT=true
+[2026.12.12-23.33.28:761][288]LogSavePackage: Moving output files for package: /Game/Screenshot__58_
+[2026.12.12-23.33.28:761][288]LogSavePackage: Moving 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/Screenshot__58_471630F64D82F142161C08A21A327044.tmp' to 'D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Content/Screenshot__58_.uasset'
+[2026.12.12-23.33.28:810][288]LogFileHelpers: InternalPromptForCheckoutAndSave took 269.891 ms (total: 10.8 sec)
+[2026.12.12-23.33.28:878][288]LogContentValidation: Enabled validators:
+[2026.12.12-23.33.28:878][288]LogContentValidation: 	/Script/DataValidation.DirtyFilesChangelistValidator
+[2026.12.12-23.33.28:878][288]LogContentValidation: 	/Script/DataValidation.EditorValidator_ActionUtility
+[2026.12.12-23.33.28:878][288]LogContentValidation: 	/Script/DataValidation.EditorValidator_Localization
+[2026.12.12-23.33.28:878][288]LogContentValidation: 	/Script/DataValidation.EditorValidator_Material
+[2026.12.12-23.33.28:878][288]LogContentValidation: 	/Script/DataValidation.PackageFileValidator
+[2026.12.12-23.33.28:878][288]LogContentValidation: 	/Script/DataValidation.WorldPartitionChangelistValidator
+[2026.12.12-23.33.28:878][288]LogContentValidation: 	/Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator
+[2026.12.12-23.33.28:878][288]LogContentValidation: 	/Script/MutableValidation.AssetValidator_CustomizableObjects
+[2026.12.12-23.33.28:878][288]LogContentValidation: 	/Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects
+[2026.12.12-23.33.28:878][288]LogContentValidation: Display: Starting to validate 3 assets (0 associated objects such as actors)
+[2026.12.12-23.33.28:878][288]LogContentValidation: Additional assets added for validation by 0 validators:
+[2026.12.12-23.33.28:878][288]AssetCheck: /Game/CR_Mannequin_Body_Take1 Validating asset
+[2026.12.12-23.33.28:878][288]AssetCheck: /Game/Landscape Validating asset
+[2026.12.12-23.33.28:879][288]AssetCheck: /Game/Screenshot__58_ Validating asset
+[2026.12.12-23.33.28:879][288]LogContentValidation: Validated asset counts for 9 validators:
+[2026.12.12-23.33.28:879][288]LogContentValidation:   /Script/DataValidation.DirtyFilesChangelistValidator : 0
+[2026.12.12-23.33.28:879][288]LogContentValidation:   /Script/DataValidation.EditorValidator_ActionUtility : 0
+[2026.12.12-23.33.28:879][288]LogContentValidation:   /Script/DataValidation.EditorValidator_Localization : 3
+[2026.12.12-23.33.28:879][288]LogContentValidation:   /Script/DataValidation.EditorValidator_Material : 0
+[2026.12.12-23.33.28:879][288]LogContentValidation:   /Script/DataValidation.PackageFileValidator : 0
+[2026.12.12-23.33.28:879][288]LogContentValidation:   /Script/DataValidation.WorldPartitionChangelistValidator : 0
+[2026.12.12-23.33.28:879][288]LogContentValidation:   /Script/InputBlueprintNodes.EnhancedInputUserWidgetValidator : 0
+[2026.12.12-23.33.28:879][288]LogContentValidation:   /Script/MutableValidation.AssetValidator_CustomizableObjects : 0
+[2026.12.12-23.33.28:879][288]LogContentValidation:   /Script/MutableValidation.AssetValidator_ReferencedCustomizableObjects : 0
+[2026.12.12-23.33.28:981][288]LogSourceControl: Display: Uncontrolled Changelist persistency file saved D:/UnrealEngine5/Lord-Of-The-Castle-Full-Game/LordOfTheCastleGame/Saved/SourceControl/UncontrolledChangelists.json
+[2026.12.12-23.33.32:514][354]LogEOSSDK: LogEOS: Updating Product SDK Config, Time: 22600.166016
+[2026.12.12-23.33.33:531][357]LogEOSSDK: LogEOS: SDK Config Product Update Request Completed - No Change
+[2026.12.12-23.33.33:532][357]LogEOSSDK: LogEOS: ScheduleNextSDKConfigDataUpdate - Time: 22600.832031, Update Interval: 314.205750
+[2026.12.12-23.33.33:958][359]LogSlate: Window 'Content Browser' being destroyed
+[2026.12.12-23.33.33:962][359]LogSlate: Window 'Content Browser' being destroyed
