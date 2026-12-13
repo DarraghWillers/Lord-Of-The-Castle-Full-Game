@@ -1,34 +1,38 @@
-[27816:21216:1212/171906.246:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
-[27816:37096:1212/171906.341:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
-[27816:21216:1212/171906.374:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[32608:20040:1212/171907.945:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-88C51D173EDAF7FD26AD11BB40CC69EB will be ignored
-[18776:30056:1212/171909.538:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[18776:30056:1212/171909.584:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
-[27816:10388:1212/171910.085:ERROR:cast_crl.cc(443)] CRL - Verification failed.
-[18776:30056:1212/171921.105:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
-[18776:30056:1212/171929.421:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
-[27816:10388:1212/171951.577:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
-[27816:21216:1212/171951.666:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
-[27816:21216:1212/171951.667:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
-[27816:21216:1212/171951.667:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
-[27816:21216:1212/171951.667:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,9]
-[27816:21216:1212/171951.670:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,12]
-[27816:21216:1212/171951.670:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,12]
-[27816:21216:1212/171951.671:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,12]
-[27816:21216:1212/171951.671:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,12]
-[27816:21216:1212/171954.013:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
-[27816:21216:1212/171954.013:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
-[37600:10280:1212/172211.164:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame A-ED01EFDF5C7ADA0741B6760B23907281 will be ignored
-[27816:10388:1212/172233.538:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,18]
-[27816:21216:1212/172233.631:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,18]
-[27816:21216:1212/172233.631:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,18]
-[27816:21216:1212/172233.631:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,18]
-[27816:21216:1212/172233.632:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,18]
-[27816:21216:1212/172233.659:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,21]
-[27816:21216:1212/172233.659:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,21]
-[27816:21216:1212/172233.659:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,21]
-[27816:21216:1212/172233.659:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,21]
-[27816:21216:1212/172234.832:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
-[27816:21216:1212/172234.832:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
-[27816:21216:1212/184037.053:ERROR:device_event_log_impl.cc(196)] [18:40:36.361] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
-[27816:21216:1212/192636.232:ERROR:device_event_log_impl.cc(196)] [19:26:36.119] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[12568:37280:1213/132600.845:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[12568:25784:1213/132600.959:ERROR:google_update_settings.cc(265)] Failed opening key Software\Chromium to set usagestats; result: 5
+[12568:37280:1213/132600.982:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[23260:19144:1213/132603.284:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-B5410BD481E7850E7C4456FEE253CDFD will be ignored
+[12568:37280:1213/132603.362:ERROR:interface_endpoint_client.cc(722)] Message 0 rejected by interface blink.mojom.WidgetHost
+[30492:27096:1213/132604.133:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[30492:27096:1213/132604.175:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[30492:27096:1213/132612.494:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -100
+[12568:28188:1213/132621.187:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,11]
+[12568:37280:1213/132621.393:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,11]
+[12568:37280:1213/132621.393:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,11]
+[12568:37280:1213/132621.393:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,11]
+[12568:37280:1213/132621.394:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,11]
+[12568:37280:1213/132621.573:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,14]
+[12568:37280:1213/132621.574:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,14]
+[12568:37280:1213/132621.574:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,14]
+[12568:37280:1213/132621.574:WARNING:browser_info.cc(345)] Returning a speculative frame for [7,14]
+[16404:13332:1213/132623.362:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(103,1-6): warning X4000: use of potentially uninitialized variable (dyn_index_vec4_float4_int)
+
+[16404:14472:1213/132624.039:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(136,1): warning X4000: use of potentially uninitialized variable (f_i_int_int_int2)
+C:\fakepath(138,1): warning X4000: use of potentially uninitialized variable (f_i_int_int_int2)
+C:\fakepath(174,1): warning X4000: use of potentially uninitialized variable (f_u_int_int_int)
+
+[30492:27096:1213/132624.681:ERROR:ssl_client_socket_impl.cc(882)] handshake failed; returned -1, SSL error code 1, net_error -107
+[16404:39036:1213/132625.544:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(166,1): warning X4000: use of potentially uninitialized variable (f_renderMipMapLevel_int)
+
+[16404:13332:1213/132625.602:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(166,1): warning X4000: use of potentially uninitialized variable (f_renderMipMapLevel_int)
+
+[16404:9132:1213/132626.311:WARNING:angle_platform_impl.cc(49)] HLSLCompiler.cpp:250 (rx::HLSLCompiler::compileToBinary): 
+C:\fakepath(303,1): warning X4000: use of potentially uninitialized variable (f_computeTaa)
+
+[12568:37280:1213/132629.267:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.audio_input.user_preference_ranking because media.default_audio_capture_device isn't registered or is empty
+[12568:37280:1213/132629.267:WARNING:capture_device_ranking.h(255)] Can't initialize the value of media.video_input.user_preference_ranking because media.default_video_capture_Device isn't registered or is empty
+[12568:37280:1213/151837.391:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
